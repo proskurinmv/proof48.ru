@@ -11,9 +11,9 @@
     const sectionSelector = 'main > section';
     const reveals = [...main.querySelectorAll([
         ':scope > section:not(.hero) h2', '[class$="__eyebrow-row"]',
-        '.industries__subtitle', '.services__description', '.roofing-systems__subtitle',
+        '.services__description',
         '.projects-gallery__description', '.project-geography__description', '.about__description',
-        '.knowledge__description', '.technical-solution__description', '.consultation__description',
+        '.technical-solution__description', '.consultation__description',
         '.industries__item', '.industries__gallery-item', '.services__card',
         '.roofing-systems__card', '.projects-gallery__card', '.about__media',
         '.about__focus-card', '.knowledge__media', '.knowledge__item',
