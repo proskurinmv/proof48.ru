@@ -1,5 +1,5 @@
 .project-geography {
-    background-color: var(--color-bg);
+    background: var(--color-bg-soft);
     padding-block: var(--section-space-lg);
 }
 
@@ -52,6 +52,7 @@
 }
 
 .project-geography__title {
+    text-wrap: balance;
     margin-bottom: var(--section-space-md);
     font-size: var(--fz-6xl);
     font-weight: var(--fw-bold);

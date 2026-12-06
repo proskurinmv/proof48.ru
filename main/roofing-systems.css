@@ -68,6 +68,7 @@
 
 
 .roofing-systems__title {
+    text-wrap: balance;
     font-size: var(--fz-6xl);
     font-weight: var(--fw-bold);
     line-height: 1.08;

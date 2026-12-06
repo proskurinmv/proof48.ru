@@ -71,6 +71,7 @@
 }
 
 .projects-gallery__title {
+    text-wrap: balance;
     margin-bottom: var(--section-space-md);
     font-size: var(--fz-6xl);
     font-weight: var(--fw-bold);
@@ -91,6 +92,10 @@
     @media (max-width: 576px) {
         font-size: var(--fz-md);
     }
+}
+
+.projects-gallery__viewport {
+    min-width: 0;
 }
 
 .projects-gallery__grid {
@@ -254,6 +259,12 @@
 
 .projects-gallery__link:active {
     transform: scale(.97);
+}
+
+@media (min-width: 1201px) {
+    .projects-gallery__card {
+        min-height: 33rem;
+    }
 }
 
 @media (max-width: 1200px) {

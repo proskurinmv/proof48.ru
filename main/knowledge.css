@@ -7,11 +7,13 @@
 
 .knowledge__container {
     display: grid;
-    grid-template-columns: minmax(0, 42.25%) minmax(0, 57.75%);
+    grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
+    align-items: stretch;
     gap: var(--section-space-xl);
 }
 
 .knowledge__media {
+    border-radius: var(--radius-xl);
     min-width: 0;
     overflow: hidden;
     background-color: var(--color-bg-soft);
@@ -65,6 +67,7 @@
 }
 
 .knowledge__title {
+    text-wrap: balance;
     margin-bottom: var(--section-space-lg);
     font-size: var(--fz-5xl);
     font-weight: var(--fw-bold);
@@ -168,7 +171,7 @@
 @media (max-width: 960px) {
     .knowledge__container {
         min-height: 0;
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .knowledge__media {

@@ -7,13 +7,7 @@ body {
     overflow-x: clip;
 }
 
-main {
-    position: relative;
-}
-
 main > section {
-    position: relative;
-    isolation: isolate;
     scroll-margin-top: var(--space-100);
 
     @media (max-width: 576px) {
@@ -54,105 +48,6 @@ html.lenis.lenis-smooth {
     overflow: clip;
 }
 
-/* A large-format first screen with actual image rather than a CSS image. */
-
-.industries__title, .services__title, .roofing-systems__title, .projects-gallery__title, .project-geography__title, .about__title, .consultation__title, .knowledge__title, .technical-solution__title {
-    text-wrap: balance;
-}
-
-.industries__gallery-item, .about__image-wrap, .knowledge__media {
-    border-radius: var(--radius-xl);
-}
-
-.services__container {
-    width: min(calc(100% - var(--container-padding-desktop) * 2), var(--container-max-width));
-}
-
-.services__intro {
-    padding-left: 0;
-}
-
-.services__card {
-    transition: background-color var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
-}
-
-.project-geography {
-    background: var(--color-bg-soft);
-}
-
-.knowledge__container {
-    grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
-    align-items: stretch;
-}
-
-.consultation {
-    background: var(--color-bg-soft);
-    isolation: isolate;
-}
-
-.consultation__background, .consultation__veil {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-}
-
-.consultation__background {
-    z-index: -2;
-    object-fit: cover;
-}
-
-.consultation__veil {
-    z-index: -1;
-    background: linear-gradient(90deg, color-mix(in srgb, var(--color-bg) 96%, transparent), color-mix(in srgb, var(--color-bg) 88%, transparent) 45%, transparent);
-}
-
-.consultation__container {
-    transform: none;
-}
-
-.projects-gallery__viewport {
-    min-width: 0;
-}
-
-/* No sticky full-page stack: long sections, map and form stay accessible. */
-@media (min-width: 1201px) {
-    .industries, .services {
-        overflow: clip;
-    }
-
-    .industries__gallery, .services__intro {
-        position: sticky;
-        top: calc(var(--space-100) + var(--space-20));
-    }
-
-    .industries__gallery {
-        height: min(42rem, calc(100svh - var(--space-100) - var(--space-60)));
-        min-height: 26rem;
-    }
-
-    .services__container {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
-    }
-
-    .services__grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .services__grid {
-        grid-auto-rows: minmax(15rem, auto);
-    }
-
-    .services__card {
-        min-height: 15rem;
-    }
-
-    .projects-gallery__card {
-        min-height: 33rem;
-    }
-}
-
 /* Native fallback uses intersection-based reveals; no hiding before JS. */
 .motion-native [data-motion-pending] {
     opacity: 0;
@@ -180,30 +75,6 @@ html.lenis.lenis-smooth {
     opacity: 1;
     transform: none;
     clip-path: none;
-}
-
-
-@media (max-width: 960px) {
-    .knowledge__container {
-        grid-template-columns: minmax(0, 1fr);
-    }
-}
-
-@media (max-width: 902px) {
-    .services__container {
-        width: calc(100% - var(--container-padding-mobile) * 2);
-    }
-}
-
-@media (max-width: 768px) {
-
-    .knowledge__container {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .consultation__veil {
-        background: color-mix(in srgb, var(--color-bg) 92%, transparent);
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {

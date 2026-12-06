@@ -1,0 +1,8 @@
+main {
+    position: relative;
+}
+
+main > section {
+    position: relative;
+    isolation: isolate;
+}

@@ -21,6 +21,7 @@
 }
 
 .about__image-wrap {
+    border-radius: var(--radius-xl);
     height: 100%;
     min-height: 0;
     grid-area: 1 / 1;
@@ -136,6 +137,7 @@
 }
 
 .about__title {
+    text-wrap: balance;
     margin-bottom: var(--section-space-md);
     font-size: var(--fz-5xl);
     font-weight: var(--fw-bold);
