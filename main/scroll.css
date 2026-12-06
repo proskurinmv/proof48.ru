@@ -213,22 +213,6 @@ html.lenis.lenis-smooth {
     }
 }
 
-/* Optional GSAP horizontal chapter. Only activated when the scene fits. */
-.projects-gallery--cinematic .projects-gallery__viewport {
-    overflow: clip;
-}
-
-.projects-gallery--cinematic .projects-gallery__grid {
-    display: flex;
-    gap: var(--space-24);
-}
-
-.projects-gallery--cinematic .projects-gallery__card {
-    flex: 0 0 46%;
-    min-width: 0;
-    min-height: clamp(20rem, 57vh, 33rem);
-}
-
 /* Native fallback uses intersection-based reveals; no hiding before JS. */
 .motion-native [data-motion-pending] {
     opacity: 0;

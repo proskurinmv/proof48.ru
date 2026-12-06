@@ -11,7 +11,6 @@ html:has(.hero) {
     background-position: center;
     background-size: cover;
     padding-block: var(--section-space-xl);
-    height:100svh;
 
     @media (max-width: 576px) {
         padding: calc(var(--space-80) + var(--space-10)) 0 var(--space-30);
@@ -77,16 +76,9 @@ html:has(.hero) {
     margin-bottom: var(--section-space-lg);
 }
 
-@media (max-width: 1320px) {
-}
-
 @media (max-width: 1120px) {
     .hero {
         background-position: 61% center;
-    }
-
-    .hero__desktop-break {
-        display: none;
     }
 }
 

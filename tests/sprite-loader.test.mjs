@@ -4,15 +4,13 @@ import test from 'node:test';
 
 test('page scripts do not request the missing singular sprite filename', async () => {
     const files = [
+        new URL('../custom/svg-loader.js', import.meta.url),
         new URL('../main/header.js', import.meta.url),
-        new URL('../main/custom.js', import.meta.url),
-        new URL('../custom/custom.js', import.meta.url),
     ];
-    const sources = await Promise.all(files.map((file) => readFile(file, 'utf8')));
+    const [loader, header] = await Promise.all(files.map((file) => readFile(file, 'utf8')));
 
-    assert.match(sources[0], /svg_icons\.html/);
-    assert.match(sources[0], /svg_icons\.html\?v=technical-solution-1/);
-    sources.forEach((source) => assert.doesNotMatch(source, /svg_icon\.html/));
+    assert.match(loader, /svg_icons\.html/);
+    [loader, header].forEach((source) => assert.doesNotMatch(source, /svg_icon\.html/));
 });
 
 test('main page does not load redundant legacy sprite loaders', async () => {

@@ -86,10 +86,6 @@
     @media (max-width: 768px) {
         font-size: var(--fz-3xl);
     }
-
-    span {
-        color: var(--color-primary);
-    }
 }
 
 .technical-solution__description {

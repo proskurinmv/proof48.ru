@@ -72,13 +72,6 @@
     transition: color var(--transition-fast);
 }
 
-.header__menu-icon {
-    width: 0.9rem;
-    height: 0.9rem;
-    fill: none;
-    stroke: currentColor;
-}
-
 .header__actions {
     display: flex;
     align-items: center;

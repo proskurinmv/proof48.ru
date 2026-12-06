@@ -211,10 +211,6 @@
         font-size: clamp(2.65rem, 4vw, 3.35rem);
     }
 
-    .services__title-break {
-        display: none;
-    }
-
     .services__grid {
         grid-auto-rows: minmax(20rem, 1fr);
     }

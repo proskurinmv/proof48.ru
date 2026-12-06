@@ -122,12 +122,6 @@
     stroke-linejoin: round;
 }
 
-.industries__copy {
-    display: grid;
-    min-width: 0;
-    gap: var(--space-4);
-}
-
 .industries__name,
 .industries__description {
     display: block;

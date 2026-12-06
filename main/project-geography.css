@@ -51,15 +51,6 @@
     }
 }
 
-.project-geography__accent {
-    display: block;
-    width: 4rem;
-    height: 0.25rem;
-    margin-bottom: var(--space-12);
-    border-radius: var(--radius-full);
-    background-color: var(--color-primary);
-}
-
 .project-geography__title {
     margin-bottom: var(--section-space-md);
     font-size: var(--fz-6xl);

@@ -4,7 +4,6 @@
     align-items: center;
     overflow: hidden;
     background-color: var(--color-bg-soft);
-    background-color: var(--color-bg-soft);
     background-size: cover;
     scroll-margin-top: calc(var(--space-80) + var(--space-16));
     padding-block: var(--section-space-lg);
@@ -27,25 +26,6 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-}
-
-.consultation__eyebrow {
-    display: flex;
-    margin-bottom: var(--space-32);
-    align-items: center;
-    gap: var(--space-20);
-    color: var(--color-text-accent);
-    font-size: var(--fz-xl);
-    font-weight: var(--fw-bold);
-    line-height: var(--lh-heading);
-}
-
-.consultation__accent {
-    width: 3.25rem;
-    height: var(--space-8);
-    flex: 0 0 auto;
-    border-radius: var(--radius-full);
-    background-color: var(--color-primary);
 }
 
 .consultation__title {
@@ -245,26 +225,7 @@
     }
 }
 
-@media (max-width: 768px) {
-
-    .consultation__eyebrow {
-        margin-bottom: var(--space-24);
-        font-size: var(--fz-lg);
-    }
-}
-
 @media (max-width: 576px) {
-    .consultation__eyebrow {
-        align-items: flex-start;
-        gap: var(--space-12);
-    }
-
-    .consultation__accent {
-        width: var(--space-40);
-        height: var(--space-4);
-        margin-top: var(--space-10);
-    }
-
     .consultation__form {
         display: flex;
         flex-direction: column;
