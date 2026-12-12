@@ -4,7 +4,7 @@
     overflow: hidden;
     color: var(--color-text-inverse);
     background-color: var(--color-bg-inverse);
-    background-image: url("./images/footer/footer-fon.png");
+    background-image: url("../footer/images/footer-fon.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
