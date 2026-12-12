@@ -31,6 +31,10 @@
     display: flex;
     flex-direction: column;
     gap: var(--space-40);
+
+    @media (max-width: 576px) {
+        flex-direction: row;
+    }
 }
 
 .footer__logo {
@@ -283,7 +287,6 @@
     }
 
     .footer__locations-list {
-        display: grid;
         gap: var(--space-8);
     }
 

@@ -26,7 +26,7 @@
     <script src="../custom/svg-loader.js" defer></script>
     <script src="../custom/scroll.js" defer></script>
     <script src="../header/header.js" defer></script>
-    <link rel="stylesheet" href="../component/stats/stats.js">
+    <script src="../component/stats/stats.js" defer></script>
     <script src="./industries.js" defer></script>
     <script src="./project-geography.js" defer></script>
 
@@ -182,7 +182,7 @@
     <section class="industries" id="industries" aria-labelledby="industries-title">
         <div class="fullscreen-section__body">
             <div class="industries__container main-container">
-                <div class="industries__content">
+                <div class="industries__content" data-reveal>
                     <div class="industries__eyebrow-row">
                         <span class="industries__eyebrow-line" aria-hidden="true"></span>
                         <p class="industries__eyebrow">Типы объектов</p>
@@ -281,7 +281,7 @@
                     </div>
                 </div>
 
-                <div class="industries__gallery" aria-hidden="true">
+                <div class="industries__gallery" data-reveal="image" aria-hidden="true">
                     <div class="industries__gallery-item industries__gallery-item_main" data-gallery-slot="main">
                         <img class="industries__gallery-image" src="images/industries/roof-konstruction2.png"
                              loading="lazy" decoding="async" alt="">
@@ -317,7 +317,7 @@
              alt="" loading="lazy" decoding="async">
         <div class="fullscreen-section__body">
             <div class="services__container main-container">
-                <div class="services__intro">
+                <div class="services__intro" data-reveal>
                     <div class="services__eyebrow-row">
                         <span class="services__eyebrow-line" aria-hidden="true"></span>
                         <p class="services__eyebrow">Услуги</p>
@@ -330,7 +330,7 @@
                 </div>
 
                 <div class="services__grid">
-                    <a href="" class="services__card">
+                    <a href="" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg>
                             <use href="#icon_check_mark"></use>
@@ -347,7 +347,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="services__card">
+                    <a href="" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg><use href="#icon_check_mark"></use></svg>
                     </span>
@@ -362,7 +362,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="services__card">
+                    <a href="" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg><use href="#icon_check_mark"></use></svg>
                     </span>
@@ -377,7 +377,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="services__card">
+                    <a href="" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg>
                             <use href="#icon_check_mark"></use>
@@ -394,7 +394,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="services__card">
+                    <a href="" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg>
                             <use href="#icon_check_mark"></use>
@@ -411,7 +411,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="services__card">
+                    <a href="" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg><use href="#icon_check_mark"></use></svg>
                     </span>
@@ -437,7 +437,7 @@
 
         <div class="fullscreen-section__body">
             <div class="roofing-systems__container main-container">
-                <div class="roofing-systems__intro">
+                <div class="roofing-systems__intro" data-reveal>
                     <div class="roofing-systems__eyebrow-row">
                         <span class="roofing-systems__eyebrow-line" aria-hidden="true"></span>
                         <p class="roofing-systems__eyebrow">Ключевые технологии</p>
@@ -482,7 +482,7 @@
                 </div>
 
                 <div class="roofing-systems__grid">
-                    <a href="" class="roofing-systems__card">
+                    <a href="" class="roofing-systems__card" data-reveal="card">
                         <img class="roofing-systems__card-image"
                              src="./images/roofing-systems/liquid-systems.webp"
                              loading="lazy" decoding="async" alt="">
@@ -501,7 +501,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="roofing-systems__card">
+                    <a href="" class="roofing-systems__card" data-reveal="card">
                         <img class="roofing-systems__card-image"
                              src="./images/roofing-systems/bitumen-rolls.webp"
                              loading="lazy" decoding="async" alt="">
@@ -521,7 +521,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="roofing-systems__card">
+                    <a href="" class="roofing-systems__card" data-reveal="card">
                         <img class="roofing-systems__card-image"
                              src="./images/roofing-systems/membrane-roofing.webp"
                              loading="lazy" decoding="async" alt="">
@@ -551,7 +551,7 @@
 
         <div class="fullscreen-section__body">
             <div class="projects-gallery__container main-container">
-                <div class="projects-gallery__header">
+                <div class="projects-gallery__header" data-reveal>
                     <div class="projects-gallery__intro">
                         <div class="projects-gallery_eyebrow-row">
                             <span class="projects-gallery__eyebrow-line" aria-hidden="true"></span>
@@ -572,7 +572,7 @@
                     </a>
                 </div>
 
-                <div class="projects-gallery__viewport">
+                <div class="projects-gallery__viewport" data-reveal>
                     <div class="projects-gallery__grid" id="projects-grid">
                         <a href="" class="projects-gallery__card" id="project-data-center">
                             <img class="projects-gallery__image"
@@ -687,7 +687,7 @@
              aria-labelledby="project-geography-title">
         <div class="fullscreen-section__body">
             <div class="project-geography__container main-container">
-                <div class="project-geography__header">
+                <div class="project-geography__header" data-reveal>
                     <div class="project-geography__intro">
                         <div class="project-geography__eyebrow-row">
                             <span class="project-geography__eyebrow-line" aria-hidden="true"></span>
@@ -708,7 +708,7 @@
                     </a>
                 </div>
 
-                <div class="project-geography__layout">
+                <div class="project-geography__layout" data-reveal>
                     <div class="project-geography__map-panel">
                         <div class="project-geography__map" data-project-map
                              aria-label="Карта реализованных проектов ПРУФ"></div>
@@ -777,7 +777,7 @@
     <section class="about" id="about" aria-labelledby="about-title">
         <div class="fullscreen-section__body">
             <div class="about__container">
-                <div class="about__media">
+                <div class="about__media" data-reveal="image">
                     <div class="about__image-wrap">
                         <img class="about__image" src="./images/about/proof-workers-roof-sunset.png"
                              alt="Специалисты ПРУФ на промышленной кровле"
@@ -809,7 +809,7 @@
                     </div>
                 </div>
 
-                <div class="about__content">
+                <div class="about__content" data-reveal>
                     <div class="about__eyebrow-row">
                         <span class="about__eyebrow-line" aria-hidden="true"></span>
                         <p class="about__eyebrow">о компании</p>
@@ -862,7 +862,7 @@
         <div class="consultation__veil" aria-hidden="true"></div>
         <div class="fullscreen-section__body">
             <div class="consultation__container main-container">
-                <div class="consultation__content">
+                <div class="consultation__content" data-reveal>
                     <div class="project-geography__eyebrow-row">
                         <span class="project-geography__eyebrow-line" aria-hidden="true"></span>
                         <p class="project-geography__eyebrow">Предварительная оценка объекта</p>
@@ -877,7 +877,7 @@
                         решения.</p>
                 </div>
 
-                <form class="consultation__form" action="#" method="post" enctype="multipart/form-data">
+                <form class="consultation__form" data-reveal action="#" method="post" enctype="multipart/form-data">
                     <label class="consultation__field">
                         <span class="consultation__field-label">Имя</span>
                         <input class="consultation__control" type="text" name="name" placeholder="Имя"
@@ -945,13 +945,13 @@
     <section class="knowledge main-container" id="knowledge" aria-labelledby="knowledge-title">
         <div class="fullscreen-section__body">
             <div class="knowledge__container">
-                <div class="knowledge__media">
+                <div class="knowledge__media" data-reveal="image">
                     <img class="knowledge__image" src="./images/knowledge/proof-roofing-expert.png"
                          alt="Специалист ПРУФ на промышленном объекте"
                          loading="lazy" decoding="async">
                 </div>
 
-                <div class="knowledge__content">
+                <div class="knowledge__content" data-reveal>
                     <div class="knowledge__eyebrow-row">
                         <span class="knowledge__eyebrow-line" aria-hidden="true"></span>
                         <p class="knowledge__eyebrow">Экспертные материалы</p>
@@ -1005,7 +1005,7 @@
 
         <div class="fullscreen-section__body">
             <div class="technical-solution__container main-container">
-                <div class="technical-solution__content">
+                <div class="technical-solution__content" data-reveal>
                     <div class="technical-solution__eyebrow-row">
                         <span class="technical-solution__eyebrow-line" aria-hidden="true"></span>
                         <p class="technical-solution__eyebrow">Обсудить объект</p>
@@ -1130,6 +1130,5 @@
         </div>
     </div>
 </footer>
-<script src="stats.js" defer></script>
 </body>
 </html>

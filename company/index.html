@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../custom/color.css">
     <link rel="stylesheet" href="../custom/ui.css">
     <link rel="stylesheet" href="../custom/buttons.css">
+    <link rel="stylesheet" href="../custom/scroll.css">
     <link rel="stylesheet" href="../component/stats/stats.css">
     <link rel="stylesheet" href="../component/breadcrumbs/breadcrumbs.css">
     <link rel="stylesheet" href="../header/header.css">
@@ -19,7 +20,7 @@
     <script src="../component/stats/stats.js" defer></script>
 </head>
 <body>
-<a class="company__skip" href="#company-main">К основному содержанию</a>
+<div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
 <header class="header" data-header>
     <div class="header__container main-container">
         <a class="header__logo" href="#" aria-label="PROOF — на главную">
@@ -181,11 +182,11 @@
     </section>
     <section class="company__section" aria-labelledby="company-about-title">
         <div class="company__about main-container">
-            <div class="company__about-media">
+            <div class="company__about-media" data-reveal="image">
                 <img src="./images/company-roof.webp" alt="Иллюстрация промышленной металлической кровли" loading="lazy" decoding="async">
                 <span>Промышленные кровли и гидроизоляция</span>
             </div>
-            <div class="company__about-content">
+            <div class="company__about-content" data-reveal>
                 <p class="company__eyebrow">Кто мы</p>
                 <h2 class="title-h2" id="company-about-title">Специализированный подрядчик для сложных промышленных объектов</h2>
                 <p>ООО «ПРУФ» создана в 2012 году для выполнения кровельных и гидроизоляционных работ на промышленных объектах, включая особо опасные и технически сложные объекты капитального строительства.</p>
@@ -196,50 +197,50 @@
     </section>
     <section class="company__section company__section_dark" aria-labelledby="company-expertise-title">
         <div class="main-container">
-            <div class="company__section-heading">
+            <div class="company__section-heading" data-reveal>
                 <div><p class="company__eyebrow">Наш подход</p><h2 class="title-h2" id="company-expertise-title">Компетенции, которым можно доверять</h2></div>
                 <p>Учитываем особенности каждого объекта, условия эксплуатации и требования к организации работ.</p>
             </div>
             <div class="company__expertise">
-                <article><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-user-round"></use></svg><h3 class="title-h3">Квалифицированные специалисты</h3><p>Опыт работы в сложных условиях и с большими объёмами.</p></article>
-                <article><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-layers"></use></svg><h3 class="title-h3">Проверенные материалы</h3><p>Кровельные материалы и технологии под конкретную задачу.</p></article>
-                <article><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-settings"></use></svg><h3 class="title-h3">Действующее производство</h3><p>Организация работ без остановки производственных процессов.</p></article>
-                <article><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-flask-conical"></use></svg><h3 class="title-h3">Ответственность за результат</h3><p>Соблюдение установленных сроков и гарантия на выполненные работы.</p></article>
+                <article data-reveal="card"><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-user-round"></use></svg><h3 class="title-h3">Квалифицированные специалисты</h3><p>Опыт работы в сложных условиях и с большими объёмами.</p></article>
+                <article data-reveal="card"><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-layers"></use></svg><h3 class="title-h3">Проверенные материалы</h3><p>Кровельные материалы и технологии под конкретную задачу.</p></article>
+                <article data-reveal="card"><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-settings"></use></svg><h3 class="title-h3">Действующее производство</h3><p>Организация работ без остановки производственных процессов.</p></article>
+                <article data-reveal="card"><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-flask-conical"></use></svg><h3 class="title-h3">Ответственность за результат</h3><p>Соблюдение установленных сроков и гарантия на выполненные работы.</p></article>
             </div>
         </div>
     </section>
     <section class="company__section" id="company-services" aria-labelledby="company-services-title">
         <div class="main-container">
-            <div class="company__section-heading">
+            <div class="company__section-heading" data-reveal>
                 <div><p class="company__eyebrow">Что мы делаем</p><h2 class="title-h2" id="company-services-title">Направления работ</h2></div>
                 <p>От устройства и восстановления кровель до защиты промышленных конструкций и инженерных систем.</p>
             </div>
-            <div class="company__services">                <article class="company__service">
+            <div class="company__services">                <article class="company__service" data-reveal="card">
                     <span class="company__service-number">01</span>
                     <h3 class="title-h3">Промышленные кровли</h3>
                     <ul><li>Гидроизоляция плоских промышленных кровель, производственных и складских зданий.</li><li>Капитальный ремонт рулонных кровель: демонтаж, пароизоляция, утепление, стяжки и гидроизоляция.</li><li>Восстановление битумных рулонных кровель без демонтажа с применением жидких полимерных систем.</li><li>Ремонт и антикоррозионная защита геометрически сложных металлических кровель.</li><li>Капитальный ремонт с заменой утеплителей, устройство подогреваемых стяжек, обогрев воронок и парапетов.</li><li>Гидроизоляция жидкими полимерными составами и высотные малярные работы.</li></ul>
                 </article>
-                <article class="company__service">
+                <article class="company__service" data-reveal="card">
                     <span class="company__service-number">02</span>
                     <h3 class="title-h3">Резервуары и химическая защита</h3>
                     <ul><li>Гидроизоляция и восстановление бетонных чаш и резервуаров с питьевой и технической водой.</li><li>Химическая защита бетонных и стальных резервуаров для нефтепродуктов.</li><li>Восстановление, гидроизоляция и усиление технологических трапов, работающих в агрессивной среде.</li></ul>
                 </article>
-                <article class="company__service">
+                <article class="company__service" data-reveal="card">
                     <span class="company__service-number">03</span>
                     <h3 class="title-h3">Бетонные конструкции</h3>
                     <ul><li>Ремонт бетона, устранение плесени и грибков, защитная окраска в условиях непрерывного производства.</li><li>Восстановление несущей способности балок, ферм и плит с внешним армированием углеволокном и композитами.</li><li>Защита конструкций от кислотных испарений на действующих производствах.</li></ul>
                 </article>
-                <article class="company__service">
+                <article class="company__service" data-reveal="card">
                     <span class="company__service-number">04</span>
                     <h3 class="title-h3">Инженерные системы</h3>
                     <ul><li>Устройство водоотведения, дренажных систем и наружной гидроизоляции зданий.</li><li>Монтаж ливневой канализации, наружных водостоков и вентилируемых фасадов.</li></ul>
                 </article>
-                <article class="company__service">
+                <article class="company__service" data-reveal="card">
                     <span class="company__service-number">05</span>
                     <h3 class="title-h3">Промышленные полы и паркинги</h3>
                     <ul><li>Инъекционная гидроизоляция подземных паркингов с устройством эпоксидных полов.</li><li>Сверхпрочные трёхкомпонентные эпоксидные полы для тяжёлой техники.</li><li>Химически стойкие эпоксидные полы гальванических производств.</li><li>Ремонт бетона, гидроизоляция и устройство основания пола в условиях постоянно прибывающей воды.</li><li>Эпоксидные полы складских и производственных помещений средней нагрузки.</li></ul>
                 </article>
-                <article class="company__service">
+                <article class="company__service" data-reveal="card">
                     <span class="company__service-number">06</span>
                     <h3 class="title-h3">Фасады и защитные покрытия</h3>
                     <ul><li>Ремонт и восстановление фасадов зданий.</li><li>Защита от воздействия CO₂, ультрафиолета и солевых туманов, промышленная окраска защитными составами.</li></ul>
@@ -247,13 +248,13 @@
         </div>
     </section>
     <section class="company__section company__section_soft" aria-labelledby="company-objects-title">
-        <div class="company__objects main-container">
+        <div class="company__objects main-container" data-reveal>
             <div><p class="company__eyebrow">География и опыт</p><h2 class="title-h2" id="company-objects-title">Работаем на объектах по всей России</h2><p>Более 250 завершённых объектов, в том числе стратегически важные объекты и промышленные комплексы.</p><a class="button button_outline_dark button_arrow" href="../main/index.html#projects"><span>Смотреть наши объекты</span><svg class="" aria-hidden="true"><use href="./images/icons.svg#icon_arrow_right_3"></use></svg></a></div>
             <ul class="company__object-list"><li>Промышленные предприятия</li><li>Складские комплексы</li><li>Сельскохозяйственные предприятия</li><li>Торговые центры</li><li>Бизнес-центры и коммерческие здания</li><li>Объекты государственных заказчиков</li></ul>
         </div>
     </section>
     <section class="company__contact" id="company-contacts" aria-labelledby="company-contact-title">
-        <div class="company__contact-inner main-container">
+        <div class="company__contact-inner main-container" data-reveal>
             <div><p class="company__eyebrow">Обсудить объект</p><h2 class="title-h2" id="company-contact-title">Есть сложная задача?<br>Обсудим ваш проект</h2><p>Расскажите о вашем объекте — подберём техническое решение с учётом условий эксплуатации.</p></div>
             <div class="company__contact-actions"><a class="button button_primary button_arrow" href="../main/index.html#consultation"><span>Обсудить проект</span><svg class="" aria-hidden="true"><use href="./images/icons.svg#icon_arrow_right_3"></use></svg></a><a href="tel:+74951504567"><svg class="" aria-hidden="true"><use href="./images/icons.svg#ui-phone"></use></svg>+7 495 150-45-67</a><a href="mailto:info@proof48.ru"><svg class="" aria-hidden="true"><use href="./images/icons.svg#ui-mail"></use></svg>info@proof48.ru</a></div>
         </div>
