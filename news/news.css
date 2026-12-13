@@ -135,10 +135,6 @@
 }
 
 .news__card-body {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--space-12);
     flex: 1;
     min-width: 0;
 }
@@ -150,6 +146,7 @@
     gap: var(--space-8);
     font-size: var(--fz-sm);
     color: var(--color-text-muted);
+    margin-bottom: var(--section-space-xs);
 }
 
 .news__category {
@@ -162,35 +159,28 @@
     font-weight: var(--fw-semibold);
     line-height: var(--lh-heading);
     overflow-wrap: anywhere;
+    margin-bottom: var(--section-space-xs);
+
+    @media (max-width: 576px) {
+        font-size: var(--fz-base);
+    }
 }
 
 .news__card--featured .news__card-title {
     font-size: var(--fz-4xl);
     line-height: var(--lh-tight);
+    margin-bottom: var(--section-space-xs);
 }
 
 .news__card-text {
     color: var(--color-text-secondary);
     font-size: var(--fz-md);
     line-height: var(--lh-normal);
+    margin-bottom: var(--section-space-xs);
 }
 
 .news__card--featured .news__card-text {
     font-size: var(--fz-base);
-}
-
-.news__link.button {
-    margin-top: auto;
-    padding: var(--space-12) 0;
-    color: var(--color-link);
-}
-
-.news__card--featured .news__link.button {
-    margin-top: var(--space-8);
-    padding: var(--space-16) var(--space-24);
-    color: var(--color-on-primary);
-    --button-bg: var(--teal-800);
-    --button-hover: var(--teal-900);
 }
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
@@ -256,7 +246,7 @@
     }
 
     .news__card--featured .news__card-title {
-        font-size: var(--fz-2xl);
+        font-size: var(--fz-base);
     }
 
 }
@@ -270,6 +260,11 @@
 
 .news__link.button.button_text {
     --button-fg: var(--color-link);
+    padding: 0;
+
+    @media (max-width: 576px) {
+        font-size: var(--fz-md);
+    }
 }
 
 /* The CTA is visual only; the entire card is one link. */
