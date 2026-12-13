@@ -3,6 +3,12 @@ html:has(.company__hero) {
     scrollbar-gutter: auto;
 }
 
+.company {
+    h2, .company__description {
+        margin-bottom: var(--section-space-md);
+    }
+}
+
 .company__hero {
     position: relative;
     isolation: isolate;
@@ -108,42 +114,6 @@ html:has(.company__hero) {
     }
 }
 
-.company__eyebrow {
-    font-size: var(--fz-2xl);
-    font-weight: var(--fw-semibold);
-    line-height: var(--lh-heading);
-    color: var(--color-primary);
-    text-transform: uppercase;
-    display: flex;
-    align-items: center;
-    gap: var(--section-space-sm);
-    margin-bottom: var(--section-space-sm);
-
-    @media (max-width: 576px) {
-        font-size: var(--fz-sm);
-    }
-
-    &::before {
-        content: "";
-        width: 3rem;
-        height: 0.20rem;
-        flex-shrink: 0;
-        border-radius: var(--radius-full);
-        background-color: var(--color-primary);
-        display: flex;
-
-        @media (max-width: 576px) {
-            width: 2rem;
-            height: 0.15rem;
-        }
-    }
-
-}
-
-.company__section_dark .company__eyebrow, .company__contact .company__eyebrow {
-    color: var(--color-primary);
-}
-
 .company__section {
     padding-block: var(--section-space-lg);
 }
@@ -215,12 +185,6 @@ html:has(.company__hero) {
     min-width: 0;
 }
 
-.company__about-content > p:not(.company__eyebrow) {
-    margin-top: var(--space-20);
-    color: var(--color-text-secondary);
-    line-height: var(--lh-relaxed);
-}
-
 .company__partner {
     display: flex;
     flex-direction: column;
@@ -245,7 +209,6 @@ html:has(.company__hero) {
     grid-template-columns: 1.2fr .8fr;
     gap: var(--space-40);
     align-items: end;
-    margin-bottom: var(--space-40);
 }
 
 .company__section-heading > p {
@@ -285,7 +248,6 @@ html:has(.company__hero) {
 }
 
 .company__expertise-heading {
-    margin-bottom: var(--space-32);
     grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
     align-items: end;
 }
@@ -294,6 +256,7 @@ html:has(.company__hero) {
 .company__expertise-card > p {
     color: var(--white-alpha-70);
     line-height: var(--lh-relaxed);
+    margin-bottom: var(--section-space-md);
 }
 
 .company__expertise-section .company__eyebrow,
@@ -424,13 +387,12 @@ html:has(.company__hero) {
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background:
-        linear-gradient(90deg,
-            var(--color-bg-soft) 0%,
-            color-mix(in srgb, var(--color-bg-soft) 96%, transparent) 33%,
-            color-mix(in srgb, var(--color-bg-soft) 91%, transparent) 43%,
-            transparent 58%),
-        linear-gradient(180deg,
+    background: linear-gradient(90deg,
+    var(--color-bg-soft) 0%,
+    color-mix(in srgb, var(--color-bg-soft) 96%, transparent) 33%,
+    color-mix(in srgb, var(--color-bg-soft) 91%, transparent) 43%,
+    transparent 58%),
+    linear-gradient(180deg,
             color-mix(in srgb, var(--teal-950) 58%, transparent) 0%,
             color-mix(in srgb, var(--teal-950) 34%, transparent) 57%,
             transparent 100%);
@@ -515,13 +477,12 @@ html:has(.company__hero) {
     .company__object-list {
         padding: var(--space-24) var(--space-24) var(--space-100);
         border-radius: var(--radius-md);
-        background:
-            linear-gradient(180deg,
-                color-mix(in srgb, var(--teal-950) 88%, transparent) 0%,
-                color-mix(in srgb, var(--teal-950) 77%, transparent) 65%,
-                transparent 100%),
-            url("./images/company-geography.webp") right bottom / cover no-repeat,
-            var(--teal-950);
+        background: linear-gradient(180deg,
+        color-mix(in srgb, var(--teal-950) 88%, transparent) 0%,
+        color-mix(in srgb, var(--teal-950) 77%, transparent) 65%,
+        transparent 100%),
+        url("./images/company-geography.webp") right bottom / cover no-repeat,
+        var(--teal-950);
     }
 
     .company__object-item {
@@ -553,12 +514,6 @@ html:has(.company__hero) {
     grid-template-columns: 1.4fr .6fr;
     gap: var(--space-40);
     align-items: center;
-}
-
-.company__contact p:not(.company__eyebrow) {
-    color: var(--white-alpha-70);
-    margin-top: var(--space-20);
-    max-width: 58ch;
 }
 
 .company__contact-actions {
@@ -667,5 +622,11 @@ html:has(.company__hero) {
     .company__hero .stats__item {
         flex: 1 1 0;
         min-width: 0;
+
+        @media (min-width: 576px) {
+            &:last-child {
+                flex-direction: column;
+            }
+        }
     }
 }
