@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Новости и экспертные материалы компании ПРУФ.">
+    <title>Новости — PROOF</title>
+    <link rel="stylesheet" href="../custom/color.css">
+    <link rel="stylesheet" href="../custom/ui.css">
+    <link rel="stylesheet" href="../custom/buttons.css">
+    <link rel="stylesheet" href="../header/header.css">
+    <link rel="stylesheet" href="../footer/footer.css">
+    <link rel="stylesheet" href="./news.css">
+    <script src="../custom/svg-loader.js" defer></script>
+    <script src="../header/header.js" defer></script>
+    <script src="./news.js" defer></script>
+</head>
+<body>
+<header class="header" data-header>
+    <div class="header__container main-container">
+        <a class="header__logo" href="../main/index.html" aria-label="PROOF — на главную"><svg class="header__logo-image" aria-hidden="true"><use href="#logo-proof"></use></svg></a>
+        <p class="header__tagline">Эксперт в гидроизоляции<br>промышленных объектов</p>
+        <nav class="header__navigation" id="main-navigation" aria-label="Основная навигация" data-header-navigation>
+            <ul class="header__menu">
+                <li class="header__menu-item"><a class="header__menu-link" href="../main/index.html#services">Решения</a></li>
+                <li class="header__menu-item"><a class="header__menu-link" href="../main/index.html#projects">Объекты</a></li>
+                <li class="header__menu-item"><a class="header__menu-link" href="../main/index.html#about">О компании</a></li>
+                <li class="header__menu-item"><a class="header__menu-link" href="./index.html" aria-current="page">Новости</a></li>
+                <li class="header__menu-item"><a class="header__menu-link" href="../main/index.html#consultation">Контакты</a></li>
+            </ul>
+            <div class="header__mobile-actions">
+                <a class="header__phone" href="tel:+74951504567"><svg class="header__phone-icon" aria-hidden="true"><use href="#nav-call"></use></svg><span>+7 495 150-45-67</span></a>
+                <a class="header__consultation button button_primary button_arrow" href="../main/index.html#consultation"><span>Обсудить проект</span><svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+            </div>
+        </nav>
+        <div class="header__actions">
+            <a class="header__phone" href="tel:+74951504567"><svg class="header__phone-icon" aria-hidden="true"><use href="#nav-call"></use></svg><span>+7 495 150-45-67</span></a>
+            <a class="header__consultation button button_primary button_arrow" href="../main/index.html#consultation"><span>Обсудить проект</span><svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+        </div>
+        <button class="header__burger" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Открыть меню" data-header-toggle><span class="header__burger-line"></span><span class="header__burger-line"></span><span class="header__burger-line"></span></button>
+    </div>
+</header>
+<main class="news" data-news>
+    <section class="news__hero" aria-labelledby="news-title">
+        <img class="news__hero-image" src="./images/news-hero.webp" alt="" fetchpriority="high">
+        <div class="news__hero-inner main-container">
+            <nav class="news__breadcrumbs" aria-label="Хлебные крошки"><a href="../main/index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Новости</span></nav>
+            <h1 class="news__title" id="news-title">Новости</h1>
+            <p class="news__intro">Актуальные события компании, технологии и полезные материалы о промышленных кровлях.</p>
+        </div>
+    </section>
+    <section class="main-container" aria-label="Публикации">
+        <div class="news__toolbar">
+            <div class="news__filters" role="group" aria-label="Категории публикаций">
+                <button class="news__filter button button_ghost" type="button" data-news-filter="all" aria-pressed="true">Все материалы</button>
+                <button class="news__filter button button_ghost" type="button" data-news-filter="projects" aria-pressed="false">Объекты</button>
+                <button class="news__filter button button_ghost" type="button" data-news-filter="technology" aria-pressed="false">Технологии</button>
+                <button class="news__filter button button_ghost" type="button" data-news-filter="company" aria-pressed="false">Компания</button>
+            </div>
+            <label class="news__search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Поиск по материалам" aria-label="Поиск по материалам" data-news-search></label>
+        </div>
+        <p class="news__status" data-news-status role="status" aria-live="polite"></p>
+        <!-- Материалы взяты из разделов главной страницы. Замените на подтверждённые новости и их URL при подключении CMS. -->
+        <div class="news__grid">
+            <article class="news__card news__card--featured" data-news-card data-category="technology">
+                <a class="news__media" href="../main/index.html#knowledge" aria-label="Как выбрать систему для промышленной кровли"><img src="../main/images/knowledge/img.png" alt="" loading="eager" decoding="async"></a>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Технологии</span></div>
+                    <h2 class="news__card-title">Как выбрать систему для промышленной кровли</h2>
+                    <p class="news__card-text">Что учитывать: основание, влажность, оборудование, режим эксплуатации и состояние узлов.</p>
+                    <a class="news__link button button_primary button_arrow" href="../main/index.html#knowledge" aria-label="Подробнее: Как выбрать систему для промышленной кровли">Подробнее <svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+                </div>
+            </article>
+            <article class="news__card" data-news-card data-category="technology">
+                <a class="news__media" href="../main/index.html#roofing" aria-label="Рулонные кровельные системы"><img src="../main/images/roofing-systems/bitumen-rolls.webp" alt="" loading="lazy" decoding="async"></a>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Технологии</span></div>
+                    <h2 class="news__card-title">Рулонные кровельные системы</h2>
+                    <p class="news__card-text">Материалы и решения для промышленных кровель.</p>
+                    <a class="news__link button button_text button_arrow" href="../main/index.html#roofing" aria-label="Подробнее: Рулонные кровельные системы">Подробнее <svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+                </div>
+            </article>
+            <article class="news__card" data-news-card data-category="projects">
+                <a class="news__media" href="../main/index.html#projects" aria-label="Промышленные объекты"><img src="../main/images/projects-gallery/project-production.webp" alt="" loading="lazy" decoding="async"></a>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Объекты</span></div>
+                    <h2 class="news__card-title">Промышленные объекты</h2>
+                    <p class="news__card-text">Галерея объектов и кровельных решений.</p>
+                    <a class="news__link button button_text button_arrow" href="../main/index.html#projects" aria-label="Подробнее: Промышленные объекты">Подробнее <svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+                </div>
+            </article>
+            <article class="news__card" data-news-card data-category="company">
+                <a class="news__media" href="../main/index.html#about" aria-label="О компании ПРУФ"><img src="../main/images/about/proof-workers-roof-sunset.png" alt="" loading="lazy" decoding="async"></a>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Компания</span></div>
+                    <h2 class="news__card-title">О компании ПРУФ</h2>
+                    <p class="news__card-text">Гидроизоляция и ремонт сложных промышленных кровель.</p>
+                    <a class="news__link button button_text button_arrow" href="../main/index.html#about" aria-label="Подробнее: О компании ПРУФ">Подробнее <svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+                </div>
+            </article>
+            <article class="news__card" data-news-card data-category="technology">
+                <a class="news__media" href="../main/index.html#roofing" aria-label="Мембранные кровельные системы"><img src="../main/images/roofing-systems/membrane-roofing.webp" alt="" loading="lazy" decoding="async"></a>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Технологии</span></div>
+                    <h2 class="news__card-title">Мембранные кровельные системы</h2>
+                    <p class="news__card-text">Решения для устройства и ремонта кровель.</p>
+                    <a class="news__link button button_text button_arrow" href="../main/index.html#roofing" aria-label="Подробнее: Мембранные кровельные системы">Подробнее <svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+                </div>
+            </article>
+            <article class="news__card" data-news-card data-category="projects">
+                <a class="news__media" href="../main/index.html#projects" aria-label="Логистические комплексы"><img src="../main/images/projects-gallery/project-warehouse.webp" alt="" loading="lazy" decoding="async"></a>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Объекты</span></div>
+                    <h2 class="news__card-title">Логистические комплексы</h2>
+                    <p class="news__card-text">Промышленные кровли и особенности объектов.</p>
+                    <a class="news__link button button_text button_arrow" href="../main/index.html#projects" aria-label="Подробнее: Логистические комплексы">Подробнее <svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+                </div>
+            </article>
+            <article class="news__card" data-news-card data-category="technology">
+                <a class="news__media" href="../main/index.html#services" aria-label="Обследование кровли"><img src="../main/images/technical-solution/roof-inspection-tablet.png" alt="" loading="lazy" decoding="async"></a>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Технологии</span></div>
+                    <h2 class="news__card-title">Обследование кровли</h2>
+                    <p class="news__card-text">Технический подход к оценке состояния кровли.</p>
+                    <a class="news__link button button_text button_arrow" href="../main/index.html#services" aria-label="Подробнее: Обследование кровли">Подробнее <svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+                </div>
+            </article>
+            <article class="news__card" data-news-card data-category="technology">
+                <a class="news__media" href="../main/index.html#roofing" aria-label="Жидкие системы гидроизоляции"><img src="../main/images/roofing-systems/liquid-systems.webp" alt="" loading="lazy" decoding="async"></a>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Технологии</span></div>
+                    <h2 class="news__card-title">Жидкие системы гидроизоляции</h2>
+                    <p class="news__card-text">Кровельные решения компании ПРУФ.</p>
+                    <a class="news__link button button_text button_arrow" href="../main/index.html#roofing" aria-label="Подробнее: Жидкие системы гидроизоляции">Подробнее <svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+                </div>
+            </article>
+        </div>
+        <p class="news__empty" data-news-empty hidden>Ничего не найдено. Измените запрос или выберите другую категорию.</p>
+        <div class="news__more"><button class="button button_outline_dark" type="button" data-news-more hidden>Показать ещё <span aria-hidden="true">↓</span></button></div>
+    </section>
+</main>
+<footer class="footer" id="footer">
+    <div class="footer__container main-container">
+        <div class="footer__main">
+            <div class="footer__brand"><a class="footer__logo" href="../main/index.html" aria-label="ПРУФ — на главную"><svg class="footer__logo-image" aria-hidden="true"><use href="#logo-proof"></use></svg></a><p class="footer__description">Гидроизоляция и ремонт<br>сложных промышленных<br>кровель.</p></div>
+            <nav class="footer__navigation" aria-label="Навигация в подвале">
+                <div class="footer__column"><h2 class="footer__title">Услуги</h2><ul class="footer__links"><li><a class="footer__link" href="../main/index.html#roofing">Устройство кровель</a></li><li><a class="footer__link" href="../main/index.html#services">Ремонт</a></li><li><a class="footer__link" href="../main/index.html#services">Гидроизоляция</a></li><li><a class="footer__link" href="../main/index.html#services">Обследование</a></li></ul></div>
+                <div class="footer__column"><h2 class="footer__title">Компания</h2><ul class="footer__links"><li><a class="footer__link" href="../main/index.html#projects">Объекты</a></li><li><a class="footer__link" href="../main/index.html#roofing">Технологии</a></li><li><a class="footer__link" href="../main/index.html#about">О компании</a></li><li><a class="footer__link" href="./index.html">Новости</a></li></ul></div>
+            </nav>
+            <div class="footer__contacts"><h2 class="footer__title">Контакты</h2><address class="footer__contact-list"><a class="footer__contact" href="tel:+74951504567"><svg aria-hidden="true"><use href="#ui-phone"></use></svg><span>+7 495 150-45-67</span></a><a class="footer__contact" href="mailto:info@proof48.ru"><svg aria-hidden="true"><use href="#ui-mail"></use></svg><span>info@proof48.ru</span></a></address></div>
+        </div>
+        <div class="footer__locations" aria-label="География работы"><svg class="footer__locations-icon" aria-hidden="true"><use href="#ui-map-pin"></use></svg><ul class="footer__locations-list"><li>Москва</li><li>Санкт-Петербург</li><li>Краснодар</li><li>Вся Россия</li></ul></div>
+    </div>
+</footer>
+</body>
+</html>
