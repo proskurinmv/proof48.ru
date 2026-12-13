@@ -86,7 +86,7 @@
         <div class="company__hero-decor" aria-hidden="true"></div>
         <div class="company__hero-container main-container">
             <div class="company__hero-content">
-                <section class="breadcrumbs__wrap main-container">
+                <section class="breadcrumbs__wrap">
                     <div class="breadcrumbs margin-table">
                         <div class="breadcrumbs__item">
                             <a href="/" itemprop="item">
@@ -195,17 +195,38 @@
             </div>
         </div>
     </section>
-    <section class="company__section company__section_dark" aria-labelledby="company-expertise-title">
+    <section class="company__section company__expertise-section" aria-labelledby="company-expertise-title">
         <div class="main-container">
-            <div class="company__section-heading" data-reveal>
-                <div><p class="company__eyebrow">Наш подход</p><h2 class="title-h2" id="company-expertise-title">Компетенции, которым можно доверять</h2></div>
-                <p>Учитываем особенности каждого объекта, условия эксплуатации и требования к организации работ.</p>
-            </div>
-            <div class="company__expertise">
-                <article data-reveal="card"><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-user-round"></use></svg><h3 class="title-h3">Квалифицированные специалисты</h3><p>Опыт работы в сложных условиях и с большими объёмами.</p></article>
-                <article data-reveal="card"><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-layers"></use></svg><h3 class="title-h3">Проверенные материалы</h3><p>Кровельные материалы и технологии под конкретную задачу.</p></article>
-                <article data-reveal="card"><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-settings"></use></svg><h3 class="title-h3">Действующее производство</h3><p>Организация работ без остановки производственных процессов.</p></article>
-                <article data-reveal="card"><svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-flask-conical"></use></svg><h3 class="title-h3">Ответственность за результат</h3><p>Соблюдение установленных сроков и гарантия на выполненные работы.</p></article>
+            <div class="company__expertise-panel">
+                <div class="company__section-heading company__expertise-heading" data-reveal>
+                    <div>
+                        <p class="company__eyebrow">Наш подход</p>
+                        <h2 class="title-h2" id="company-expertise-title">Компетенции, которым можно доверять</h2>
+                    </div>
+                    <p>Учитываем особенности каждого объекта, условия эксплуатации и требования к организации работ.</p>
+                </div>
+                <div class="company__expertise">
+                    <article class="company__expertise-card" data-reveal="card">
+                        <svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-user-round"></use></svg>
+                        <h3 class="title-h3">Квалифицированные специалисты</h3>
+                        <p>Опыт работы в сложных условиях и с большими объёмами.</p>
+                    </article>
+                    <article class="company__expertise-card" data-reveal="card">
+                        <svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-layers"></use></svg>
+                        <h3 class="title-h3">Проверенные материалы</h3>
+                        <p>Кровельные материалы и технологии под конкретную задачу.</p>
+                    </article>
+                    <article class="company__expertise-card" data-reveal="card">
+                        <svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-settings"></use></svg>
+                        <h3 class="title-h3">Действующее производство</h3>
+                        <p>Организация работ без остановки производственных процессов.</p>
+                    </article>
+                    <article class="company__expertise-card" data-reveal="card">
+                        <svg class="company__expertise-icon" aria-hidden="true"><use href="./images/icons.svg#ui-flask-conical"></use></svg>
+                        <h3 class="title-h3">Ответственность за результат</h3>
+                        <p>Соблюдение установленных сроков и гарантия на выполненные работы.</p>
+                    </article>
+                </div>
             </div>
         </div>
     </section>
@@ -247,10 +268,27 @@
                 </article></div>
         </div>
     </section>
-    <section class="company__section company__section_soft" aria-labelledby="company-objects-title">
-        <div class="company__objects main-container" data-reveal>
-            <div><p class="company__eyebrow">География и опыт</p><h2 class="title-h2" id="company-objects-title">Работаем на объектах по всей России</h2><p>Более 250 завершённых объектов, в том числе стратегически важные объекты и промышленные комплексы.</p><a class="button button_outline_dark button_arrow" href="../main/index.html#projects"><span>Смотреть наши объекты</span><svg class="" aria-hidden="true"><use href="./images/icons.svg#icon_arrow_right_3"></use></svg></a></div>
-            <ul class="company__object-list"><li>Промышленные предприятия</li><li>Складские комплексы</li><li>Сельскохозяйственные предприятия</li><li>Торговые центры</li><li>Бизнес-центры и коммерческие здания</li><li>Объекты государственных заказчиков</li></ul>
+    <section class="company__section company__section_soft company__objects-section" aria-labelledby="company-objects-title">
+        <img class="company__objects-background" src="./images/company-geography.webp"
+             alt="" aria-hidden="true" loading="lazy" decoding="async" data-motion-ignore>
+        <div class="company__objects main-container">
+            <div class="company__objects-content" data-reveal>
+                <p class="company__eyebrow">География и опыт</p>
+                <h2 class="title-h2" id="company-objects-title">Работаем на объектах по всей России</h2>
+                <p class="company__objects-description">Более 250 завершённых объектов, в том числе стратегически важные объекты и промышленные комплексы.</p>
+                <a class="button button_outline_dark button_arrow" href="../main/index.html#projects">
+                    <span>Смотреть наши объекты</span>
+                    <svg aria-hidden="true"><use href="./images/icons.svg#icon_arrow_right_3"></use></svg>
+                </a>
+            </div>
+            <ul class="company__object-list">
+                <li class="company__object-item" data-reveal="card">Промышленные предприятия</li>
+                <li class="company__object-item" data-reveal="card">Складские комплексы</li>
+                <li class="company__object-item" data-reveal="card">Сельскохозяйственные предприятия</li>
+                <li class="company__object-item" data-reveal="card">Торговые центры</li>
+                <li class="company__object-item" data-reveal="card">Бизнес-центры и коммерческие здания</li>
+                <li class="company__object-item" data-reveal="card">Объекты государственных заказчиков</li>
+            </ul>
         </div>
     </section>
     <section class="company__contact" id="company-contacts" aria-labelledby="company-contact-title">

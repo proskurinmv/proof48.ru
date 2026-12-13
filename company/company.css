@@ -253,8 +253,58 @@ html:has(.company__hero) {
     color: var(--color-text-secondary);
 }
 
-.company__section_dark .company__section-heading > p, .company__expertise p {
+.company__section_dark .company__section-heading > p {
     color: var(--white-alpha-70);
+}
+
+/* Company: expertise */
+.company__expertise-section {
+    padding-block: 0;
+}
+
+.company__expertise-panel {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: clamp(var(--space-24), 4vw, var(--space-60));
+    border-radius: var(--radius-lg);
+    background: var(--color-bg-inverse);
+    color: var(--color-text-inverse);
+}
+
+/* Existing industrial roof photo, subdued for readable text. */
+.company__expertise-panel::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 0 44%;
+    pointer-events: none;
+    background: url("./images/company-roof.webp") center 65% / cover no-repeat;
+    opacity: .25;
+    mask-image: linear-gradient(110deg, transparent 4%, #000 95%);
+}
+
+.company__expertise-heading {
+    margin-bottom: var(--space-32);
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+    align-items: end;
+}
+
+.company__expertise-heading > p,
+.company__expertise-card > p {
+    color: var(--white-alpha-70);
+    line-height: var(--lh-relaxed);
+}
+
+.company__expertise-section .company__eyebrow,
+.company__objects-section .company__eyebrow {
+    font-size: var(--fz-base);
+    text-transform: none;
+    line-height: normal;
+}
+
+.company__objects-section .company__eyebrow {
+    color: var(--color-text-accent);
 }
 
 .company__expertise {
@@ -263,32 +313,39 @@ html:has(.company__hero) {
     border-top: 1px solid var(--color-border-inverse);
 }
 
-.company__expertise article {
+.company__expertise-card {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: var(--space-16);
-    padding: var(--space-24);
+    gap: var(--space-12);
+    min-width: 0;
+    padding: var(--space-32) var(--space-24) var(--space-8);
 }
 
-.company__expertise article:first-child {
+.company__expertise-card:first-child {
     padding-left: 0;
 }
 
-.company__expertise article + article {
+.company__expertise-card:last-child {
+    padding-right: 0;
+}
+
+.company__expertise-card + .company__expertise-card {
     border-left: 1px solid var(--color-border-inverse);
 }
 
 .company__expertise-icon {
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
     color: var(--color-primary);
     stroke: currentColor;
     fill: none;
     stroke-width: 1.5;
+    margin-bottom: var(--space-4);
 }
 
-.company__expertise p {
+.company__expertise-card > p {
     font-size: var(--fz-md);
 }
 
@@ -339,26 +396,148 @@ html:has(.company__hero) {
     border-radius: var(--radius-full);
 }
 
-.company__objects {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-60);
-    align-items: center;
+/* Company: geography and project experience */
+.company__objects-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: clamp(480px, 38vw, 600px);
+    padding-block: clamp(var(--space-40), 5vw, var(--space-80)) clamp(var(--space-80), 10vw, 160px);
+    background: var(--color-bg-soft);
 }
 
-.company__objects p:not(.company__eyebrow) {
-    margin-block: var(--space-20) var(--space-24);
-    color: var(--color-text-secondary);
+.company__objects-background {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right bottom;
+    pointer-events: none;
+}
+
+/* Readability veil: light copy area, darker list area. */
+.company__objects-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        linear-gradient(90deg,
+            var(--color-bg-soft) 0%,
+            color-mix(in srgb, var(--color-bg-soft) 96%, transparent) 33%,
+            color-mix(in srgb, var(--color-bg-soft) 91%, transparent) 43%,
+            transparent 58%),
+        linear-gradient(180deg,
+            color-mix(in srgb, var(--teal-950) 58%, transparent) 0%,
+            color-mix(in srgb, var(--teal-950) 34%, transparent) 57%,
+            transparent 100%);
+}
+
+.company__objects {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+    gap: clamp(var(--space-40), 8vw, 144px);
+    align-items: start;
+}
+
+.company__objects-content {
+    min-width: 0;
+    max-width: 650px;
+}
+
+.company__objects-section .title-h2 {
+    font-size: clamp(var(--fz-4xl), 3.4vw, var(--fz-6xl));
+    text-wrap: initial;
+}
+
+.company__objects-description {
+    margin-block: var(--space-20) var(--space-32);
+    color: var(--gray-800);
+    line-height: var(--lh-relaxed);
+    max-width: 54ch;
 }
 
 .company__object-list {
-    border-top: 1px solid var(--color-border-strong);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
 }
 
-.company__object-list li {
-    padding-block: var(--space-16);
-    border-bottom: 1px solid var(--color-border-strong);
-    font-weight: var(--fw-medium);
+.company__object-item {
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-16);
+    padding-block: var(--space-12);
+    border-bottom: 1px solid color-mix(in srgb, var(--white) 28%, transparent);
+    font-size: var(--fz-lg);
+    font-weight: var(--fw-semibold);
+    color: var(--color-text-inverse);
+    overflow-wrap: anywhere;
+}
+
+.company__object-item::before {
+    content: "";
+    width: 3px;
+    height: 18px;
+    justify-self: center;
+    background: var(--color-primary);
+    transform: skewX(-24deg);
+}
+
+.company__object-item:last-child {
+    border-bottom: 0;
+}
+
+@media (max-width: 960px) {
+    .company__objects-section {
+        min-height: 0;
+        padding-block: var(--section-space-lg);
+    }
+
+    .company__objects-background,
+    .company__objects-section::before {
+        display: none;
+    }
+
+    .company__objects-section .title-h2 {
+        font-size: clamp(var(--fz-3xl), 5vw, var(--fz-5xl));
+    }
+
+    .company__objects-content {
+        max-width: none;
+    }
+
+    .company__object-list {
+        padding: var(--space-24) var(--space-24) var(--space-100);
+        border-radius: var(--radius-md);
+        background:
+            linear-gradient(180deg,
+                color-mix(in srgb, var(--teal-950) 88%, transparent) 0%,
+                color-mix(in srgb, var(--teal-950) 77%, transparent) 65%,
+                transparent 100%),
+            url("./images/company-geography.webp") right bottom / cover no-repeat,
+            var(--teal-950);
+    }
+
+    .company__object-item {
+        font-size: var(--fz-base);
+    }
+}
+
+@media (max-width: 576px) {
+    .company__object-list {
+        padding: var(--space-20) var(--space-16) var(--space-80);
+    }
+
+    .company__object-item {
+        gap: var(--space-12);
+        font-size: var(--fz-md);
+    }
 }
 
 .company__contact {
@@ -421,12 +600,16 @@ html:has(.company__hero) {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .company__expertise article:nth-child(odd) {
+    .company__expertise-card:nth-child(odd) {
         border-left: 0;
         padding-left: 0;
     }
 
-    .company__expertise article:nth-child(n+3) {
+    .company__expertise-card:nth-child(even) {
+        padding-right: 0;
+    }
+
+    .company__expertise-card:nth-child(n+3) {
         border-top: 1px solid var(--color-border-inverse);
     }
 
@@ -441,11 +624,21 @@ html:has(.company__hero) {
         grid-template-columns: minmax(0, 1fr);
     }
 
-    .company__expertise article, .company__expertise article:nth-child(odd) {
+    .company__expertise-panel::before {
+        inset: 0;
+        opacity: .13;
+    }
+
+    .company__objects-content .button {
+        white-space: normal;
+        max-width: 100%;
+    }
+
+    .company__expertise-card, .company__expertise-card:nth-child(odd) {
         padding: var(--space-20) 0;
     }
 
-    .company__expertise article + article {
+    .company__expertise-card + .company__expertise-card {
         border-left: 0;
         border-top: 1px solid var(--color-border-inverse);
     }
