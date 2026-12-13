@@ -13,14 +13,18 @@ html:has(.company__hero) {
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    color: var(--color-text-inverse);
-    padding-block: calc(var(--space-100) + var(--space-40)) var(--space-40);
-    background: var(--color-bg-inverse);
+    box-sizing: border-box;
     display: flex;
     align-items: stretch;
+    min-height: 100svh;
+    height: auto;
+    padding-block: calc(110px + clamp(12px, 3svh, var(--space-40)))
+    clamp(12px, 3svh, var(--space-40));
+    color: var(--color-text-inverse);
+    background: var(--color-bg-inverse);
 
     @media (max-width: 576px) {
-        padding-block: calc(var(--space-80) + var(--space-20)) var(--space-20);
+        padding-block: calc(90px + var(--space-12)) var(--space-12);
     }
 }
 
@@ -71,13 +75,19 @@ html:has(.company__hero) {
     z-index: 1;
     display: flex;
     flex-direction: column;
-    height: 100%;
+    height: auto;
+    min-width: 0;
+}
+
+.company__hero-content {
+    min-width: 0;
+    flex-shrink: 0;
 }
 
 .company__hero-description {
     margin-bottom: var(--section-space-lg);
     color: var(--color-text-inverse);
-    font-size: var(--fz-xl);
+    font-size: clamp(var(--fz-base), 2.4svh, var(--fz-xl));
     max-width: 59ch;
 
     @media (max-width: 576px) {
@@ -88,8 +98,19 @@ html:has(.company__hero) {
 .company__hero-actions {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: var(--section-space-sm);
-    margin-bottom: var(--section-space-lg);
+    margin-bottom: clamp(16px, 4svh, var(--section-space-lg));
+}
+
+.company__hero-actions .button {
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+}
+
+.company__hero-actions .button svg {
+    flex-shrink: 0;
 }
 
 @media (max-width: 768px) {
@@ -257,17 +278,6 @@ html:has(.company__hero) {
     color: var(--white-alpha-70);
     line-height: var(--lh-relaxed);
     margin-bottom: var(--section-space-md);
-}
-
-.company__expertise-section .company__eyebrow,
-.company__objects-section .company__eyebrow {
-    font-size: var(--fz-base);
-    text-transform: none;
-    line-height: normal;
-}
-
-.company__objects-section .company__eyebrow {
-    color: var(--color-text-accent);
 }
 
 .company__expertise {
@@ -613,20 +623,89 @@ html:has(.company__hero) {
     }
 }
 
-/* Company Hero: statistics. */
+/* Company Hero: statistics and compact layout. */
+.company__hero .stats {
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
 @media (min-width: 769px) {
     .company__hero .stats__list {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
-    .company__hero .stats__item {
-        flex: 1 1 0;
-        min-width: 0;
+    .company__hero .stats__item:nth-child(2) {
+        border-right: 1px solid var(--color-border-inverse);
+    }
+}
 
-        @media (min-width: 576px) {
-            &:last-child {
-                flex-direction: column;
-            }
-        }
+@media (max-height: 850px) {
+    .company__hero .breadcrumbs__wrap {
+        gap: var(--space-12);
+        padding-bottom: var(--space-16);
+    }
+
+    .company__hero-actions .button {
+        min-height: 44px;
+        padding-block: var(--space-12);
+    }
+
+    .company__hero .stats__item {
+        padding-block: var(--space-8);
+        gap: var(--space-8);
+    }
+
+    .company__hero .stats__icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .company__hero .stats__value {
+        font-size: var(--fz-2xl);
+    }
+
+    .company__hero .stats__description {
+        font-size: var(--fz-md);
+    }
+}
+
+@media (max-width: 900px) {
+    .company__hero .stats__item {
+        padding-inline: var(--space-8);
+        gap: var(--space-8);
+    }
+
+    .company__hero .stats__item:first-child {
+        padding-inline-start: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .company__hero .stats__item:nth-child(odd) {
+        padding-inline-start: 0;
+    }
+
+    .company__hero .stats__item:nth-child(even) {
+        padding-inline-end: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .company__hero .stats__item {
+        padding-block: var(--space-8);
+    }
+
+    .company__hero .stats__icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .company__hero .stats__value {
+        font-size: var(--fz-xl);
+    }
+
+    .company__hero .stats__description {
+        font-size: var(--fz-sm);
+        overflow-wrap: anywhere;
     }
 }
