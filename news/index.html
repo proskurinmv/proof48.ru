@@ -118,331 +118,149 @@
             </div>
         </section>
     </div>
-    <section class="main-container js-tabs" data-search aria-label="Публикации">
-        <div class="news__controls">
-            <div class="js-tabs-header" role="group" aria-label="Категории публикаций">
-                <button class="js-tab active" type="button" data-tab="all">Все материалы
-                </button>
-                <button class="js-tab" type="button" data-tab="projects">Объекты
-                </button>
-                <button class="js-tab" type="button" data-tab="technology">Технологии
-                </button>
-                <button class="js-tab" type="button" data-tab="company">Компания
-                </button>
-            </div>
-            <label class="search">
-                <svg aria-hidden="true">
-                    <use href="#icon_loop"></use>
-                </svg>
-                <input type="search" data-search-input placeholder="Поиск по материалам"
-                       aria-label="Поиск по материалам">
-            </label>
-        </div>
-        <!-- Материалы взяты из разделов главной страницы. Замените на подтверждённые новости и их URL при подключении CMS. -->
-        <div class="js-tab-content js-tab-active" data-search-group data-tab-content="all">
-            <div class="news__grid">
-                <article class="news__card news__card--featured" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#knowledge"
-                       aria-label="Как выбрать систему для промышленной кровли">
-                        <div class="news__media"><img src="../main/images/knowledge/img.png"
-                                                      alt="" loading="eager"
-                                                      decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Технологии</span></div>
-                            <h2 class="news__card-title">Как выбрать систему для промышленной кровли</h2>
-                            <p class="news__card-text">Что учитывать: основание, влажность, оборудование, режим
-                                эксплуатации и
-                                состояние узлов.</p>
-                            <span class="button button_primary button_arrow" aria-hidden="true">Подробнее
+    <section class="main-container news__grid" data-search aria-label="Публикации">
+        <article class="news__card" data-search-item>
+            <a class="news__card-link" href="../main/index.html#knowledge"
+               aria-label="Как выбрать систему для промышленной кровли">
+                <div class="news__media"><img src="../main/images/knowledge/img.png"
+                                              alt="" loading="eager"
+                                              decoding="async"></div>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Технологии</span></div>
+                    <h2 class="news__card-title">Как выбрать систему для промышленной кровли</h2>
+                    <p class="news__card-text">Что учитывать: основание, влажность, оборудование, режим
+                        эксплуатации и
+                        состояние узлов.</p>
+                    <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
                                 <svg aria-hidden="true">
                                     <use href="#icon_arrow_right_3"></use>
                                 </svg>
                             </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#roofing"
-                       aria-label="Рулонные кровельные системы">
-                        <div class="news__media"><img
-                                src="../main/images/roofing-systems/bitumen-rolls.webp" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Технологии</span></div>
-                            <h2 class="news__card-title">Рулонные кровельные системы</h2>
-                            <p class="news__card-text">Материалы и решения для промышленных кровель.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
+                </div>
+            </a>
+        </article>
+        <article class="news__card" data-search-item>
+            <a class="news__card-link" href="../main/index.html#roofing"
+               aria-label="Рулонные кровельные системы">
+                <div class="news__media"><img
+                        src="../main/images/roofing-systems/bitumen-rolls.webp" alt="" loading="lazy"
+                        decoding="async"></div>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Технологии</span></div>
+                    <h2 class="news__card-title">Рулонные кровельные системы</h2>
+                    <p class="news__card-text">Материалы и решения для промышленных кровель.</p>
+                    <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
                                 <svg aria-hidden="true">
                                     <use href="#icon_arrow_right_3"></use>
                                 </svg>
                             </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#projects" aria-label="Промышленные объекты">
-                        <div class="news__media"><img
-                                src="../main/images/projects-gallery/project-production.webp" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Объекты</span></div>
-                            <h2 class="news__card-title">Промышленные объекты</h2>
-                            <p class="news__card-text">Галерея объектов и кровельных решений.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
+                </div>
+            </a>
+        </article>
+        <article class="news__card" data-search-item>
+            <a class="news__card-link" href="../main/index.html#projects" aria-label="Промышленные объекты">
+                <div class="news__media"><img
+                        src="../main/images/projects-gallery/project-production.webp" alt="" loading="lazy"
+                        decoding="async"></div>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Объекты</span></div>
+                    <h2 class="news__card-title">Промышленные объекты</h2>
+                    <p class="news__card-text">Галерея объектов и кровельных решений.</p>
+                    <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
                                 <svg aria-hidden="true">
                                     <use href="#icon_arrow_right_3"></use>
                                 </svg>
                             </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#about" aria-label="О компании ПРУФ">
-                        <div class="news__media"><img
-                                src="../main/images/about/proof-workers-roof-sunset.png" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Компания</span></div>
-                            <h2 class="news__card-title">О компании ПРУФ</h2>
-                            <p class="news__card-text">Гидроизоляция и ремонт сложных промышленных кровель.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
+                </div>
+            </a>
+        </article>
+        <article class="news__card" data-search-item>
+            <a class="news__card-link" href="../main/index.html#about" aria-label="О компании ПРУФ">
+                <div class="news__media"><img
+                        src="../main/images/about/proof-workers-roof-sunset.png" alt="" loading="lazy"
+                        decoding="async"></div>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Компания</span></div>
+                    <h2 class="news__card-title">О компании ПРУФ</h2>
+                    <p class="news__card-text">Гидроизоляция и ремонт сложных промышленных кровель.</p>
+                    <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
                                 <svg aria-hidden="true">
                                     <use href="#icon_arrow_right_3"></use>
                                 </svg>
                             </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#roofing"
-                       aria-label="Мембранные кровельные системы">
-                        <div class="news__media"><img
-                                src="../main/images/roofing-systems/membrane-roofing.webp" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Технологии</span></div>
-                            <h2 class="news__card-title">Мембранные кровельные системы</h2>
-                            <p class="news__card-text">Решения для устройства и ремонта кровель.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
+                </div>
+            </a>
+        </article>
+        <article class="news__card" data-search-item>
+            <a class="news__card-link" href="../main/index.html#roofing"
+               aria-label="Мембранные кровельные системы">
+                <div class="news__media"><img
+                        src="../main/images/roofing-systems/membrane-roofing.webp" alt="" loading="lazy"
+                        decoding="async"></div>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Технологии</span></div>
+                    <h2 class="news__card-title">Мембранные кровельные системы</h2>
+                    <p class="news__card-text">Решения для устройства и ремонта кровель.</p>
+                    <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
                                 <svg aria-hidden="true">
                                     <use href="#icon_arrow_right_3"></use>
                                 </svg>
                             </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#projects" aria-label="Логистические комплексы">
-                        <div class="news__media"><img
-                                src="../main/images/projects-gallery/project-warehouse.webp" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Объекты</span></div>
-                            <h2 class="news__card-title">Логистические комплексы</h2>
-                            <p class="news__card-text">Промышленные кровли и особенности объектов.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
+                </div>
+            </a>
+        </article>
+        <article class="news__card" data-search-item>
+            <a class="news__card-link" href="../main/index.html#projects" aria-label="Логистические комплексы">
+                <div class="news__media"><img
+                        src="../main/images/projects-gallery/project-warehouse.webp" alt="" loading="lazy"
+                        decoding="async"></div>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Объекты</span></div>
+                    <h2 class="news__card-title">Логистические комплексы</h2>
+                    <p class="news__card-text">Промышленные кровли и особенности объектов.</p>
+                    <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
                                 <svg aria-hidden="true">
                                     <use href="#icon_arrow_right_3"></use>
                                 </svg>
                             </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#services" aria-label="Обследование кровли">
-                        <div class="news__media"><img
-                                src="../main/images/technical-solution/roof-inspection-tablet.png" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Технологии</span></div>
-                            <h2 class="news__card-title">Обследование кровли</h2>
-                            <p class="news__card-text">Технический подход к оценке состояния кровли.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
+                </div>
+            </a>
+        </article>
+        <article class="news__card" data-search-item>
+            <a class="news__card-link" href="../main/index.html#services" aria-label="Обследование кровли">
+                <div class="news__media"><img
+                        src="../main/images/technical-solution/roof-inspection-tablet.png" alt="" loading="lazy"
+                        decoding="async"></div>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Технологии</span></div>
+                    <h2 class="news__card-title">Обследование кровли</h2>
+                    <p class="news__card-text">Технический подход к оценке состояния кровли.</p>
+                    <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
                                 <svg aria-hidden="true">
                                     <use href="#icon_arrow_right_3"></use>
                                 </svg>
                             </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#roofing"
-                       aria-label="Жидкие системы гидроизоляции">
-                        <div class="news__media"><img
-                                src="../main/images/roofing-systems/liquid-systems.webp" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Технологии</span></div>
-                            <h2 class="news__card-title">Жидкие системы гидроизоляции</h2>
-                            <p class="news__card-text">Кровельные решения компании ПРУФ.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
+                </div>
+            </a>
+        </article>
+        <article class="news__card" data-search-item>
+            <a class="news__card-link" href="../main/index.html#roofing"
+               aria-label="Жидкие системы гидроизоляции">
+                <div class="news__media"><img
+                        src="../main/images/roofing-systems/liquid-systems.webp" alt="" loading="lazy"
+                        decoding="async"></div>
+                <div class="news__card-body">
+                    <div class="news__meta"><span class="news__category">Технологии</span></div>
+                    <h2 class="news__card-title">Жидкие системы гидроизоляции</h2>
+                    <p class="news__card-text">Кровельные решения компании ПРУФ.</p>
+                    <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
                                 <svg aria-hidden="true">
                                     <use href="#icon_arrow_right_3"></use>
                                 </svg>
                             </span>
-                        </div>
-                    </a>
-                </article>
-            </div>
-            <p class="search__empty" data-search-empty role="status" hidden>Ничего не найдено.</p>
-        </div>
-        <div class="js-tab-content" data-search-group data-tab-content="projects">
-            <div class="news__grid">
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#projects" aria-label="Промышленные объекты">
-                        <div class="news__media"><img
-                                src="../main/images/projects-gallery/project-production.webp" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Объекты</span></div>
-                            <h2 class="news__card-title">Промышленные объекты</h2>
-                            <p class="news__card-text">Галерея объектов и кровельных решений.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
-                                <svg aria-hidden="true">
-                                    <use href="#icon_arrow_right_3"></use>
-                                </svg>
-                            </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#projects" aria-label="Логистические комплексы">
-                        <div class="news__media"><img
-                                src="../main/images/projects-gallery/project-warehouse.webp" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Объекты</span></div>
-                            <h2 class="news__card-title">Логистические комплексы</h2>
-                            <p class="news__card-text">Промышленные кровли и особенности объектов.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
-                                <svg aria-hidden="true">
-                                    <use href="#icon_arrow_right_3"></use>
-                                </svg>
-                            </span>
-                        </div>
-                    </a>
-                </article>
-            </div>
-            <p class="search__empty" data-search-empty role="status" hidden>Ничего не найдено.</p>
-        </div>
-        <div class="js-tab-content" data-search-group data-tab-content="technology">
-            <div class="news__grid">
-                <article class="news__card news__card--featured" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#knowledge"
-                       aria-label="Как выбрать систему для промышленной кровли">
-                        <div class="news__media"><img src="../main/images/knowledge/img.png"
-                                                      alt="" loading="eager"
-                                                      decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Технологии</span></div>
-                            <h2 class="news__card-title">Как выбрать систему для промышленной кровли</h2>
-                            <p class="news__card-text">Что учитывать: основание, влажность, оборудование, режим
-                                эксплуатации и
-                                состояние узлов.</p>
-                            <span class="news__link button button_primary button_arrow" aria-hidden="true">Подробнее
-                                <svg aria-hidden="true">
-                                    <use href="#icon_arrow_right_3"></use>
-                                </svg>
-                            </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#roofing"
-                       aria-label="Рулонные кровельные системы">
-                        <div class="news__media"><img
-                                src="../main/images/roofing-systems/bitumen-rolls.webp" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Технологии</span></div>
-                            <h2 class="news__card-title">Рулонные кровельные системы</h2>
-                            <p class="news__card-text">Материалы и решения для промышленных кровель.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
-                                <svg aria-hidden="true">
-                                    <use href="#icon_arrow_right_3"></use>
-                                </svg>
-                            </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#roofing"
-                       aria-label="Мембранные кровельные системы">
-                        <div class="news__media"><img
-                                src="../main/images/roofing-systems/membrane-roofing.webp" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Технологии</span></div>
-                            <h2 class="news__card-title">Мембранные кровельные системы</h2>
-                            <p class="news__card-text">Решения для устройства и ремонта кровель.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
-                                <svg aria-hidden="true">
-                                    <use href="#icon_arrow_right_3"></use>
-                                </svg>
-                            </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#services" aria-label="Обследование кровли">
-                        <div class="news__media"><img
-                                src="../main/images/technical-solution/roof-inspection-tablet.png" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Технологии</span></div>
-                            <h2 class="news__card-title">Обследование кровли</h2>
-                            <p class="news__card-text">Технический подход к оценке состояния кровли.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
-                                <svg aria-hidden="true">
-                                    <use href="#icon_arrow_right_3"></use>
-                                </svg>
-                            </span>
-                        </div>
-                    </a>
-                </article>
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#roofing"
-                       aria-label="Жидкие системы гидроизоляции">
-                        <div class="news__media"><img
-                                src="../main/images/roofing-systems/liquid-systems.webp" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Технологии</span></div>
-                            <h2 class="news__card-title">Жидкие системы гидроизоляции</h2>
-                            <p class="news__card-text">Кровельные решения компании ПРУФ.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
-                                <svg aria-hidden="true">
-                                    <use href="#icon_arrow_right_3"></use>
-                                </svg>
-                            </span>
-                        </div>
-                    </a>
-                </article>
-            </div>
-            <p class="search__empty" data-search-empty role="status" hidden>Ничего не найдено.</p>
-        </div>
-        <div class="js-tab-content" data-search-group data-tab-content="company">
-            <div class="news__grid">
-                <article class="news__card" data-search-item>
-                    <a class="news__card-link" href="../main/index.html#about" aria-label="О компании ПРУФ">
-                        <div class="news__media"><img
-                                src="../main/images/about/proof-workers-roof-sunset.png" alt="" loading="lazy"
-                                decoding="async"></div>
-                        <div class="news__card-body">
-                            <div class="news__meta"><span class="news__category">Компания</span></div>
-                            <h2 class="news__card-title">О компании ПРУФ</h2>
-                            <p class="news__card-text">Гидроизоляция и ремонт сложных промышленных кровель.</p>
-                            <span class="news__link button button_text button_arrow" aria-hidden="true">Подробнее
-                                <svg aria-hidden="true">
-                                    <use href="#icon_arrow_right_3"></use>
-                                </svg>
-                            </span>
-                        </div>
-                    </a>
-                </article>
-            </div>
-            <p class="search__empty" data-search-empty role="status" hidden>Ничего не найдено.</p>
-        </div>
+                </div>
+            </a>
+        </article>
     </section>
 </main>
 <footer class="footer" id="footer">
