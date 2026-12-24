@@ -2,6 +2,8 @@ html:has(.hero) {
     scrollbar-gutter: auto;
 }
 
+
+
 .hero {
     position: relative;
     isolation: isolate;
@@ -11,8 +13,7 @@ html:has(.hero) {
     align-items: stretch;
     min-height: 100svh;
     height: auto;
-    padding-block: calc(110px + clamp(12px, 3svh, var(--space-40)))
-    clamp(12px, 3svh, var(--space-40));
+    padding-block: calc(110px + clamp(12px, 3svh, var(--space-40))) clamp(12px, 3svh, var(--space-40));
     color: var(--color-text-inverse);
     background: var(--color-bg-inverse);
 }
@@ -35,12 +36,11 @@ html:has(.hero) {
 
 .hero__veil {
     z-index: -2;
-    background:
-            linear-gradient(90deg,
-            color-mix(in srgb, var(--color-bg-inverse) 94%, transparent),
-            color-mix(in srgb, var(--color-bg-inverse) 70%, transparent) 42%,
-            color-mix(in srgb, var(--color-bg-inverse) 10%, transparent) 100%),
-            linear-gradient(0deg,
+    background: linear-gradient(90deg,
+    color-mix(in srgb, var(--color-bg-inverse) 94%, transparent),
+    color-mix(in srgb, var(--color-bg-inverse) 70%, transparent) 42%,
+    color-mix(in srgb, var(--color-bg-inverse) 10%, transparent) 100%),
+    linear-gradient(0deg,
             color-mix(in srgb, var(--color-bg-inverse) 86%, transparent),
             transparent 45%);
 }
@@ -48,12 +48,11 @@ html:has(.hero) {
 .hero__decor {
     z-index: -1;
     opacity: .55;
-    background:
-            linear-gradient(124deg,
-            transparent 0 79.5%,
-            color-mix(in srgb, var(--teal-500) 72%, transparent) 79.5% 88.5%,
-            transparent 88.5%),
-            linear-gradient(124deg,
+    background: linear-gradient(124deg,
+    transparent 0 79.5%,
+    color-mix(in srgb, var(--teal-500) 72%, transparent) 79.5% 88.5%,
+    transparent 88.5%),
+    linear-gradient(124deg,
             transparent 0 88.5%,
             color-mix(in srgb, var(--teal-800) 68%, transparent) 88.5% 100%);
 }

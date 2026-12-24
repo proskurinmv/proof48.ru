@@ -4,6 +4,13 @@
     flex-direction: column;
     gap: var(--section-space-sm);
     padding-bottom: var(--section-space-md);
+    padding-block: calc(var(--space-100) + var(--space-40)) var(--space-40);
+
+    @media (max-width: 576px) {
+
+        padding-block: calc(var(--space-80) + var(--space-20)) var(--space-20);
+ 
+    }
 
     h1 {
         font-size: clamp(var(--fz-4xl), 5.1vw, calc(var(--fz-6xl) * 1.45));
@@ -23,11 +30,15 @@
     scrollbar-width: none;
     white-space: nowrap;
     z-index: 1;
+    gap: 8px;
 }
 
 .breadcrumbs__item {
     align-items: center;
     display: flex;
+    gap: 8px;
+    color: var(--color-text-disabled);
+    transition: .3s;
 
     span {
         font-size: var(--fz-base);
@@ -49,8 +60,7 @@
 
 
 .breadcrumbs__item a {
-    color: var(--color-text-disabled);
-    transition: .3s;
+
 
     &:hover {
         color: var(--color-primary-hover);
@@ -59,17 +69,7 @@
 
 
 .breadcrumbs__item:last-child a {
-    font-weight: var(--fw-semibold);
     color: var(--color-border-disabled);
     cursor: unset;
 }
 
-
-.breadcrumbs__icon-arrow {
-    fill: var(--color-text-disabled);
-    stroke: var(--color-text-disabled);
-    flex-shrink: 0;
-    height: 8px;
-    margin: 0 4px;
-    width: 8px;
-}

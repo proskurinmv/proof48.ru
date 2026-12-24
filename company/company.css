@@ -10,7 +10,6 @@ html:has(.company__hero) {
 }
 
 .company__hero {
-    position: relative;
     isolation: isolate;
     overflow: hidden;
     box-sizing: border-box;
@@ -18,14 +17,9 @@ html:has(.company__hero) {
     align-items: stretch;
     min-height: 100svh;
     height: auto;
-    padding-block: calc(110px + clamp(12px, 3svh, var(--space-40)))
-    clamp(12px, 3svh, var(--space-40));
     color: var(--color-text-inverse);
     background: var(--color-bg-inverse);
 
-    @media (max-width: 576px) {
-        padding-block: calc(90px + var(--space-12)) var(--space-12);
-    }
 }
 
 .company__hero-image, .company__hero-veil {
@@ -80,8 +74,14 @@ html:has(.company__hero) {
 }
 
 .company__hero-content {
-    min-width: 0;
-    flex-shrink: 0;
+    h1 {
+        font-size: clamp(var(--fz-4xl), 5.1vw, calc(var(--fz-6xl) * 1.45));
+        margin-bottom: var(--section-space-md);
+
+        span {
+            color: var(--color-primary);
+        }
+    }
 }
 
 .company__hero-description {

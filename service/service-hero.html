@@ -80,7 +80,33 @@
         </button>
     </div>
 </header>
-
+<section class="breadcrumbs__wrap main-container">
+    <div class="breadcrumbs margin-table">
+        <div class="breadcrumbs__item">
+            <a href="/" itemprop="item">
+                        <span itemprop="name">
+              Главная
+                        </span>
+            </a>
+        </div>
+        <div class="breadcrumbs__item">
+            /
+            <a href="/" itemprop="item">
+                        <span itemprop="name">
+              Услуги
+                        </span>
+            </a>
+        </div>
+        <div class="breadcrumbs__item">
+            /
+            <a href="/" itemprop="item">
+                        <span itemprop="name">
+      Устройство промышленных кровель
+                        </span>
+            </a>
+        </div>
+    </div>
+</section>
 <main class="service-page">
     <section class="service-page__hero" id="home"
              aria-labelledby="hero-title">
@@ -93,46 +119,12 @@
 
         <div class="service-page__hero-veil" aria-hidden="true"></div>
         <div class="service-page__hero-decor" aria-hidden="true"></div>
-
         <div class="service-page__hero-container main-container">
 
             <div class="service-page__hero-content">
-                <section class="breadcrumbs__wrap main-container">
-                    <div class="breadcrumbs margin-table">
-                        <div class="breadcrumbs__item">
-                            <a href="/" itemprop="item">
-                        <span itemprop="name">
-              Главная
-                        </span>
-                            </a>
-                        </div>
-                        <div class="breadcrumbs__item">
-                            <svg class="breadcrumbs__icon-arrow">
-                                <use xlink:href="#icon_arrow_right"></use>
-                            </svg>
-                            <a href="/" itemprop="item">
-                        <span itemprop="name">
-              Услуги
-                        </span>
-                            </a>
-                        </div>
-                        <div class="breadcrumbs__item">
-                            <svg class="breadcrumbs__icon-arrow">
-                                <use xlink:href="#icon_arrow_right"></use>
-                            </svg>
-                            <a href="/" itemprop="item">
-                        <span itemprop="name">
-      Устройство промышленных кровель
-                        </span>
-                            </a>
-                        </div>
-
-                    </div>
-                    <h1 class="title-h1">
-                        Устройство промышленных кровель <span>под ключ</span>
-                    </h1>
-                </section>
-
+                <h1 class="title-h1">
+                    Устройство промышленных кровель <span>под ключ</span>
+                </h1>
                 <p class="service-page__hero-description">
                     Проектируем и выполняем кровельные системы
                     для производственных, складских, логистических
@@ -176,35 +168,28 @@
                 <div class="service-page__hero-form-fields">
 
                     <label class="service-page__hero-field">
-                    <span class="service-page__hero-label">
-                        Площадь кровли, м²
-                    </span>
                         <input class="service-page__hero-input"
                                type="number"
                                name="roof-area"
                                min="500"
                                step="1"
                                inputmode="numeric"
-                               placeholder="Например, 8500"
+                               placeholder="Площадь кровли, м²"
                                required>
                     </label>
 
                     <label class="service-page__hero-field">
-                    <span class="service-page__hero-label">
-                        Город / регион
-                    </span>
+
                         <input class="service-page__hero-input"
                                type="text"
                                name="region"
                                autocomplete="address-level1"
-                               placeholder="Москва"
+                               placeholder="Город / регион"
                                required>
                     </label>
 
                     <label class="service-page__hero-field">
-                    <span class="service-page__hero-label">
-                        Телефон
-                    </span>
+
                         <input class="service-page__hero-input"
                                type="tel"
                                name="phone"
