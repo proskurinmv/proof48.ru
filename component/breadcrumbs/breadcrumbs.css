@@ -3,13 +3,12 @@
     display: flex;
     flex-direction: column;
     gap: var(--section-space-sm);
-    padding-bottom: var(--section-space-md);
     padding-block: calc(var(--space-100) + var(--space-40)) var(--space-40);
 
     @media (max-width: 576px) {
 
         padding-block: calc(var(--space-80) + var(--space-20)) var(--space-20);
- 
+
     }
 
     h1 {
@@ -73,3 +72,38 @@
     cursor: unset;
 }
 
+/* Breadcrumbs over a dark hero */
+.breadcrumbs__wrap_inverse {
+    grid-column: 1;
+    grid-row: 1;
+    position: relative;
+    z-index: 1;
+    align-self: start;
+    justify-self: stretch;
+    min-width: 0;
+    margin-inline: auto;
+
+    .breadcrumbs {
+        margin: 0;
+    }
+
+    .breadcrumbs__item {
+        color: var(--white-alpha-70);
+
+        a {
+            color: inherit;
+
+            &:hover {
+                color: var(--color-primary);
+            }
+        }
+
+        &:last-child a {
+            color: var(--color-text-inverse);
+        }
+    }
+
+    :focus-visible {
+        outline-color: var(--color-text-inverse);
+    }
+}

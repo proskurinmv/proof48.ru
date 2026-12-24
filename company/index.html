@@ -20,7 +20,7 @@
     <script src="../header/header.js" defer></script>
     <script src="../component/stats/stats.js" defer></script>
 </head>
-<body>
+<body class="company-page">
 <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
 <header class="header" data-header>
     <div class="header__container main-container">
@@ -81,30 +81,14 @@
     </div>
 </header>
 <main class="company" id="company-main">
-    <section class="breadcrumbs__wrap main-container">
+    <section class="breadcrumbs__wrap breadcrumbs__wrap_inverse main-container">
         <div class="breadcrumbs margin-table">
             <div class="breadcrumbs__item">
-                <a href="/" itemprop="item">
-                        <span itemprop="name">
-              Главная
-                        </span>
-                </a>
+                <a href="/" itemprop="item"><span itemprop="name">Главная</span></a>
             </div>
             <div class="breadcrumbs__item">
                 /
-                <a href="/" itemprop="item">
-                        <span itemprop="name">
-              Услуги
-                        </span>
-                </a>
-            </div>
-            <div class="breadcrumbs__item">
-                /
-                <a href="/" itemprop="item">
-                        <span itemprop="name">
-      Устройство промышленных кровель
-                        </span>
-                </a>
+                <a href="" itemprop="item" aria-current="page"><span itemprop="name">О компании</span></a>
             </div>
         </div>
     </section>
@@ -114,7 +98,7 @@
         <div class="company__hero-decor" aria-hidden="true"></div>
         <div class="company__hero-container main-container">
             <div class="company__hero-content">
-                <h1 class="title-h1">
+                <h1 class="title-h1" id="hero-title">
                     О компании
                 </h1>
                 <p class="company__hero-description">Выполняем кровельные и гидроизоляционные работы на промышленных

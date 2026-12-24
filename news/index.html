@@ -81,21 +81,43 @@
     </div>
 </header>
 <main class="news">
-    <section class="news__hero" aria-labelledby="news-title">
-        <img class="news__hero-image" src="./images/news-hero.webp" alt="" fetchpriority="high">
-        <div class="news__hero-inner main-container">
-            <nav class="news__breadcrumbs" aria-label="Хлебные крошки">
-                <a href="../main/index.html">Главная</a>
-                <span
-                        aria-hidden="true">/
-                </span>
-                <span aria-current="page">Новости</span>
-            </nav>
-            <h1 class="news__title" id="news-title">Новости</h1>
-            <p class="news__intro">Актуальные события компании, технологии и полезные материалы о промышленных
-                кровлях.</p>
+    <section class="breadcrumbs__wrap breadcrumbs__wrap_inverse main-container">
+        <div class="breadcrumbs margin-table">
+            <div class="breadcrumbs__item">
+                <a href="/" itemprop="item">
+                        <span itemprop="name">
+              Главная
+                        </span>
+                </a>
+            </div>
+            <div class="breadcrumbs__item">
+                /
+                <a href="/" itemprop="item">
+                        <span itemprop="name">
+              Услуги
+                        </span>
+                </a>
+            </div>
+            <div class="breadcrumbs__item">
+                /
+                <a href="/" itemprop="item">
+                        <span itemprop="name">
+      Устройство промышленных кровель
+                        </span>
+                </a>
+            </div>
         </div>
     </section>
+    <div class="news__banner">
+        <img class="news__hero-image" src="./images/news-hero.webp" alt="" fetchpriority="high">
+        <section class="news__hero" aria-labelledby="news-title">
+            <div class="news__hero-inner main-container">
+                <h1 class="news__title" id="news-title">Новости</h1>
+                <p class="news__intro">Актуальные события компании, технологии и полезные материалы о промышленных
+                    кровлях.</p>
+            </div>
+        </section>
+    </div>
     <section class="main-container js-tabs" data-search aria-label="Публикации">
         <div class="news__controls">
             <div class="js-tabs-header" role="group" aria-label="Категории публикаций">
