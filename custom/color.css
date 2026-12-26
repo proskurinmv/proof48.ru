@@ -69,7 +69,7 @@
 
     /* Semantic: backgrounds and surfaces */
     --color-bg: var(--white);                         /* Основной фон страницы */
-    --color-bg-soft: var(--gray-100);                 /* Альтернативный фон секции */
+    --color-bg-soft: var(--gray-50);                 /* Альтернативный фон секции */
     --color-bg-brand: var(--teal-50);                 /* Фирменный фон секции */
     --color-bg-inverse: var(--gray-950);              /* Тёмный фон секции */
     --color-surface: var(--white);                    /* Карточки, модальные окна и меню */
