@@ -37,9 +37,8 @@
 .contacts-page__evaluation-body { padding: var(--space-30); }
 .contacts-page__evaluation-body h3 { font-size: var(--fz-3xl); margin-bottom: var(--space-12); }
 .contacts-page__evaluation-body p { color: var(--white-alpha-70); font-size: var(--fz-base); line-height: var(--lh-normal); margin-bottom: var(--space-32); }
-.contacts-page__action.button { width: 100%; justify-content: space-between; text-align: left; min-height: 56px; padding: var(--space-16) var(--space-20); white-space: normal; --button-fg: var(--gray-950); }
+.contacts-page__action.button { width: 100%; justify-content: space-between; text-align: left; min-height: 56px; padding: var(--space-16) var(--space-20); white-space: normal; }
 .contacts-page__action.button svg { flex: 0 0 auto; width: 22px; height: 22px; }
-.contacts-page__action.button:hover { --button-fg: var(--white); }
 .contacts-page__feedback { background: var(--gray-100); padding-block: var(--section-space-lg) var(--space-80); scroll-margin-top: 100px; }
 .contacts-page__feedback-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0,.98fr); gap: var(--space-50); align-items: start; }
 .contacts-page__lead_mobile { display: none; }
@@ -70,8 +69,14 @@
 .contacts-page__geography-header h2 { font-size: var(--fz-4xl); }
 .contacts-page__all-desktop.button { width: 245px; flex: 0 0 auto; }
 .contacts-page__projects { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--space-16); }
-.contacts-page__project { position: relative; isolation: isolate; min-height: 270px; aspect-ratio: 1.65; overflow: hidden; border-radius: var(--radius-md); color: var(--white); display: flex; align-items: flex-end; padding: var(--space-20); background: var(--color-bg-inverse); }
-.contacts-page__project img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.contacts-page__project { position: relative; isolation: isolate; min-height: 270px; aspect-ratio: 1.65; overflow: hidden; border-radius: var(--radius-md); color: var(--white); display: flex; align-items: flex-end; padding: var(--space-20); background: var(--color-bg-inverse); cursor: pointer; }
+.contacts-page__project img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform var(--transition-slow); }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .contacts-page__project:hover img { transform: scale(1.035); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contacts-page__project img { transition: none; }
+}
 .contacts-page__project::before { position: absolute; inset: 0; z-index: -1; content: ""; background: linear-gradient(0deg, var(--black-alpha-60), transparent 80%); }
 .contacts-page__project-city { position: absolute; top: var(--space-20); left: var(--space-20); display: flex; align-items: center; gap: var(--space-4); color: var(--color-text-accent); font-size: var(--fz-md); font-weight: var(--fw-semibold); background: var(--white); padding: var(--space-8) var(--space-12); border-radius: var(--radius-full); }
 .contacts-page__project-city svg { width: 20px; height: 20px; flex: 0 0 auto; }
@@ -167,9 +172,6 @@
 html:has(.contacts-page) { scrollbar-gutter: auto; }
 .contacts-page__mobile-break { display: none; }
 .contacts-page__email svg, .contacts-page__all-mobile svg, .contacts-page__carousel-button svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.header__consultation.button_primary { --button-fg: var(--gray-950); }
-.header__consultation.button_primary:hover, .header__consultation.button_primary:active,
-.contacts-page__action.button_primary:hover, .contacts-page__action.button_primary:active { --button-hover: var(--teal-800); --button-fg: var(--white); }
 .contacts-page__project { width: 100%; min-width: 0; }
 @media (min-width: 769px) {
   .contacts-page__hero { background: #091c20; }
