@@ -44,7 +44,10 @@ class FakeItem extends EventTarget {
     constructor(dataset) {
         super();
         this.dataset = dataset;
+        this.attributes = new Map();
     }
+    setAttribute(name, value) { this.attributes.set(name, String(value)); }
+    getAttribute(name) { return this.attributes.get(name); }
 }
 
 class FakeSlot {
@@ -63,11 +66,11 @@ class FakeSlot {
 }
 
 test('industries items expose gallery states and load their own interaction script', () => {
-    const configuredItems = html.match(/class="industries__item"[^>]+data-gallery-label=/g) ?? [];
+    const configuredItems = html.match(/<button[^>]+class="industries__item"[^>]+data-gallery-label=/g) ?? [];
 
     assert.equal(configuredItems.length, 6);
-    assert.match(html, /<link rel="stylesheet" href="\.\/industries\.css\?v=industries-gallery-2">/);
-    assert.match(html, /<script src="\.\/industries\.js\?v=industries-gallery-1" defer><\/script>/);
+    assert.match(html, /<link rel="stylesheet" href="\.\/industries\.css(?:\?v=[^\"]+)?">/);
+    assert.match(html, /<script src="\.\/industries\.js(?:\?v=[^\"]+)?" defer><\/script>/);
     assert.doesNotMatch(html, /<span class="industries__icon-box"[^>]*>\s*<span class="industries__icon-box"/);
     assert.match(html, /class="industries__gallery-placeholder"/);
 });
@@ -110,6 +113,11 @@ test('hovering an industry switches every gallery slot and keeps missing images 
     assert.equal(slots[2].classList.contains('is-placeholder'), true);
     assert.equal(slots[1].label.textContent, 'Склады и логистические комплексы');
     assert.equal(slots[2].label.textContent, 'Склады и логистические комплексы');
+    assert.equal(second.getAttribute('aria-pressed'), 'true');
+    first.dispatchEvent(new Event('click'));
+    assert.equal(first.getAttribute('aria-pressed'), 'true');
+    assert.equal(second.getAttribute('aria-pressed'), 'false');
+    assert.equal(slots[0].image.getAttribute('src'), './factory.webp');
 });
 
 test('gallery placeholders and active industry have visible states with reduced-motion support', () => {
@@ -121,4 +129,15 @@ test('gallery placeholders and active industry have visible states with reduced-
     assert.doesNotMatch(css, /&:hover\s*{/);
     assert.match(css, /@media \(max-width: 576px\)[\s\S]*?\.industries__description\s*{[\s\S]*?grid-column:\s*2\/3/);
     assert.match(css, /\.industries__gallery\s*{\s*display:\s*block;\s*width:\s*100%;\s*height:\s*auto;/);
+});
+
+test('all configured industry images exist and initial collage matches selected industry', async () => {
+    const { access } = await import('node:fs/promises');
+    const imagePaths = [...html.matchAll(/data-gallery-(?:main|secondary|tertiary)="([^\"]+)"/g)].map(([, src]) => src);
+    assert.equal(imagePaths.length, 18);
+    for (const src of imagePaths) await access(new URL(src, new URL('../main/index.html', import.meta.url)));
+    const selected = html.match(/<button\b[^>]*class="industries__item"[^>]*data-active="true"[^>]*>/)?.[0] ?? '';
+    const first = ['main', 'secondary', 'tertiary'].map(slot => selected.match(new RegExp(`data-gallery-${slot}="([^\"]+)"`))?.[1]);
+    const gallery = [...html.matchAll(/<img class="industries__gallery-image" src="([^\"]+)"/g)].map(([, src]) => src);
+    assert.deepEqual(gallery, first);
 });

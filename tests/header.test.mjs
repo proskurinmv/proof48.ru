@@ -109,7 +109,7 @@ function createHarness() {
 }
 
 async function runHeaderScript(harness) {
-    const source = await readFile(new URL('../main/header.js', import.meta.url), 'utf8');
+    const source = await readFile(new URL('../header/header.js', import.meta.url), 'utf8');
     vm.runInNewContext(source, {
         document: harness.document,
         window: harness.window,

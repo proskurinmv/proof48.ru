@@ -1,12 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { readFile } from 'node:fs/promises';
 
-const pageUrl = 'http://127.0.0.1:4173/main/';
+const pageUrl = new URL('../main/index.html', import.meta.url);
 
 async function getPageHtml() {
-    const response = await fetch(pageUrl);
-    assert.equal(response.status, 200);
-    return response.text();
+    return readFile(pageUrl, 'utf8');
 }
 
 test('projects gallery exposes exactly three static project cards', async () => {
@@ -16,8 +15,8 @@ test('projects gallery exposes exactly three static project cards', async () => 
     assert.match(html, /<section[^>]+class="projects-gallery"[^>]+id="projects"[^>]+aria-labelledby="projects-gallery-title"/);
     assert.equal(cards.length, 3);
     assert.match(html, /Гидроизоляция кровли объекта критической\s+инфраструктуры/);
-    assert.match(html, /Ремонт и гидроизоляция государственных объектов/);
-    assert.match(html, /Восстановление кровли после многократных ремонтов/);
+    assert.match(html, /Ремонт и гидроизоляция государственных\s+объектов/);
+    assert.match(html, /Восстановление кровли после многократных\s+ремонтов/);
     assert.doesNotMatch(html, /projects-gallery[^\n]*(swiper|slider|carousel)/i);
 });
 

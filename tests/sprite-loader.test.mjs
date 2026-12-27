@@ -5,7 +5,7 @@ import test from 'node:test';
 test('page scripts do not request the missing singular sprite filename', async () => {
     const files = [
         new URL('../custom/svg-loader.js', import.meta.url),
-        new URL('../main/header.js', import.meta.url),
+        new URL('../header/header.js', import.meta.url),
     ];
     const [loader, header] = await Promise.all(files.map((file) => readFile(file, 'utf8')));
 

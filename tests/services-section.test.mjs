@@ -1,12 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { readFile } from 'node:fs/promises';
 
-const pageUrl = 'http://127.0.0.1:4173/main/';
+const pageUrl = new URL('../main/index.html', import.meta.url);
 
 async function getPageHtml() {
-    const response = await fetch(pageUrl);
-    assert.equal(response.status, 200);
-    return response.text();
+    return readFile(pageUrl, 'utf8');
 }
 
 test('services section exposes six service links and its heading', async () => {
@@ -27,12 +26,10 @@ test('services section exposes six service links and its heading', async () => {
 test('services section uses sprite icons and a real background asset', async () => {
     const html = await getPageHtml();
 
-    assert.match(html, /href="#ui-layers"/);
-    assert.match(html, /href="#icon_home_v1"/);
-    assert.match(html, /href="#ui-search"/);
-    assert.match(html, /href="#icon_share"/);
-    assert.match(html, /href="#icon_technical"/);
-    assert.match(html, /href="#icon_bucket_outline"/);
+    const section = html.match(/<section class="services"[\s\S]*?<\/section>/)?.[0] ?? '';
+    assert.equal((section.match(/<use href="#icon_check_mark"><\/use>/g) ?? []).length, 6);
+    assert.equal((section.match(/<use href="#icon_arrow_right_3"><\/use>/g) ?? []).length, 6);
+    assert.match(section, /<h2 class="services__title"[^>]*>\s*Решаем задачи промышленной кровли\s*<span>под ключ<\/span>/);
     assert.match(html, /class="services__background"[^>]+services-roof-sunset\.png/);
-    assert.match(html, /class="services__title-accent">ключ</);
+
 });

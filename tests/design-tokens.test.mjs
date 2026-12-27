@@ -3,17 +3,20 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 
 const styleFiles = [
-    new URL('../main/header.css', import.meta.url),
+    new URL('../header/header.css', import.meta.url),
     new URL('../main/hero.css', import.meta.url),
-    new URL('../main/stats.css', import.meta.url),
+    new URL('../component/stats/stats.css', import.meta.url),
     new URL('../main/industries.css', import.meta.url),
     new URL('../main/services.css', import.meta.url),
     new URL('../main/roofing-systems.css', import.meta.url),
     new URL('../main/projects-gallery.css', import.meta.url),
     new URL('../main/project-geography.css', import.meta.url),
-    new URL('../main/scroll.css', import.meta.url),
+    new URL('../custom/scroll.css', import.meta.url),
     new URL('../main/consultation.css', import.meta.url),
-    new URL('../main/footer.css', import.meta.url),
+    new URL('../main/about.css', import.meta.url),
+    new URL('../main/knowledge.css', import.meta.url),
+    new URL('../main/technical-solution.css', import.meta.url),
+    new URL('../footer/footer.css', import.meta.url),
 ];
 
 async function readStyles() {

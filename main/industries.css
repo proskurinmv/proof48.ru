@@ -67,6 +67,10 @@
 }
 
 .industries__item {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    text-align: left;
     display: grid;
     grid-template-columns: 72px minmax(0, 1fr) 25px;
     grid-template-rows: auto auto;

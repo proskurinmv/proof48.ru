@@ -188,3 +188,10 @@ test('API loading failure falls back to constructor map', async () => {
     assert.equal(fixture.root.dataset.mapMode, 'constructor');
     assert.equal(fixture.elements['[data-project-map]'].children.length, 1);
 });
+
+test('gallery cards open their own project on the existing map', async () => {
+    const html = await readFile(indexUrl, 'utf8');
+    const cards = [...html.matchAll(/<a href="#project-geography" data-project-open="([^\"]+)" class="projects-gallery__card"/g)].map(([, id]) => id);
+    assert.deepEqual(cards, ['moscow', 'lipetsk', 'tula']);
+    for (const id of cards) assert.match(html, new RegExp(`data-project-select="${id}"`));
+});

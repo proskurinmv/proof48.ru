@@ -1,12 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { readFile } from 'node:fs/promises';
 
-const pageUrl = 'http://127.0.0.1:4173/main/';
+const pageUrl = new URL('../main/index.html', import.meta.url);
 
 async function getPageHtml() {
-    const response = await fetch(pageUrl);
-    assert.equal(response.status, 200);
-    return response.text();
+    return readFile(pageUrl, 'utf8');
 }
 
 test('roofing systems section exposes three solution cards', async () => {
@@ -25,12 +24,11 @@ test('roofing systems section presents the dark hero heading and project metrics
     const html = await getPageHtml();
     const metrics = html.match(/class="roofing-systems__metric"/g) ?? [];
 
-    assert.match(html, /class="roofing-systems__title-line">Кровельные/);
-    assert.match(html, /class="roofing-systems__title-line roofing-systems__title-line_accent">системы/);
+    assert.match(html, /class="roofing-systems__title"[^>]*>\s*Кровельные системы, с которыми\s*<span>мы работаем<\/span>/);
     assert.equal(metrics.length, 2);
     assert.match(html, /20\+/);
     assert.match(html, /500\+/);
-    assert.match(html, /href="#ui-layers"/);
+    assert.match(html, /class="roofing-systems__metric-icon"[^>]*>\s*<use href="#icon_calendar"><\/use>/);
     assert.match(html, /href="#icon_industrial_width"/);
 });
 

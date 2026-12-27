@@ -1,22 +1,20 @@
 import assert from 'node:assert/strict';
-import { access } from 'node:fs/promises';
+import { access, readFile } from 'node:fs/promises';
 import test from 'node:test';
 
-const pageUrl = 'http://127.0.0.1:4173/main/';
+const pageUrl = new URL('../main/index.html', import.meta.url);
 const imagePath = new URL('../main/images/technical-solution/roof-inspection-tablet.png', import.meta.url);
 
 async function getPageHtml() {
-    const response = await fetch(pageUrl);
-    assert.equal(response.status, 200);
-    return response.text();
+    return readFile(pageUrl, 'utf8');
 }
 
 test('technical solution CTA uses the supplied inspection image and sprite benefits', async () => {
     const html = await getPageHtml();
     const benefits = html.match(/class="technical-solution__benefit"/g) ?? [];
 
-    assert.match(html, /<link[^>]+href="\.\/technical-solution\.css\?v=technical-solution-1"/);
-    assert.match(html, /<script[^>]+src="\.\/header\.js\?v=technical-solution-1"/);
+    assert.match(html, /<link[^>]+href="\.\/technical-solution\.css(?:\?v=[^\"]+)?"/);
+    assert.match(html, /<script[^>]+src="\.\.\/header\/header\.js(?:\?v=[^\"]+)?"/);
     assert.match(html, /<section[^>]+class="technical-solution"[^>]+id="technical-solution"/);
     assert.match(html, /class="technical-solution__background"[^>]+src="\.\/images\/technical-solution\/roof-inspection-tablet\.png"/);
     assert.equal(benefits.length, 3);

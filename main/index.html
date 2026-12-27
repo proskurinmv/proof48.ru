@@ -36,7 +36,7 @@
 <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
 <header class="header" data-header>
     <div class="header__container main-container">
-        <a class="header__logo" href="#" aria-label="PROOF — на главную">
+        <a class="header__logo" href="#home" aria-label="PROOF — на главную">
             <svg class="header__logo-image" aria-hidden="true">
                 <use href="#logo-proof"></use>
             </svg>
@@ -107,7 +107,7 @@
                 <p class="hero__description">Работаем с кровлями площадью от 500 м² и технически сложными объектами.
                     Подбираем техническое решение под состояние кровли, условия эксплуатации и задачу заказчика.</p>
                 <div class="hero__actions">
-                    <a class="button button_primary button_arrow" href="">
+                    <a class="button button_primary button_arrow" href="#consultation">
                         <span>Получить техническое решение</span>
                         <svg aria-hidden="true">
                             <use href="#icon_arrow_right_3"></use>
@@ -187,7 +187,7 @@
                     <h2 class="industries__title" id="industries-title">Работаем там, где требования к кровле особенно
                         высоки</h2>
                     <div class="industries__list">
-                        <a class="industries__item" href=""
+                        <button class="industries__item" type="button" aria-pressed="true"
                            data-gallery-label="Производственные предприятия"
                            data-gallery-main="./images/industries/proizvodstvo2.png"
                            data-gallery-secondary="./images/industries/proizvodstvo3.png"
@@ -200,9 +200,9 @@
                             <svg class="industries__arrow" aria-hidden="true">
                                 <use href="#icon_arrow_right_3"></use>
                             </svg>
-                        </a>
+                        </button>
 
-                        <a class="industries__item" href=""
+                        <button class="industries__item" type="button" aria-pressed="false"
                            data-gallery-label="Склады и логистические комплексы"
                            data-gallery-main="./images/industries/logistics1.png"
                            data-gallery-secondary="./images/industries/logistics2.png"
@@ -215,9 +215,9 @@
                             <svg class="industries__arrow" aria-hidden="true">
                                 <use href="#icon_arrow_right_3"></use>
                             </svg>
-                        </a>
+                        </button>
 
-                        <a class="industries__item" href="" data-gallery-label="Дата-центры"
+                        <button class="industries__item" type="button" aria-pressed="false" data-gallery-label="Дата-центры"
                            data-gallery-main="./images/industries/data-centers3.png"
                            data-gallery-secondary="./images/industries/data-centers2.png"
                            data-gallery-tertiary="./images/industries/data-centers1.png">
@@ -229,9 +229,9 @@
                             <svg class="industries__arrow" aria-hidden="true">
                                 <use href="#icon_arrow_right_3"></use>
                             </svg>
-                        </a>
+                        </button>
 
-                        <a class="industries__item" href=""
+                        <button class="industries__item" type="button" aria-pressed="false"
                            data-gallery-label="Аэропорты и инфраструктурные объекты"
                            data-gallery-main="./images/industries/aeraports2.png"
                            data-gallery-secondary="./images/industries/aeraports1.png"
@@ -244,9 +244,9 @@
                             <svg class="industries__arrow" aria-hidden="true">
                                 <use href="#icon_arrow_right_3"></use>
                             </svg>
-                        </a>
+                        </button>
 
-                        <a class="industries__item" href=""
+                        <button class="industries__item" type="button" aria-pressed="false"
                            data-gallery-label="Сельскохозяйственные комплексы"
                            data-gallery-main="./images/industries/selhoz3.png"
                            data-gallery-secondary="./images/industries/selhoz2.png"
@@ -259,9 +259,9 @@
                             <svg class="industries__arrow" aria-hidden="true">
                                 <use href="#icon_arrow_right_3"></use>
                             </svg>
-                        </a>
+                        </button>
 
-                        <a class="industries__item" href=""
+                        <button class="industries__item" type="button" aria-pressed="false"
                            data-gallery-label="Кровли сложной конфигурации"
                            data-gallery-main="./images/industries/roof-konstruction2.png"
                            data-gallery-secondary="./images/industries/roof-konstruction1.png"
@@ -274,13 +274,13 @@
                             <svg class="industries__arrow" aria-hidden="true">
                                 <use href="#icon_arrow_right_3"></use>
                             </svg>
-                        </a>
+                        </button>
                     </div>
                 </div>
 
                 <div class="industries__gallery" data-reveal="image" aria-hidden="true">
                     <div class="industries__gallery-item industries__gallery-item_main" data-gallery-slot="main">
-                        <img class="industries__gallery-image" src="images/industries/roof-konstruction2.png"
+                        <img class="industries__gallery-image" src="./images/industries/proizvodstvo2.png"
                              loading="lazy" decoding="async" alt="">
                         <span class="industries__gallery-placeholder">
                         <span class="industries__gallery-placeholder-label"></span>
@@ -289,7 +289,7 @@
                     </div>
                     <div class="industries__gallery-item industries__gallery-item_logistics"
                          data-gallery-slot="secondary">
-                        <img class="industries__gallery-image" src="./images/industries/selhoz.webp"
+                        <img class="industries__gallery-image" src="./images/industries/proizvodstvo3.png"
                              loading="lazy" decoding="async" alt="">
                         <span class="industries__gallery-placeholder">
                         <span class="industries__gallery-placeholder-label"></span>
@@ -298,7 +298,7 @@
                     </div>
                     <div class="industries__gallery-item industries__gallery-item_commercial"
                          data-gallery-slot="tertiary">
-                        <img class="industries__gallery-image" src="./images/industries/commercial-buildings.webp"
+                        <img class="industries__gallery-image" src="./images/industries/proizvodstvo1.png"
                              loading="lazy" decoding="async" alt="">
                         <span class="industries__gallery-placeholder">
                         <span class="industries__gallery-placeholder-label"></span>
@@ -324,7 +324,7 @@
                 </div>
 
                 <div class="services__grid">
-                    <a href="" class="services__card" data-reveal="card">
+                    <a href="https://proof48.ru/services/remont-promyshlennykh-krovel-bez-demontazha/" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg>
                             <use href="#icon_check_mark"></use>
@@ -341,7 +341,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="services__card" data-reveal="card">
+                    <a href="https://proof48.ru/services/ustroystvo-promyshlennykh-krovel/" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg><use href="#icon_check_mark"></use></svg>
                     </span>
@@ -356,7 +356,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="services__card" data-reveal="card">
+                    <a href="https://proof48.ru/services/ustranenie-protechek-obsledovanie-i-defektovka/" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg><use href="#icon_check_mark"></use></svg>
                     </span>
@@ -371,7 +371,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="services__card" data-reveal="card">
+                    <a href="https://proof48.ru/services/remont-slozhnykh-krovelnykh-uzlov/" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg>
                             <use href="#icon_check_mark"></use>
@@ -388,7 +388,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="services__card" data-reveal="card">
+                    <a href="https://proof48.ru/services/remont-slozhnodostupnykh-uzlov-v-stesnyennykh-usloviyakh/" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg>
                             <use href="#icon_check_mark"></use>
@@ -405,7 +405,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="services__card" data-reveal="card">
+                    <a href="https://proof48.ru/services/gidroizolyatsiya-rezervuarov-i-sooruzheniy/" class="services__card" data-reveal="card">
                     <span class="services__icon-box" aria-hidden="true">
                         <svg><use href="#icon_check_mark"></use></svg>
                     </span>
@@ -441,7 +441,7 @@
                         основания, условий эксплуатации и требований объекта.</p>
 
                     <div class="roofing-systems__actions">
-                        <a class="button button_primary button_arrow" href="">
+                        <a class="button button_primary button_arrow" href="#consultation">
                             <span>Подобрать решение</span>
                             <svg aria-hidden="true">
                                 <use href="#icon_arrow_right_3"></use>
@@ -473,7 +473,7 @@
                 </div>
 
                 <div class="roofing-systems__grid">
-                    <a href="" class="roofing-systems__card" data-reveal="card">
+                    <a href="https://proof48.ru/key_technologies/zhidkie-i-napylyaemye-gidroizolyatsionnye-sistemy/" class="roofing-systems__card" data-reveal="card">
                         <img class="roofing-systems__card-image"
                              src="./images/roofing-systems/liquid-systems.webp"
                              loading="lazy" decoding="async" alt="">
@@ -492,7 +492,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="roofing-systems__card" data-reveal="card">
+                    <a href="https://proof48.ru/key_technologies/bitumno-rulonnye-krovli/" class="roofing-systems__card" data-reveal="card">
                         <img class="roofing-systems__card-image"
                              src="./images/roofing-systems/bitumen-rolls.webp"
                              loading="lazy" decoding="async" alt="">
@@ -512,7 +512,7 @@
                         </div>
                     </a>
 
-                    <a href="" class="roofing-systems__card" data-reveal="card">
+                    <a href="https://proof48.ru/key_technologies/membrannye-krovli/" class="roofing-systems__card" data-reveal="card">
                         <img class="roofing-systems__card-image"
                              src="./images/roofing-systems/membrane-roofing.webp"
                              loading="lazy" decoding="async" alt="">
@@ -562,7 +562,7 @@
 
                 <div class="projects-gallery__viewport" data-reveal>
                     <div class="projects-gallery__grid" id="projects-grid">
-                        <a href="" class="projects-gallery__card" id="project-data-center">
+                        <a href="#project-geography" data-project-open="moscow" class="projects-gallery__card" id="project-data-center">
                             <img class="projects-gallery__image"
                                  src="./images/projects-gallery/project-data-center.webp?v=projects-1"
                                  alt="Комплекс зданий дата-центра с плоскими кровлями"
@@ -584,7 +584,7 @@
                                     повышенные требования к герметичности.</p>
                                 <div class="projects-gallery__footer">
                                     <div class="projects-gallery__link">
-                                        <span>Подробнее</span>
+                                        <span>На карте</span>
                                         <svg aria-hidden="true">
                                             <use href="#icon_arrow_right_3"></use>
                                         </svg>
@@ -597,7 +597,7 @@
                             </div>
                         </a>
 
-                        <a href="" class="projects-gallery__card">
+                        <a href="#project-geography" data-project-open="lipetsk" class="projects-gallery__card">
                             <img class="projects-gallery__image"
                                  src="./images/projects-gallery/project-production.webp?v=projects-1"
                                  alt="Современный производственный корпус"
@@ -619,7 +619,7 @@
                                     производства.</p>
                                 <div class="projects-gallery__footer">
                                     <div class="projects-gallery__link">
-                                        <span>Подробнее</span>
+                                        <span>На карте</span>
                                         <svg aria-hidden="true">
                                             <use href="#icon_arrow_right_3"></use>
                                         </svg>
@@ -632,7 +632,7 @@
                             </div>
                         </a>
 
-                        <a href="" class="projects-gallery__card">
+                        <a href="#project-geography" data-project-open="tula" class="projects-gallery__card">
                             <img class="projects-gallery__image"
                                  src="./images/projects-gallery/project-warehouse.webp?v=projects-1"
                                  alt="Логистический комплекс с погрузочными доками"
@@ -654,7 +654,7 @@
                                     восстановления.</p>
                                 <div class="projects-gallery__footer">
                                     <div class="projects-gallery__link">
-                                        <span>Подробнее</span>
+                                        <span>На карте</span>
                                         <svg aria-hidden="true">
                                             <use href="#icon_arrow_right_3"></use>
                                         </svg>
@@ -685,7 +685,7 @@
                             работ ПРУФ. Выберите город — справа откроется информация о проекте.</p>
                     </div>
 
-                    <a class=" button button_primary button_arrow" href="">
+                    <a class=" button button_primary button_arrow" href="#consultation">
                         <span>Обсудить объект в вашем регионе</span>
                         <svg aria-hidden="true">
                             <use href="#icon_arrow_right_3"></use>
@@ -770,27 +770,27 @@
                     </div>
 
                     <div class="about__trust-list" aria-label="Подтверждение компетенций компании">
-                        <a href="" class="about__trust-item">
+                        <div class="about__trust-item">
                             <svg class="about__trust-icon" aria-hidden="true">
                                 <use href="#icon_sgr"></use>
                             </svg>
                             <strong class="about__trust-title">СРО</strong>
                             <span class="about__trust-text">Членство и допуски<br> на все виды работ</span>
-                        </a>
-                        <a href="" class="about__trust-item">
+                        </div>
+                        <div class="about__trust-item">
                             <svg class="about__trust-icon" aria-hidden="true">
                                 <use href="#icon_sootvetstvie"></use>
                             </svg>
                             <strong class="about__trust-title">Рекомендации</strong>
                             <span class="about__trust-text">Положительные<br> отзывы заказчиков</span>
-                        </a>
-                        <a href="" class="about__trust-item">
+                        </div>
+                        <div class="about__trust-item">
                             <svg class="about__trust-icon" aria-hidden="true">
                                 <use href="#icon_layers"></use>
                             </svg>
                             <strong class="about__trust-title">Презентации</strong>
                             <span class="about__trust-text">Материалы для тендеров<br> и согласований</span>
-                        </a>
+                        </div>
                     </div>
                 </div>
 
@@ -828,7 +828,7 @@
                         </article>
                     </div>
 
-                    <a class="about__cta button button_primary button_arrow" href="">
+                    <a class="about__cta button button_primary button_arrow" href="../company/index.html">
                         <span>Подробнее о компании</span>
                         <svg aria-hidden="true">
                             <use href="#icon_arrow_right_3"></use>
@@ -937,63 +937,36 @@
                         в технологии до начала работ</h2>
 
                     <div class="knowledge__list">
-                        <a href="" class="knowledge__item">
+                        <a href="https://proof48.ru/articles/pochemu-protekaet-promyshlennaya-krovlya-i-kak-ustranit-prichinu/" class="knowledge__item">
                             <div class="knowledge__item-img">
-                                <picture>
-                                    <source srcset=""
-                                            type="image/webp">
-                                    <img alt="Вздутия на плоской кровле: причины и способы ремонта"
-                                         src="images/knowledge/img.png"
-                                         loading="lazy">
-                                </picture>
+                                <img alt="Почему протекает промышленная кровля и как устранить причину" src="./images/knowledge/roof-leak.webp" loading="lazy" decoding="async">
                             </div>
                             <div class="knowledge__item-content">
-                                <h3 class="knowledge__item-title">Как выбрать систему для промышленной кровли</h3>
-                                <p class="knowledge__item-text">Что учитывать: основание, влажность, оборудование,<br>
-                                    режим эксплуатации и состояние узлов.Что учитывать: основание, влажность,
-                                    оборудование,<br>
-                                    режим эксплуатации и состояние узлов.Что учитывать: основание, влажность,
-                                    оборудование,<br>
-                                    режим эксплуатации и состояние узлов.Что учитывать: основание, влажность,
-                                    оборудование,<br>
-                                    режим эксплуатации и состояние узлов.</p>
+                                <h3 class="knowledge__item-title">Почему протекает промышленная кровля и как устранить причину</h3>
+                                <p class="knowledge__item-text">Протечки промышленной кровли возникают из-за нарушения герметичности покрытия, повреждения примыканий, износа материалов и проблем с водоотведением. Локальный ремонт без выявления причины не всегда обеспечивает долговременный результат. Специалисты ПРУФ обследуют кровлю, определяют характер повреждений и подбирают технологию восстановления гидроизоляции с учётом состояния конструкции и условий эксплуатации.</p>
                             </div>
                         </a>
-                        <a href="" class="knowledge__item">
+                        <a href="https://proof48.ru/articles/kogda-promyshlennuyu-krovlyu-mozhno-vosstanovit-bez-polnogo-demontazha/" class="knowledge__item">
                             <div class="knowledge__item-img">
-                                <picture>
-                                    <source srcset=""
-                                            type="image/webp">
-                                    <img alt="Вздутия на плоской кровле: причины и способы ремонта"
-                                         src="images/knowledge/img.png"
-                                         loading="lazy">
-                                </picture>
+                                <img alt="Когда промышленную кровлю можно восстановить без полного демонтажа" src="./images/knowledge/roof-restoration.webp" loading="lazy" decoding="async">
                             </div>
                             <div class="knowledge__item-content">
-                                <h3 class="knowledge__item-title">Как выбрать систему для промышленной кровли</h3>
-                                <p class="knowledge__item-text">Что учитывать: основание, влажность, оборудование,<br>
-                                    режим эксплуатации и состояние узлов.</p>
+                                <h3 class="knowledge__item-title">Когда промышленную кровлю можно восстановить без полного демонтажа</h3>
+                                <p class="knowledge__item-text">Полная замена кровельного покрытия необходима не во всех случаях. Возможность восстановления кровли зависит от состояния основания, влажности утеплителя, степени износа гидроизоляции и характера дефектов. Предварительное обследование позволяет определить объём необходимых работ и подобрать техническое решение. Такой подход помогает избежать необоснованных затрат и учитывать особенности эксплуатации промышленного объекта.</p>
                             </div>
                         </a>
-                        <a href="" class="knowledge__item">
+                        <a href="https://proof48.ru/articles/gidroizolyatsiya-podzemnykh-sooruzheniy-prichiny-protechek-i-metody-zashchity/" class="knowledge__item">
                             <div class="knowledge__item-img">
-                                <picture>
-                                    <source srcset=""
-                                            type="image/webp">
-                                    <img alt="Вздутия на плоской кровле: причины и способы ремонта"
-                                         src="images/knowledge/img.png"
-                                         loading="lazy">
-                                </picture>
+                                <img alt="Гидроизоляция подземных сооружений: причины протечек и методы защиты" src="./images/knowledge/underground-waterproofing.webp" loading="lazy" decoding="async">
                             </div>
                             <div class="knowledge__item-content">
-                                <h3 class="knowledge__item-title">Как выбрать систему для промышленной кровли</h3>
-                                <p class="knowledge__item-text">Что учитывать: основание, влажность, оборудование,<br>
-                                    режим эксплуатации и состояние узлов.</p>
+                                <h3 class="knowledge__item-title">Гидроизоляция подземных сооружений: причины протечек и методы защиты</h3>
+                                <p class="knowledge__item-text">Проникновение воды в подземные сооружения приводит к увлажнению конструкций, коррозии арматуры и постепенному разрушению бетона. Особого внимания требуют трещины, рабочие и деформационные швы, вводы коммуникаций. Технология гидроизоляции подбирается с учётом состояния конструкций, интенсивности протечек и гидростатического давления. Грамотное техническое решение позволяет устранить пути проникновения воды и защитить сооружение.</p>
                             </div>
                         </a>
                     </div>
 
-                    <a class="button button_primary button_arrow" href="#knowledge">
+                    <a class="button button_primary button_arrow" href="../news/index.html">
                         <span>Все материалы</span>
                         <svg aria-hidden="true">
                             <use href="#icon_arrow_right_3"></use>
@@ -1039,7 +1012,7 @@
                         </li>
                     </ul>
 
-                    <a class="technical-solution__cta button button_primary button_arrow" href="">
+                    <a class="technical-solution__cta button button_primary button_arrow" href="#consultation">
                         <span>Получить техническое решение</span>
                         <svg aria-hidden="true">
                             <use href="#icon_arrow_right_3"></use>

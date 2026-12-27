@@ -250,7 +250,13 @@
     }
 
     function initializeAll() {
-        global.document.querySelectorAll('[data-project-geography]').forEach((root) => createController(root));
+        global.document.querySelectorAll('[data-project-geography]').forEach((root) => {
+            const controller = createController(root);
+            if (!controller) return;
+            global.document.querySelectorAll('[data-project-open]').forEach((link) => {
+                link.addEventListener('click', () => controller.selectProject(link.dataset.projectOpen));
+            });
+        });
     }
 
     global.ProofProjectGeography = Object.freeze({

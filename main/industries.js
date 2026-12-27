@@ -31,6 +31,7 @@ function initIndustriesGallery(root = document) {
         const state = getGalleryState(item);
         activeItem = item;
         items.forEach(candidate => {
+            candidate.setAttribute('aria-pressed', String(candidate === item));
             if (candidate === item) candidate.dataset.active = 'true';
             else delete candidate.dataset.active;
         });
@@ -60,9 +61,11 @@ function initIndustriesGallery(root = document) {
         const onActivate = () => activate(item);
         item.addEventListener('pointerenter', onActivate);
         item.addEventListener('focus', onActivate);
+        item.addEventListener('click', onActivate);
         return [
             () => item.removeEventListener('pointerenter', onActivate),
             () => item.removeEventListener('focus', onActivate),
+            () => item.removeEventListener('click', onActivate),
         ];
     });
 

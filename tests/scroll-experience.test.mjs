@@ -3,16 +3,16 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 
 const indexPath = new URL('../main/index.html', import.meta.url);
-const motionScriptPath = new URL('../main/scroll.js', import.meta.url);
-const motionStylePath = new URL('../main/scroll.css', import.meta.url);
+const motionScriptPath = new URL('../custom/scroll.js', import.meta.url);
+const motionStylePath = new URL('../custom/scroll.css', import.meta.url);
 
 test('page uses continuous scrolling without loading the full-screen controller', async () => {
     const html = await readFile(indexPath, 'utf8');
 
     assert.doesNotMatch(html, /fullscreen\.css/);
     assert.doesNotMatch(html, /fullscreen\.js/);
-    assert.match(html, /<link[^>]+href="\.\/scroll\.css\?v=continuous-1"/);
-    assert.match(html, /<script[^>]+src="\.\/scroll\.js\?v=continuous-1"[^>]+defer/);
+    assert.match(html, /<link[^>]+href="\.\.\/custom\/scroll\.css(?:\?v=[^\"]+)?"/);
+    assert.match(html, /<script[^>]+src="\.\.\/custom\/scroll\.js(?:\?v=[^\"]+)?"[^>]+defer/);
 });
 
 test('all internal page links resolve and interactive elements have real destinations', async () => {

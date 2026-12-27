@@ -5,6 +5,7 @@
 
 .project-geography__container {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-40);
 }
 
@@ -272,8 +273,14 @@
         gap: var(--space-30);
     }
 
+    .project-geography__header > .button {
+        max-width: 100%;
+        white-space: normal;
+        text-align: left;
+    }
+
     .project-geography__layout {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         min-height: auto;
         gap: var(--space-16);
     }

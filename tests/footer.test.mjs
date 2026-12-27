@@ -11,8 +11,8 @@ async function read(path) {
 test('footer uses real project contacts, anchors and the existing logo', async () => {
     const html = await read('main/index.html');
 
-    assert.match(html, /<link rel="stylesheet" href="\.\/footer\.css\?v=footer-1">/);
-    assert.match(html, /<script src="\.\.\/custom\/svg-loader\.js\?v=footer-1" defer><\/script>/);
+    assert.match(html, /<link rel="stylesheet" href="\.\.\/footer\/footer\.css(?:\?v=[^\"]+)?">/);
+    assert.match(html, /<script src="\.\.\/custom\/svg-loader\.js(?:\?v=[^\"]+)?" defer><\/script>/);
     assert.match(html, /<footer class="footer"/);
     assert.match(html, /<use href="#logo-proof"><\/use>/);
     assert.match(html, /href="tel:\+74951504567"/);
@@ -29,13 +29,13 @@ test('footer uses real project contacts, anchors and the existing logo', async (
 test('footer uses supplied art, the filtered logo and MAX, VK and Rutube sprite icons', async () => {
     const [html, css, sprite] = await Promise.all([
         read('main/index.html'),
-        read('main/footer.css'),
+        read('footer/footer.css'),
         read('custom/svg_icons.html'),
     ]);
 
-    await access(new URL('main/images/footer/footer-fon.png', root));
+    await access(new URL('footer/images/footer-fon.png', root));
 
-    assert.match(css, /url\(["']?\.\/images\/footer\/footer-fon\.png["']?\)/);
+    assert.match(css, /url\(["']?\.\.\/footer\/images\/footer-fon\.png["']?\)/);
     assert.match(css, /filter:\s*brightness\(0\)\s+invert\(1\)/);
 
     for (const icon of ['#footer-max', '#icon_vk', '#footer-rutube', '#ui-map-pin', '#ui-mail', '#ui-phone']) {
@@ -48,7 +48,7 @@ test('footer uses supplied art, the filtered logo and MAX, VK and Rutube sprite 
 });
 
 test('footer styles include desktop, tablet and mobile layouts', async () => {
-    const css = await read('main/footer.css');
+    const css = await read('footer/footer.css');
 
     assert.match(css, /@media \(max-width:\s*1200px\)/);
     assert.match(css, /@media \(max-width:\s*768px\)/);
