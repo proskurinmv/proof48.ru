@@ -6,12 +6,14 @@
   <meta name="description" content="Контакты ПРУФ: обсудите обследование, ремонт или устройство промышленной кровли. Работаем по всей России.">
   <title>Контакты — ПРУФ</title>
   <link rel="stylesheet" href="../custom/color.css">
+  <link rel="stylesheet" href="../component/copy/style.css">
   <link rel="stylesheet" href="../custom/ui.css">
   <link rel="stylesheet" href="../custom/buttons.css">
   <link rel="stylesheet" href="../header/header.css">
   <link rel="stylesheet" href="../component/breadcrumbs/breadcrumbs.css">
   <link rel="stylesheet" href="style.css">
   <script src="../custom/svg-loader.js" defer></script>
+  <script src="../component/copy/copy.js" defer></script>
   <script src="../header/header.js" defer></script>
   <script src="script.js" defer></script>
 </head>
@@ -101,7 +103,12 @@
             <span class="contacts-page__icon"><svg aria-hidden="true"><use href="#ui-mail"></use></svg></span>
             <div class="contacts-page__contact-body">
               <span class="contacts-page__caption">Электронная почта</span>
-              <a class="contacts-page__contact-value contacts-page__email" href="mailto:info@proof48.ru">info@proof48.ru<svg aria-hidden="true"><use href="#icon_arrow_right_3"></use></svg></a>
+              <button class="contacts-page__contact-value contacts-page__email tooltip-wrap tooltip-wrap_inline" type="button" onclick="copyToClipboard(this)" data-email="info@proof48.ru" aria-label="Скопировать адрес info@proof48.ru">
+                        <span>info@proof48.ru
+                            <svg aria-hidden="true"><use href="#icon_copy"></use></svg>
+                        </span>
+                        <span class="tooltip" role="status" aria-live="polite" aria-atomic="true">Скопировано!</span>
+                    </button>
             </div>
           </div>
           <div class="contacts-page__contact">
@@ -211,7 +218,12 @@
         <div><h2>Услуги</h2><ul><li><a href="https://proof48.ru/#roofing">Устройство кровель</a></li><li><a href="https://proof48.ru/#services">Ремонт</a></li><li><a href="https://proof48.ru/#services">Гидроизоляция</a></li><li><a href="https://proof48.ru/#services">Обследование</a></li></ul></div>
         <div><h2>Компания</h2><ul><li><a href="https://proof48.ru/#projects">Объекты</a></li><li><a href="https://proof48.ru/#roofing">Технологии</a></li><li><a href="https://proof48.ru/#about">О компании</a></li><li><a href="https://proof48.ru/articles/">Статьи</a></li></ul></div>
       </nav>
-      <div class="contacts-footer__contact"><h2>Контакты</h2><a href="tel:+74951504567">+7 495 150-45-67</a><a href="mailto:info@proof48.ru">info@proof48.ru</a><p>Москва · Санкт-Петербург · Краснодар · Вся Россия</p></div>
+      <div class="contacts-footer__contact"><h2>Контакты</h2><a href="tel:+74951504567">+7 495 150-45-67</a><button class="tooltip-wrap tooltip-wrap_inline" type="button" onclick="copyToClipboard(this)" data-email="info@proof48.ru" aria-label="Скопировать адрес info@proof48.ru">
+                        <span>info@proof48.ru
+                            <svg aria-hidden="true"><use href="#icon_copy"></use></svg>
+                        </span>
+                        <span class="tooltip" role="status" aria-live="polite" aria-atomic="true">Скопировано!</span>
+                    </button><p>Москва · Санкт-Петербург · Краснодар · Вся Россия</p></div>
     </div>
     <div class="contacts-footer__bottom">ПРУФ</div>
   </div>

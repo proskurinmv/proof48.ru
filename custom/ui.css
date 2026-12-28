@@ -99,14 +99,16 @@ body {
 }
 
 /* Box sizing */
-*,
-*::before,
+*::before {
+    box-sizing: border-box;
+}
 *::after {
     box-sizing: border-box;
 }
 
 /* Reset */
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
@@ -123,16 +125,20 @@ a {
     text-decoration: none;
 }
 
-button,
-input,
-textarea,
-select {
+input {
     font: inherit;
     color: inherit;
 }
 
-button,
+button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
 select {
+    font: inherit;
+    color: inherit;
     cursor: pointer;
 }
 
@@ -142,21 +148,23 @@ select:disabled {
 }
 
 textarea {
+    font: inherit;
+    color: inherit;
     resize: vertical;
 }
 
-img,
-picture,
-svg {
+picture {
     display: block;
 }
 
-img,
 svg {
+    display: block;
     max-width: 100%;
 }
 
 img {
+    display: block;
+    max-width: 100%;
     height: auto;
 }
 

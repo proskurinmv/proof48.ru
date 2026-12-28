@@ -82,13 +82,9 @@
     gap: var(--space-16);
 }
 
-.project-geography__map-panel,
-.project-geography__card {
+.project-geography__map-panel {
     overflow: hidden;
     border-radius: var(--radius-xl);
-}
-
-.project-geography__map-panel {
     position: relative;
     min-width: 0;
     background-color: var(--color-bg-brand);
@@ -155,6 +151,8 @@
 }
 
 .project-geography__card {
+    overflow: hidden;
+    border-radius: var(--radius-xl);
     display: grid;
     min-width: 0;
     background-color: var(--color-bg-inverse);

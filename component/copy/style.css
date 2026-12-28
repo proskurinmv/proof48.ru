@@ -3,7 +3,7 @@
     cursor: pointer;
 }
 
-button.tooltip-wrap {
+:where(button.tooltip-wrap) {
     display: inline-flex;
     flex-direction: column;
     align-items: flex-start;
@@ -14,6 +14,12 @@ button.tooltip-wrap {
     color: inherit;
     font: inherit;
     text-align: inherit;
+}
+
+.tooltip-wrap_inline {
+    flex-direction: row;
+    align-items: center;
+    width: fit-content;
 }
 
 button.tooltip-wrap:focus-visible {
@@ -31,6 +37,7 @@ button.tooltip-wrap:focus-visible {
     width: var(--space-16, 16px);
     height: var(--space-16, 16px);
     flex: 0 0 auto;
+    color: var(--color-primary);
     fill: currentColor;
     stroke: currentColor;
 }

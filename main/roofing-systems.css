@@ -7,21 +7,21 @@
     padding-block: var(--section-space-lg);
 }
 
-.roofing-systems__background,
-.roofing-systems__veil {
+.roofing-systems__background {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
-}
-
-.roofing-systems__background {
     z-index: -2;
     object-fit: cover;
     object-position: center;
 }
 
 .roofing-systems__veil {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
     z-index: -1;
     background: linear-gradient(90deg, var(--color-bg-inverse) 0%, color-mix(in srgb, var(--color-bg-inverse) 88%, transparent) 37%, color-mix(in srgb, var(--color-bg-inverse) 30%, transparent) 76%),
     linear-gradient(0deg, var(--color-bg-inverse) 0%, transparent 54%, color-mix(in srgb, var(--color-bg-inverse) 32%, transparent) 100%);
@@ -163,15 +163,11 @@
     padding: var(--section-space-sm);
 }
 
-.roofing-systems__card-image,
-.roofing-systems__card-shade {
+.roofing-systems__card-image {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
-}
-
-.roofing-systems__card-image {
     z-index: -2;
     object-fit: cover;
     object-position: center;
@@ -179,6 +175,10 @@
 }
 
 .roofing-systems__card-shade {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
     z-index: -1;
     background: linear-gradient(90deg, color-mix(in srgb, var(--color-bg-inverse) 94%, transparent) 0%, color-mix(in srgb, var(--color-bg-inverse) 78%, transparent) 55%, color-mix(in srgb, var(--color-bg-inverse) 24%, transparent) 100%),
     linear-gradient(0deg, color-mix(in srgb, var(--color-bg-inverse) 82%, transparent), transparent 72%);

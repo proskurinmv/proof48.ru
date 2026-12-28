@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-          content="О компании ПРУФ: промышленные кровли, гидроизоляция и восстановление технически сложных объектов с 2012 года.">
-    <title>О компании — ПРУФ</title>
+          content="Актуальные события компании ПРУФ, технологии и полезные материалы о промышленных кровлях.">
+    <title>Новости — ПРУФ</title>
     <link rel="stylesheet" href="../custom/color.css">
+    <link rel="stylesheet" href="../component/copy/style.css">
     <link rel="stylesheet" href="../custom/ui.css">
     <link rel="stylesheet" href="../custom/buttons.css">
     <link rel="stylesheet" href="../custom/scroll.css">
@@ -17,6 +18,9 @@
     <link rel="stylesheet" href="../component/tabs/tabs.css">
     <link rel="stylesheet" href="../component/search/search.css">
     <link rel="stylesheet" href="news.css">
+    <link rel="stylesheet" href="../component/pagination/pagination.css">
+    <script src="../component/pagination/pagination.js" defer></script>
+    <script src="../component/copy/copy.js" defer></script>
     <script src="../custom/svg-loader.js" defer></script>
     <script src="../custom/scroll.js" defer></script>
     <script src="../header/header.js" defer></script>
@@ -83,29 +87,8 @@
 <main class="news">
     <section class="breadcrumbs__wrap breadcrumbs__wrap_inverse main-container">
         <div class="breadcrumbs margin-table">
-            <div class="breadcrumbs__item">
-                <a href="/" itemprop="item">
-                        <span itemprop="name">
-              Главная
-                        </span>
-                </a>
-            </div>
-            <div class="breadcrumbs__item">
-                /
-                <a href="/" itemprop="item">
-                        <span itemprop="name">
-              Услуги
-                        </span>
-                </a>
-            </div>
-            <div class="breadcrumbs__item">
-                /
-                <a href="/" itemprop="item">
-                        <span itemprop="name">
-      Устройство промышленных кровель
-                        </span>
-                </a>
-            </div>
+            <div class="breadcrumbs__item"><a href="../main/index.html" itemprop="item"><span itemprop="name">Главная</span></a></div>
+            <div class="breadcrumbs__item">/ <span aria-current="page">Новости</span></div>
         </div>
     </section>
     <div class="news__banner">
@@ -118,10 +101,9 @@
             </div>
         </section>
     </div>
-    <section class="main-container news__grid" data-search aria-label="Публикации">
-        <article class="news__card" data-search-item>
-            <a class="news__card-link" href="../main/index.html#knowledge"
-               aria-label="Как выбрать систему для промышленной кровли">
+    <section class="main-container news__grid" id="news-grid" data-pagination-grid tabindex="-1" data-search aria-label="Публикации">
+        <article class="news__card" data-pagination-item data-search-item>
+            <a class="news__card-link" href="../main/index.html#knowledge">
                 <div class="news__media"><img src="../main/images/knowledge/img.png"
                                               alt="" loading="eager"
                                               decoding="async"></div>
@@ -139,9 +121,8 @@
                 </div>
             </a>
         </article>
-        <article class="news__card" data-search-item>
-            <a class="news__card-link" href="../main/index.html#roofing"
-               aria-label="Рулонные кровельные системы">
+        <article class="news__card" data-pagination-item data-search-item>
+            <a class="news__card-link" href="../main/index.html#roofing">
                 <div class="news__media"><img
                         src="../main/images/roofing-systems/bitumen-rolls.webp" alt="" loading="lazy"
                         decoding="async"></div>
@@ -157,8 +138,8 @@
                 </div>
             </a>
         </article>
-        <article class="news__card" data-search-item>
-            <a class="news__card-link" href="../main/index.html#projects" aria-label="Промышленные объекты">
+        <article class="news__card" data-pagination-item data-search-item>
+            <a class="news__card-link" href="../main/index.html#projects">
                 <div class="news__media"><img
                         src="../main/images/projects-gallery/project-production.webp" alt="" loading="lazy"
                         decoding="async"></div>
@@ -174,8 +155,8 @@
                 </div>
             </a>
         </article>
-        <article class="news__card" data-search-item>
-            <a class="news__card-link" href="../main/index.html#about" aria-label="О компании ПРУФ">
+        <article class="news__card" data-pagination-item data-search-item>
+            <a class="news__card-link" href="../main/index.html#about">
                 <div class="news__media"><img
                         src="../main/images/about/proof-workers-roof-sunset.png" alt="" loading="lazy"
                         decoding="async"></div>
@@ -191,9 +172,8 @@
                 </div>
             </a>
         </article>
-        <article class="news__card" data-search-item>
-            <a class="news__card-link" href="../main/index.html#roofing"
-               aria-label="Мембранные кровельные системы">
+        <article class="news__card" data-pagination-item data-search-item>
+            <a class="news__card-link" href="../main/index.html#roofing">
                 <div class="news__media"><img
                         src="../main/images/roofing-systems/membrane-roofing.webp" alt="" loading="lazy"
                         decoding="async"></div>
@@ -209,8 +189,8 @@
                 </div>
             </a>
         </article>
-        <article class="news__card" data-search-item>
-            <a class="news__card-link" href="../main/index.html#projects" aria-label="Логистические комплексы">
+        <article class="news__card" data-pagination-item data-search-item>
+            <a class="news__card-link" href="../main/index.html#projects">
                 <div class="news__media"><img
                         src="../main/images/projects-gallery/project-warehouse.webp" alt="" loading="lazy"
                         decoding="async"></div>
@@ -226,8 +206,8 @@
                 </div>
             </a>
         </article>
-        <article class="news__card" data-search-item>
-            <a class="news__card-link" href="../main/index.html#services" aria-label="Обследование кровли">
+        <article class="news__card" data-pagination-item data-search-item>
+            <a class="news__card-link" href="../main/index.html#services">
                 <div class="news__media"><img
                         src="../main/images/technical-solution/roof-inspection-tablet.png" alt="" loading="lazy"
                         decoding="async"></div>
@@ -243,9 +223,8 @@
                 </div>
             </a>
         </article>
-        <article class="news__card" data-search-item>
-            <a class="news__card-link" href="../main/index.html#roofing"
-               aria-label="Жидкие системы гидроизоляции">
+        <article class="news__card" data-pagination-item data-search-item>
+            <a class="news__card-link" href="../main/index.html#roofing">
                 <div class="news__media"><img
                         src="../main/images/roofing-systems/liquid-systems.webp" alt="" loading="lazy"
                         decoding="async"></div>
@@ -262,6 +241,10 @@
             </a>
         </article>
     </section>
+    <nav class="pagination main-container" aria-label="Страницы новостей" data-pagination="news-grid" hidden>
+        <div class="pagination__controls" data-pagination-controls></div>
+        <span class="pagination__status" role="status" aria-live="polite" data-pagination-status></span>
+    </nav>
 </main>
 <footer class="footer" id="footer">
     <div class="footer__container main-container">
@@ -295,11 +278,15 @@
                     <svg aria-hidden="true">
                         <use href="#ui-phone"></use>
                     </svg>
-                    <span>+7 495 150-45-67</span></a><a class="footer__contact" href="mailto:info@proof48.ru">
-                    <svg aria-hidden="true">
+                    <span>+7 495 150-45-67</span></a><button class="footer__contact tooltip-wrap tooltip-wrap_inline" type="button" onclick="copyToClipboard(this)" data-email="info@proof48.ru" aria-label="Скопировать адрес info@proof48.ru">
+                        <svg aria-hidden="true">
                         <use href="#ui-mail"></use>
                     </svg>
-                    <span>info@proof48.ru</span></a></address>
+                        <span>info@proof48.ru
+                            <svg aria-hidden="true"><use href="#icon_copy"></use></svg>
+                        </span>
+                        <span class="tooltip" role="status" aria-live="polite" aria-atomic="true">Скопировано!</span>
+                    </button></address>
             </div>
         </div>
         <div class="footer__locations" aria-label="География работы">

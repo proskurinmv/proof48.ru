@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
     );
 
     const pageTitleElement =
-        document.querySelector('.title-h1');
+        document.querySelector('.news-page__title, .title-h1, h1');
 
     /**
      * Сначала берём название из данных компонента.
@@ -95,7 +95,7 @@ document.addEventListener('DOMContentLoaded', () => {
         || ''
     );
 
-    const pageImg = item.IMG_SRC;
+    const pageImg = item.IMG_SRC || document.querySelector('.news-page__hero-image')?.src || '';
 
     /**
      * Формируем ссылки социальных сетей.
@@ -103,10 +103,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const shareUrls = {
         vk:
             'https://vk.com/share.php'
-            + `?url=${pageUrl}`
-            + `&title=${pageTitle}`
-            + `&image=${pageImg}`
-            + `&description=${pageDescription}`,
+            + `?url=${encodeURIComponent(pageUrl)}`
+            + `&title=${encodeURIComponent(pageTitle)}`
+            + `&image=${encodeURIComponent(pageImg)}`
+            + `&description=${encodeURIComponent(pageDescription)}`,
 
         ok:
             'https://connect.ok.ru/offer'

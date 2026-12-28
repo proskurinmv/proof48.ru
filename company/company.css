@@ -30,22 +30,18 @@ html:has(.company__hero) {
     box-sizing: border-box;
     display: grid;
     align-items: stretch;
-    min-height: 100svh;
     height: auto;
     color: var(--color-text-inverse);
     background: var(--color-bg-inverse);
 
 }
 
-.company__hero-image, .company__hero-veil {
+.company__hero-image {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
     pointer-events: none;
-}
-
-.company__hero-image {
     z-index: -3;
     object-fit: cover;
     object-position: 61% center;
@@ -56,6 +52,11 @@ html:has(.company__hero) {
 }
 
 .company__hero-veil {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
     z-index: -2;
     background: linear-gradient(90deg, color-mix(in srgb, var(--color-bg-inverse) 94%, transparent), color-mix(in srgb, var(--color-bg-inverse) 70%, transparent) 42%, color-mix(in srgb, var(--color-bg-inverse) 10%, transparent) 100%), linear-gradient(0deg, color-mix(in srgb, var(--color-bg-inverse) 86%, transparent), transparent 45%);
 
@@ -289,8 +290,7 @@ html:has(.company__hero) {
     align-items: end;
 }
 
-.company__expertise-heading > p,
-.company__expertise-card > p {
+.company__expertise-heading > p {
     color: var(--white-alpha-70);
     line-height: var(--lh-relaxed);
     margin-bottom: var(--section-space-md);
@@ -335,6 +335,9 @@ html:has(.company__hero) {
 }
 
 .company__expertise-card > p {
+    color: var(--white-alpha-70);
+    line-height: var(--lh-relaxed);
+    margin-bottom: var(--section-space-md);
     font-size: var(--fz-md);
 }
 
@@ -549,20 +552,20 @@ html:has(.company__hero) {
     gap: var(--space-16);
 }
 
-.company__contact-actions > a:not(.button) {
+.company__contact-actions > :is(a:not(.button), .tooltip-wrap) {
     display: flex;
     gap: var(--space-12);
     align-items: center;
 }
 
-.company__contact-actions > a:not(.button) svg {
+.company__contact-actions > :is(a:not(.button), .tooltip-wrap) > svg {
     width: 20px;
     height: 20px;
     stroke: var(--color-primary);
     stroke-width: 1.5;
 }
 
-.company__hero a:focus-visible, .company__contact a:focus-visible {
+.company__hero a:focus-visible, .company__contact :is(a, button):focus-visible {
     outline-color: var(--color-text-inverse);
 }
 

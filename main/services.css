@@ -207,7 +207,7 @@
     }
 
     .services__title {
-        font-size: clamp(2.65rem, 4vw, 3.35rem);
+        font-size: var(--fz-6xl);
     }
 }
 

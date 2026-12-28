@@ -1,0 +1,56 @@
+/* PROOF — общий компонент пагинации карточек. */
+[data-pagination-grid] [data-pagination-item][hidden],
+.pagination[hidden] {
+    display: none;
+}
+.pagination {
+    margin-top: var(--section-space-md);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pagination__controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-8);
+}
+.pagination .button {
+    inline-size: 46px;
+    min-inline-size: 46px;
+    block-size: 46px;
+    padding: 0;
+    --button-bg: var(--color-surface);
+    --button-fg: var(--color-text-primary);
+    --button-border: var(--color-border-strong);
+    border-radius: var(--radius-sm);
+}
+.pagination .button[aria-current="page"] {
+    --button-bg: var(--color-link);
+    --button-hover: var(--color-link-hover);
+    --button-fg: var(--color-on-primary);
+    --button-border: var(--color-link);
+}
+.pagination .button:disabled {
+    --button-bg: var(--color-bg-disabled);
+    --button-fg: var(--color-text-disabled);
+    --button-border: var(--color-border-disabled);
+}
+.pagination .button_prev svg { transform: rotate(180deg); }
+.pagination__ellipsis { min-width: 16px; text-align: center; color: var(--color-text-secondary); }
+.pagination__status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+@media (max-width: 576px) {
+    .pagination .button {
+        inline-size: 44px;
+        min-inline-size: 44px;
+        block-size: 44px;
+    }
+    .pagination__controls { gap: var(--space-4); }
+}

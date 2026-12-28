@@ -127,12 +127,8 @@
     stroke-linejoin: round;
 }
 
-.industries__name,
-.industries__description {
-    display: block;
-}
-
 .industries__name {
+    display: block;
     font-size: var(--fz-xl);
     font-weight: var(--fw-bold);
     line-height: var(--lh-heading);
@@ -145,6 +141,7 @@
 }
 
 .industries__description {
+    display: block;
     color: var(--color-text-secondary);
     font-size: var(--fz-base);
     line-height: var(--lh-heading);

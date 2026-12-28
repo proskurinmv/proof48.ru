@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-          content="О компании ПРУФ: промышленные кровли, гидроизоляция и восстановление технически сложных объектов с 2012 года.">
-    <title>О компании — ПРУФ</title>
+          content="Гидроизоляция подземных сооружений: причины протечек и методы защиты">
+    <title>Гидроизоляция подземных сооружений: причины протечек и методы защиты — ПРУФ</title>
     <link rel="stylesheet" href="../custom/color.css">
+    <link rel="stylesheet" href="../component/copy/style.css">
     <link rel="stylesheet" href="../custom/ui.css">
     <link rel="stylesheet" href="../custom/buttons.css">
     <link rel="stylesheet" href="../custom/scroll.css">
@@ -19,6 +20,7 @@
     <link rel="stylesheet" href="../component/search/search.css">
     <link rel="stylesheet" href="style.css">
     <script src="../custom/svg-loader.js" defer></script>
+    <script src="../component/copy/copy.js" defer></script>
     <script src="../custom/scroll.js" defer></script>
     <script src="../header/header.js" defer></script>
     <script src="../component/stats/stats.js" defer></script>
@@ -85,29 +87,9 @@
 <div class="news-page">
     <section class="breadcrumbs__wrap breadcrumbs__wrap_inverse main-container">
         <div class="breadcrumbs margin-table">
-            <div class="breadcrumbs__item">
-                <a href="/" itemprop="item">
-                        <span itemprop="name">
-              Главная
-                        </span>
-                </a>
-            </div>
-            <div class="breadcrumbs__item">
-                /
-                <a href="/" itemprop="item">
-                        <span itemprop="name">
-              Услуги
-                        </span>
-                </a>
-            </div>
-            <div class="breadcrumbs__item">
-                /
-                <a href="/" itemprop="item">
-                        <span itemprop="name">
-      Устройство промышленных кровель
-                        </span>
-                </a>
-            </div>
+            <div class="breadcrumbs__item"><a href="../main/index.html" itemprop="item"><span itemprop="name">Главная</span></a></div>
+            <div class="breadcrumbs__item">/ <a href="../news/index.html" itemprop="item"><span itemprop="name">Новости</span></a></div>
+            <div class="breadcrumbs__item">/ <span aria-current="page">Гидроизоляция подземных сооружений: причины протечек и методы защиты</span></div>
         </div>
     </section>
     <div class="news-page__banner">
@@ -121,7 +103,8 @@
     </div>
     <div class="main-container">
         <div class="layout__content">
-            <main class="layout__main typography">
+            <main class="layout__main typography margin-table
+">
                 <div class="typography__header">
                     <div class="typography__review"><span>Читать: 1 минута</span>
                         <div class="typography__eye">
@@ -145,17 +128,17 @@
                                 </svg>
                                 <span data-copy-text="">Скопировать ссылку</span></div>
                             <a class="share__link"
-                               href="https://vk.com/share.php?url=https://elastomeric.ru/blog/news/generalnyy_direktor_elastomerik_sistems_otmechen_pismom_gubernatora/&amp;title=Генеральный директор «Эластомерик Системс» отмечен благодарственным письмом губернатора Липецкой области&amp;image=https://elastomeric.ru/upload/iblock/4b0/oxbajmbwjd4yjwhou1l5hhjmptbja3jt/IMG_1515_color-corrected.png&amp;description=В Липецкой области состоялась торжественная церемония награждения руководителей и сотрудников предприятий и организаций, внёсших существенный вклад в социально-экономическое развитие региона в 2026 году. В рамках мероприятия губернатор Липецкой области..."
+                               href="#"
                                role="menuitem" data-share="vk" target="_blank" rel="noopener noreferrer">
                                 <svg>
                                     <use href="#icon_vk"></use>
                                 </svg>
                                 <span>ВКонтакте</span> </a> <a class="share__link" href="#" role="menuitem"
-                                                               data-share="tg">
+                                                               data-share="telegram">
                             <svg>
                                 <use href="#icon_tg"></use>
                             </svg>
-                            <span>Телеграм</span> </a> <a class="share__link" href="#" role="menuitem" data-share="wt">
+                            <span>Телеграм</span> </a> <a class="share__link" href="#" role="menuitem" data-share="whatsapp">
                             <svg>
                                 <use href="#icon_wt"></use>
                             </svg>
@@ -542,11 +525,15 @@
                     <svg aria-hidden="true">
                         <use href="#ui-phone"></use>
                     </svg>
-                    <span>+7 495 150-45-67</span></a><a class="footer__contact" href="mailto:info@proof48.ru">
-                    <svg aria-hidden="true">
+                    <span>+7 495 150-45-67</span></a><button class="footer__contact tooltip-wrap tooltip-wrap_inline" type="button" onclick="copyToClipboard(this)" data-email="info@proof48.ru" aria-label="Скопировать адрес info@proof48.ru">
+                        <svg aria-hidden="true">
                         <use href="#ui-mail"></use>
                     </svg>
-                    <span>info@proof48.ru</span></a></address>
+                        <span>info@proof48.ru
+                            <svg aria-hidden="true"><use href="#icon_copy"></use></svg>
+                        </span>
+                        <span class="tooltip" role="status" aria-live="polite" aria-atomic="true">Скопировано!</span>
+                    </button></address>
             </div>
         </div>
         <div class="footer__locations" aria-label="География работы">

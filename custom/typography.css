@@ -178,8 +178,7 @@
         margin-bottom: var(--section-space-sm);
     }
 
-    h1, h2, h3 {
-        a {
+    h1 a, h2 a, h3 a {
             color: var(--color-primary);
             transition: color .3s;
             display: contents;
@@ -187,7 +186,6 @@
             &:hover {
                 color: var(--color-primary-hover);
             }
-        }
     }
 
     blockquote {

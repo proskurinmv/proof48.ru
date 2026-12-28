@@ -6,6 +6,7 @@
     <meta name="description"
           content="Промышленная гидроизоляция, ремонт и реконструкция сложных промышленных кровель PROOF.">
     <link rel="stylesheet" href="../custom/color.css">
+    <link rel="stylesheet" href="../component/copy/style.css">
     <link rel="stylesheet" href="../custom/ui.css">
     <link rel="stylesheet" href="../custom/buttons.css">
     <link rel="stylesheet" href="../header/header.css">
@@ -14,6 +15,7 @@
     <link rel="stylesheet" href="../component/stats/stats.css">
     <link rel="stylesheet" href="service-page__hero.css">
     <script src="../custom/svg-loader.js" defer></script>
+    <script src="../component/copy/copy.js" defer></script>
     <script src="../custom/scroll.js" defer></script>
     <script src="../header/header.js" defer></script>
     <script src="../component/stats/stats.js" defer></script>
@@ -34,11 +36,11 @@
 
         <nav class="header__navigation" id="main-navigation" aria-label="Основная навигация" data-header-navigation>
             <ul class="header__menu">
-                <li class="header__menu-item"><a class="header__menu-link" href="#services"> Решения</a></li>
-                <li class="header__menu-item"><a class="header__menu-link" href="#projects">Объекты</a></li>
-                <li class="header__menu-item"><a class="header__menu-link" href="#about">О компании</a></li>
-                <li class="header__menu-item"><a class="header__menu-link" href="#knowledge">База знаний</a></li>
-                <li class="header__menu-item"><a class="header__menu-link" href="#consultation">Контакты</a></li>
+                <li class="header__menu-item"><a class="header__menu-link" href="../main/index.html#services"> Решения</a></li>
+                <li class="header__menu-item"><a class="header__menu-link" href="../main/index.html#projects">Объекты</a></li>
+                <li class="header__menu-item"><a class="header__menu-link" href="../main/index.html#about">О компании</a></li>
+                <li class="header__menu-item"><a class="header__menu-link" href="../main/index.html#knowledge">База знаний</a></li>
+                <li class="header__menu-item"><a class="header__menu-link" href="#estimate">Контакты</a></li>
             </ul>
 
             <div class="header__mobile-actions">
@@ -48,7 +50,7 @@
                     </svg>
                     <span>+7 495 150-45-67</span>
                 </a>
-                <a class="header__consultation button button_primary button_arrow" href="#consultation">
+                <a class="header__consultation button button_primary button_arrow" href="#estimate">
                     <span>Обсудить проект</span>
                     <svg aria-hidden="true">
                         <use href="#icon_arrow_right_3"></use>
@@ -64,7 +66,7 @@
                 </svg>
                 <span>+7 495 150-45-67</span>
             </a>
-            <a class="header__consultation button button_primary button_arrow" href="#consultation">
+            <a class="header__consultation button button_primary button_arrow" href="#estimate">
                 <span>Обсудить проект</span>
                 <svg aria-hidden="true">
                     <use href="#icon_arrow_right_3"></use>
@@ -318,20 +320,20 @@
                 <div class="footer__column">
                     <h2 class="footer__title">Услуги</h2>
                     <ul class="footer__links">
-                        <li><a class="footer__link" href="#roofing">Устройство кровель</a></li>
-                        <li><a class="footer__link" href="#services">Ремонт</a></li>
-                        <li><a class="footer__link" href="#services">Гидроизоляция</a></li>
-                        <li><a class="footer__link" href="#services">Обследование</a></li>
+                        <li><a class="footer__link" href="../main/index.html#roofing">Устройство кровель</a></li>
+                        <li><a class="footer__link" href="../main/index.html#services">Ремонт</a></li>
+                        <li><a class="footer__link" href="../main/index.html#services">Гидроизоляция</a></li>
+                        <li><a class="footer__link" href="../main/index.html#services">Обследование</a></li>
                     </ul>
                 </div>
 
                 <div class="footer__column">
                     <h2 class="footer__title">Компания</h2>
                     <ul class="footer__links">
-                        <li><a class="footer__link" href="#projects">Объекты</a></li>
-                        <li><a class="footer__link" href="#roofing">Технологии</a></li>
-                        <li><a class="footer__link" href="#about">О компании</a></li>
-                        <li><a class="footer__link" href="#knowledge">Статьи</a></li>
+                        <li><a class="footer__link" href="../main/index.html#projects">Объекты</a></li>
+                        <li><a class="footer__link" href="../main/index.html#roofing">Технологии</a></li>
+                        <li><a class="footer__link" href="../main/index.html#about">О компании</a></li>
+                        <li><a class="footer__link" href="../main/index.html#knowledge">Статьи</a></li>
                     </ul>
                 </div>
             </nav>
@@ -345,12 +347,15 @@
                         </svg>
                         <span>+7 495 150-45-67</span>
                     </a>
-                    <a class="footer__contact" href="mailto:info@proof48.ru">
+                    <button class="footer__contact tooltip-wrap tooltip-wrap_inline" type="button" onclick="copyToClipboard(this)" data-email="info@proof48.ru" aria-label="Скопировать адрес info@proof48.ru">
                         <svg aria-hidden="true">
                             <use href="#ui-mail"></use>
                         </svg>
-                        <span>info@proof48.ru</span>
-                    </a>
+                        <span>info@proof48.ru
+                            <svg aria-hidden="true"><use href="#icon_copy"></use></svg>
+                        </span>
+                        <span class="tooltip" role="status" aria-live="polite" aria-atomic="true">Скопировано!</span>
+                    </button>
                 </address>
 
                 <ul class="footer__socials" aria-label="Социальные сети">
