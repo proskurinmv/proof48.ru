@@ -10,10 +10,12 @@
     <link rel="stylesheet" href="../component/copy/style.css">
     <link rel="stylesheet" href="../header/header.css">
     <link rel="stylesheet" href="../footer/footer.css">
+    <link rel="stylesheet" href="../component/gallery/style.css">
     <link rel="stylesheet" href="style.css">
     <script src="../custom/svg-loader.js" defer></script>
     <script src="../component/copy/copy.js" defer></script>
     <script src="../header/header.js" defer></script>
+    <script src="../component/gallery/script.js" defer></script>
     <script src="script.js" defer></script>
 </head>
 <body>
@@ -88,37 +90,50 @@
     </div>
     <div class="main-container object-page__content">
         <section class="object-page__overview" aria-label="Обзор объекта">
-            <div class="object-gallery" role="region" aria-label="Фотографии объекта" aria-roledescription="карусель">
-                <div class="object-gallery__layout">
-                    <div class="object-gallery__main">
-                        <button class="object-gallery__image-button" type="button" aria-label="Открыть фотографию на весь экран">
-                            <img class="object-gallery__image" src="images/kalininskiy-01.webp" alt="Кровля ЦОД «Калининский», фотография 1" width="1280" height="960">
-                        </button>
-                        <span class="object-gallery__count" aria-live="polite">01 / 08</span>
-                    </div>
-                    <div class="object-gallery__rail">
-                        <button class="object-gallery__nav object-gallery__nav_prev" type="button" data-step="-1" aria-label="Предыдущее фото" disabled><svg aria-hidden="true"><use href="#icon_arrow_buttom"></use></svg></button>
-                        <div class="object-gallery__thumbs margin-table" role="group" aria-label="Миниатюры фотографий">
-                        <button class="object-gallery__thumb" type="button" aria-label="Фото 1 из 8" aria-current="true"><img src="images/kalininskiy-01.webp" alt="" width="1280" height="960" loading="lazy"></button>
-                        <button class="object-gallery__thumb" type="button" aria-label="Фото 2 из 8" aria-current="false"><img src="images/kalininskiy-02.webp" alt="" width="1280" height="1707" loading="lazy"></button>
-                        <button class="object-gallery__thumb" type="button" aria-label="Фото 3 из 8" aria-current="false"><img src="images/kalininskiy-03.webp" alt="" width="1280" height="960" loading="lazy"></button>
-                        <button class="object-gallery__thumb" type="button" aria-label="Фото 4 из 8" aria-current="false"><img src="images/kalininskiy-04.webp" alt="" width="1280" height="960" loading="lazy"></button>
-                        <button class="object-gallery__thumb" type="button" aria-label="Фото 5 из 8" aria-current="false"><img src="images/kalininskiy-05.webp" alt="" width="1280" height="960" loading="lazy"></button>
-                        <button class="object-gallery__thumb" type="button" aria-label="Фото 6 из 8" aria-current="false"><img src="images/kalininskiy-06.webp" alt="" width="1280" height="1707" loading="lazy"></button>
-                        <button class="object-gallery__thumb" type="button" aria-label="Фото 7 из 8" aria-current="false"><img src="images/kalininskiy-07.webp" alt="" width="1280" height="1707" loading="lazy"></button>
-                        <button class="object-gallery__thumb" type="button" aria-label="Фото 8 из 8" aria-current="false"><img src="images/kalininskiy-08.webp" alt="" width="1280" height="1707" loading="lazy"></button>
+            <div class="objects-page-slider js-gallery" aria-label="Галерея объекта">
+                <div class="objects-page-slider__grid">
+                    <div class="objects-page-slider__side">
+                        <div class="objects-page-slider__thumbs-wrap">
+                            <button class="objects-page-slider__arrow js-gallery-prev is-disabled" type="button" aria-label="Вверх" disabled>
+                                <svg aria-hidden="true"><use xlink:href="#icon_arrow_buttom"></use></svg>
+                            </button>
+                            <div class="objects-page-slider__thumbs js-gallery-thumbs margin-table" role="listbox" aria-label="Миниатюры фотографий">
+                                <button class="objects-page-slider__thumb js-gallery-thumb active" type="button" role="option" aria-selected="true" data-full="images/kalininskiy-01.webp" data-alt="Кровля ЦОД «Калининский», фотография 1" aria-label="Фото 1 из 8">
+                                    <img class="objects-page-slider__thumb-img" src="images/kalininskiy-01.webp" alt="Кровля ЦОД «Калининский», фотография 1" width="1280" height="960" loading="lazy">
+                                </button>
+                                <button class="objects-page-slider__thumb js-gallery-thumb" type="button" role="option" aria-selected="false" data-full="images/kalininskiy-02.webp" data-alt="Кровля ЦОД «Калининский», фотография 2" aria-label="Фото 2 из 8">
+                                    <img class="objects-page-slider__thumb-img" src="images/kalininskiy-02.webp" alt="Кровля ЦОД «Калининский», фотография 2" width="1280" height="1707" loading="lazy">
+                                </button>
+                                <button class="objects-page-slider__thumb js-gallery-thumb" type="button" role="option" aria-selected="false" data-full="images/kalininskiy-03.webp" data-alt="Кровля ЦОД «Калининский», фотография 3" aria-label="Фото 3 из 8">
+                                    <img class="objects-page-slider__thumb-img" src="images/kalininskiy-03.webp" alt="Кровля ЦОД «Калининский», фотография 3" width="1280" height="960" loading="lazy">
+                                </button>
+                                <button class="objects-page-slider__thumb js-gallery-thumb" type="button" role="option" aria-selected="false" data-full="images/kalininskiy-04.webp" data-alt="Кровля ЦОД «Калининский», фотография 4" aria-label="Фото 4 из 8">
+                                    <img class="objects-page-slider__thumb-img" src="images/kalininskiy-04.webp" alt="Кровля ЦОД «Калининский», фотография 4" width="1280" height="960" loading="lazy">
+                                </button>
+                                <button class="objects-page-slider__thumb js-gallery-thumb" type="button" role="option" aria-selected="false" data-full="images/kalininskiy-05.webp" data-alt="Кровля ЦОД «Калининский», фотография 5" aria-label="Фото 5 из 8">
+                                    <img class="objects-page-slider__thumb-img" src="images/kalininskiy-05.webp" alt="Кровля ЦОД «Калининский», фотография 5" width="1280" height="960" loading="lazy">
+                                </button>
+                                <button class="objects-page-slider__thumb js-gallery-thumb" type="button" role="option" aria-selected="false" data-full="images/kalininskiy-06.webp" data-alt="Кровля ЦОД «Калининский», фотография 6" aria-label="Фото 6 из 8">
+                                    <img class="objects-page-slider__thumb-img" src="images/kalininskiy-06.webp" alt="Кровля ЦОД «Калининский», фотография 6" width="1280" height="1707" loading="lazy">
+                                </button>
+                                <button class="objects-page-slider__thumb js-gallery-thumb" type="button" role="option" aria-selected="false" data-full="images/kalininskiy-07.webp" data-alt="Кровля ЦОД «Калининский», фотография 7" aria-label="Фото 7 из 8">
+                                    <img class="objects-page-slider__thumb-img" src="images/kalininskiy-07.webp" alt="Кровля ЦОД «Калининский», фотография 7" width="1280" height="1707" loading="lazy">
+                                </button>
+                                <button class="objects-page-slider__thumb js-gallery-thumb" type="button" role="option" aria-selected="false" data-full="images/kalininskiy-08.webp" data-alt="Кровля ЦОД «Калининский», фотография 8" aria-label="Фото 8 из 8">
+                                    <img class="objects-page-slider__thumb-img" src="images/kalininskiy-08.webp" alt="Кровля ЦОД «Калининский», фотография 8" width="1280" height="1707" loading="lazy">
+                                </button>
+                            </div>
+                            <button class="objects-page-slider__arrow js-gallery-next" type="button" aria-label="Вниз">
+                                <svg aria-hidden="true"><use xlink:href="#icon_arrow_buttom"></use></svg>
+                            </button>
                         </div>
-                        <button class="object-gallery__nav object-gallery__nav_next" type="button" data-step="1" aria-label="Следующее фото"><svg aria-hidden="true"><use href="#icon_arrow_buttom"></use></svg></button>
+                    </div>
+                    <div class="objects-page-slider__main">
+                        <div class="objects-page-slider__main-inner" role="button" tabindex="0" aria-label="Открыть фотографию на весь экран">
+                            <img class="objects-page-slider__main-img js-gallery-main-img" src="images/kalininskiy-01.webp" alt="Кровля ЦОД «Калининский», фотография 1" width="1280" height="960">
+                        </div>
                     </div>
                 </div>
-                <p class="object-page__caption">Фотографии выполненных работ · ЦОД «Калининский»</p>
-                <dialog class="object-gallery__dialog" aria-label="Просмотр фотографии">
-                    <button class="object-gallery__close" type="button" aria-label="Закрыть">×</button>
-                    <button class="object-gallery__dialog-prev" data-step="-1" type="button" aria-label="Предыдущее фото"><svg aria-hidden="true"><use href="#icon_arrow_buttom"></use></svg></button>
-                    <img class="object-gallery__dialog-image" alt="" src="images/kalininskiy-01.webp">
-                    <button class="object-gallery__dialog-next" data-step="1" type="button" aria-label="Следующее фото"><svg aria-hidden="true"><use href="#icon_arrow_buttom"></use></svg></button>
-                    <span class="object-gallery__dialog-count" aria-live="polite">01 / 08</span>
-                </dialog>
             </div>
             <aside class="object-page__passport" aria-labelledby="object-passport-title">
                 <p class="object-page__passport-title" id="object-passport-title">Центр обработки данных «Калининский»</p>
