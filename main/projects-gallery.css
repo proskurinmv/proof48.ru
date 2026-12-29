@@ -61,7 +61,7 @@
 .projects-gallery_eyebrow {
     font-size: var(--fz-2xl);
     font-weight: var(--fw-semibold);
-    line-height: var(--lh-heading);
+    line-height: var(--lh-normal);
     color: var(--color-primary);
     text-transform: uppercase;
 
@@ -75,10 +75,11 @@
     margin-bottom: var(--section-space-md);
     font-size: var(--fz-6xl);
     font-weight: var(--fw-bold);
-    line-height: 1.08;
+    line-height: var(--lh-snug);
     letter-spacing: -0.035em;
 
     @media (max-width: 768px) {
+        line-height: var(--lh-tight);
         font-size: var(--fz-3xl);
     }
 }
@@ -181,7 +182,7 @@
 .projects-gallery__card-title {
     font-size: var(--fz-2xl);
     font-weight: var(--fw-bold);
-    line-height: var(--lh-tight);
+    line-height: var(--lh-heading);
 
     @media (max-width: 576px) {
         font-size: var(--fz-lg);
@@ -191,13 +192,17 @@
 .projects-gallery__card-text {
     margin-top: var(--space-16);
     color: var(--white-alpha-70);
-    font-size: var(--fz-md);
-    line-height: var(--lh-heading);
+    font-size: var(--fz-base);
+    line-height: var(--lh-normal);
     display: -webkit-box;
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
+
+    @media (max-width: 576px) {
+        font-size: var(--fz-md);
+    }
 }
 
 .projects-gallery__footer {

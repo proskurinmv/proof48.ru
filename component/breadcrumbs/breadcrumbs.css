@@ -12,7 +12,13 @@
     }
 
     h1 {
-        font-size: clamp(var(--fz-4xl), 5.1vw, calc(var(--fz-6xl) * 1.45));
+        font-size: var(--fz-7xl);
+        line-height: var(--lh-extra-tight);
+
+        @media (max-width: 768px) {
+            font-size: var(--fz-4xl);
+            line-height: var(--lh-tight);
+        }
 
         span {
             color: var(--color-primary);

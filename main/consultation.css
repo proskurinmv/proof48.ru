@@ -52,11 +52,12 @@
     margin-bottom: var(--section-space-md);
     font-size: var(--fz-6xl);
     font-weight: var(--fw-bold);
-    line-height: 1.08;
+    line-height: var(--lh-snug);
     letter-spacing: -0.035em;
     max-width: 580px;
 
     @media (max-width: 768px) {
+        line-height: var(--lh-tight);
         font-size: var(--fz-3xl);
         max-width: 100%;
     }

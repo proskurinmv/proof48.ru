@@ -60,10 +60,10 @@
 .object-page__title {
     max-width: min(100%, 50.75rem);
     margin-top: var(--section-space-md);
-    font-size: var(--fz-6xl);
+    font-size: var(--fz-7xl);
     font-weight: var(--fw-bold);
     overflow-wrap: break-word;
-    line-height: var(--lh-tight);
+    line-height: var(--lh-extra-tight);
 }
 
 .object-page__content {
@@ -141,11 +141,16 @@
 }
 
 .object-page__heading {
-    font-size: var(--fz-3xl);
+    font-size: var(--fz-6xl);
     font-weight: var(--fw-bold);
-    line-height: 1.08;
+    line-height: var(--lh-snug);
     letter-spacing: -.035em;
-    margin-bottom: var(--section-space-xs);
+    margin-bottom: var(--section-space-md);
+
+    @media (max-width: 768px) {
+        line-height: var(--lh-tight);
+        font-size: var(--fz-3xl);
+    }
 }
 
 .object-page__story-copy {
@@ -396,16 +401,13 @@
     }
 
     .object-page__title {
-        font-size: var(--fz-5xl);
+        line-height: var(--lh-tight);
+        font-size: var(--fz-4xl);
         max-width: 100%;
     }
 
     .object-page__related {
         grid-template-columns: minmax(0, 1fr);
-    }
-
-    .object-page__heading {
-        font-size: var(--fz-xl);
     }
 
     .object-page__related-heading {
@@ -426,11 +428,6 @@
 
     .object-page__breadcrumbs {
         font-size: var(--fz-sm);
-    }
-
-    .object-page__title {
-        font-size: var(--fz-3xl);
-        line-height: calc(var(--fz-4xl) * var(--lh-tight));
     }
 
     .object-page__passport {

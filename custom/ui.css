@@ -12,11 +12,15 @@
     --fz-3xl: 1.75rem; /* 28px */
     --fz-4xl: 2.25rem; /* 36px */
     --fz-5xl: 2.625rem; /* 42px */
-    --fz-6xl: 3.25rem; /* 52px */
+    --fz-6xl: 3.125rem; /* 50px */
+    --fz-7xl: 3.5rem; /* 56px */
 
     /* Line heights */
+    --lh-extra-tight: 1.054; /* крупные заголовки 56px */
     --lh-tight: 1.15; /* обычно 28px+ — крупные заголовки */
+    --lh-snug: 1.18; /* крупные заголовки 50px */
     --lh-heading: 1.25; /* примерно 20–28px — заголовки и подзаголовки */
+    --lh-compact: 1.333333; /* короткие описания 18px */
     --lh-normal: 1.5; /* примерно 14–18px — основной текст */
     --lh-relaxed: 1.6; /* примерно 10–16px — длинный/плотный текст */
 
@@ -218,15 +222,25 @@ img {
 
 /* Typography */
 .title-h1 {
-    font-size: var(--fz-4xl);
+    font-size: var(--fz-7xl);
     font-weight: var(--fw-semibold);
-    line-height: var(--lh-tight);
+    line-height: var(--lh-extra-tight);
+
+    @media (max-width: 768px) {
+        line-height: var(--lh-tight);
+        font-size: var(--fz-4xl);
+    }
 }
 
 .title-h2 {
-    font-size: var(--fz-3xl);
-    font-weight: var(--fw-semibold);
-    line-height: var(--lh-heading);
+    font-size: var(--fz-6xl);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-snug);
+
+    @media (max-width: 768px) {
+        line-height: var(--lh-tight);
+        font-size: var(--fz-3xl);
+    }
 }
 
 .title-h3 {
@@ -237,25 +251,8 @@ img {
 }
 
 @media (max-width: 768px) {
-    .title-h1 {
-        font-size: var(--fz-3xl);
-    }
-
-    .title-h2 {
-        font-size: var(--fz-2xl);
-    }
 
     .title-h3 {
-        font-size: var(--fz-lg);
-    }
-}
-
-@media (max-width: 576px) {
-    .title-h1 {
-        font-size: var(--fz-xl);
-    }
-
-    .title-h2 {
         font-size: var(--fz-lg);
     }
 }

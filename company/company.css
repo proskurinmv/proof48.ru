@@ -92,7 +92,6 @@ html:has(.company__hero) {
 
 .company__hero-content {
     h1 {
-        font-size: clamp(var(--fz-4xl), 5.1vw, calc(var(--fz-6xl) * 1.45));
         margin-bottom: var(--section-space-md);
 
         span {
@@ -103,12 +102,14 @@ html:has(.company__hero) {
 
 .company__hero-description {
     margin-bottom: var(--section-space-lg);
+    line-height: var(--lh-compact);
     color: var(--color-text-inverse);
-    font-size: clamp(var(--fz-base), 2.4svh, var(--fz-xl));
+    font-size: var(--fz-lg);
     max-width: 59ch;
 
-    @media (max-width: 576px) {
-        font-size: var(--fz-base);
+    @media (max-width: 768px) {
+        font-size: var(--fz-md);
+        line-height: var(--lh-normal);
     }
 }
 
@@ -167,14 +168,7 @@ html:has(.company__hero) {
 
 .company .title-h2 {
     text-wrap: balance;
-    font-size: var(--fz-6xl);
-    font-weight: var(--fw-bold);
-    line-height: 1.08;
     letter-spacing: -0.035em;
-
-    @media (max-width: 768px) {
-        font-size: var(--fz-3xl);
-    }
 }
 
 .company .title-h3 {
@@ -440,7 +434,6 @@ html:has(.company__hero) {
 }
 
 .company__objects-section .title-h2 {
-    font-size: clamp(var(--fz-4xl), 3.4vw, var(--fz-6xl));
     text-wrap: initial;
 }
 
@@ -493,10 +486,6 @@ html:has(.company__hero) {
     .company__objects-background,
     .company__objects-section::before {
         display: none;
-    }
-
-    .company__objects-section .title-h2 {
-        font-size: clamp(var(--fz-3xl), 5vw, var(--fz-5xl));
     }
 
     .company__objects-content {
@@ -569,8 +558,8 @@ html:has(.company__hero) {
     outline-color: var(--color-text-inverse);
 }
 
-@media (max-width: 960px) {
-    .company__about, .company__objects {
+@media (max-width: 1280px) {
+    .company__about {
         grid-template-columns: minmax(0, 1fr);
         gap: var(--space-32);
     }
@@ -578,6 +567,13 @@ html:has(.company__hero) {
     .company__about-media {
         min-height: 0;
         aspect-ratio: 16/9;
+    }
+}
+
+@media (max-width: 960px) {
+    .company__objects {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-32);
     }
 
     .company__services, .company__expertise {
@@ -643,6 +639,14 @@ html:has(.company__hero) {
 }
 
 /* Company Hero: statistics and compact layout. */
+.company__hero .stats__value {
+    font-size: var(--fz-4xl);
+}
+
+.company__hero .stats__description {
+    font-size: var(--fz-base);
+}
+
 .company__hero .stats {
     margin-top: auto;
     flex-shrink: 0;
@@ -674,13 +678,6 @@ html:has(.company__hero) {
         height: 36px;
     }
 
-    .company__hero .stats__value {
-        font-size: var(--fz-2xl);
-    }
-
-    .company__hero .stats__description {
-        font-size: var(--fz-md);
-    }
 }
 
 @media (max-width: 900px) {

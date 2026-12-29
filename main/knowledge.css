@@ -65,7 +65,7 @@
 .knowledge__eyebrow {
     font-size: var(--fz-2xl);
     font-weight: var(--fw-semibold);
-    line-height: var(--lh-heading);
+    line-height: var(--lh-normal);
     color: var(--color-primary);
     text-transform: uppercase;
 
@@ -76,13 +76,14 @@
 
 .knowledge__title {
     text-wrap: balance;
-    margin-bottom: var(--section-space-lg);
-    font-size: var(--fz-5xl);
+    margin-bottom: var(--section-space-md);
+    font-size: var(--fz-6xl);
     font-weight: var(--fw-bold);
-    line-height: 1.08;
+    line-height: var(--lh-snug);
     letter-spacing: -0.035em;
 
     @media (max-width: 768px) {
+        line-height: var(--lh-tight);
         font-size: var(--fz-3xl);
     }
 }

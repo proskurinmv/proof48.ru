@@ -78,12 +78,17 @@ html:has(.hero) {
 
 .hero__eyebrow {
     display: flex;
+    line-height: var(--lh-normal);
     align-items: center;
     gap: var(--space-12);
     margin-bottom: clamp(8px, 2svh, var(--section-space-sm));
-    font-size: clamp(var(--fz-sm), 2svh, var(--fz-xl));
+    font-size: var(--fz-2xl);
     font-weight: var(--fw-semibold);
     color: var(--color-text-inverse);
+
+    @media (max-width: 576px) {
+        font-size: var(--fz-sm);
+    }
 }
 
 .hero__eyebrow > span {
@@ -95,10 +100,10 @@ html:has(.hero) {
 
 .hero__title {
     max-width: 17ch;
-    margin-bottom: clamp(12px, 3svh, var(--section-space-md));
-    font-size: clamp(var(--fz-3xl), min(5.1vw, 8svh), calc(var(--fz-6xl) * 1.45));
+    margin-bottom: var(--section-space-md);
+    font-size: var(--fz-7xl);
     font-weight: var(--fw-bold);
-    line-height: 1.04;
+    line-height: var(--lh-extra-tight);
     letter-spacing: -.035em;
     overflow-wrap: anywhere;
 }
@@ -109,9 +114,15 @@ html:has(.hero) {
 
 .hero__description {
     max-width: 59ch;
+    line-height: var(--lh-compact);
     margin-bottom: clamp(12px, 3svh, var(--section-space-md));
     color: var(--color-text-inverse);
-    font-size: clamp(var(--fz-base), 2.4svh, var(--fz-xl));
+    font-size: var(--fz-lg);
+
+    @media (max-width: 768px) {
+        font-size: var(--fz-md);
+        line-height: var(--lh-normal);
+    }
 }
 
 .hero__actions {
@@ -137,6 +148,19 @@ html:has(.hero) {
     flex-shrink: 0;
 }
 
+/* Typography of homepage statistics in Figma. */
+.hero .stats__value {
+    font-size: var(--fz-2xl);
+}
+
+.hero .stats__unit {
+    font-size: var(--fz-base);
+}
+
+.hero .stats__description {
+    font-size: var(--fz-md);
+}
+
 /* Compact layout for shorter screens */
 @media (max-height: 900px) {
     .hero {
@@ -158,17 +182,6 @@ html:has(.hero) {
         height: 36px;
     }
 
-    .hero .stats__value {
-        font-size: var(--fz-2xl);
-    }
-
-    .hero .stats__unit {
-        font-size: var(--fz-base);
-    }
-
-    .hero .stats__description {
-        font-size: var(--fz-md);
-    }
 }
 
 /* Keep statistics within their columns */
@@ -204,8 +217,9 @@ html:has(.hero) {
     }
 
     .hero__title {
+        line-height: var(--lh-tight);
+        font-size: var(--fz-4xl);
         max-width: none;
-        font-size: clamp(var(--fz-3xl), min(6vw, 8svh), var(--fz-5xl));
     }
 
     .hero__actions {
@@ -221,18 +235,6 @@ html:has(.hero) {
 
     .hero__decor {
         opacity: 0;
-    }
-
-    .hero__eyebrow {
-        font-size: var(--fz-xs);
-    }
-
-    .hero__title {
-        font-size: clamp(var(--fz-3xl), 7vw, var(--fz-4xl));
-    }
-
-    .hero__description {
-        font-size: var(--fz-base);
     }
 
     .hero__actions,

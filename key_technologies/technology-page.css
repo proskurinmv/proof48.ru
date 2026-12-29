@@ -59,15 +59,15 @@
 
 .technology-page__title {
     max-width: 46rem;
-    font-size: 3.5rem;
-    line-height: 1.055;
+    font-size: var(--fz-7xl);
+    line-height: var(--lh-extra-tight);
     font-weight: var(--fw-bold);
     letter-spacing: -.025em;
     text-wrap: balance;
 
     @media (max-width: 768px) {
-        font-size: var(--fz-4xl);
         line-height: var(--lh-tight);
+        font-size: var(--fz-4xl);
         text-wrap: initial;
     }
 
@@ -80,11 +80,11 @@
 .technology-page__lead-description {
     max-width: 45.625rem;
     font-size: var(--fz-lg);
-    line-height: 1.333;
+    line-height: var(--lh-compact);
 
-    @media (max-width: 576px) {
-        font-size: var(--fz-md);
+    @media (max-width: 768px) {
         line-height: var(--lh-normal);
+        font-size: var(--fz-md);
     }
 }
 
@@ -111,16 +111,16 @@
 }
 
 .technology-page__heading {
-    font-size: 3.125rem;
+    font-size: var(--fz-6xl);
     font-weight: var(--fw-bold);
-    line-height: 1.18;
+    line-height: var(--lh-snug);
     letter-spacing: -.025em;
     margin-bottom: var(--section-space-md);
     text-wrap: balance;
 
     @media (max-width: 768px) {
-        font-size: var(--fz-3xl);
         line-height: var(--lh-tight);
+        font-size: var(--fz-3xl);
         text-wrap: initial;
     }
 }
@@ -246,16 +246,6 @@
 .technology-page .projects-gallery__body {
     position: relative;
     inset: auto;
-}
-
-.technology-page .projects-gallery__card-text {
-    -webkit-line-clamp: 2;
-    font-size: var(--fz-base);
-    line-height: var(--lh-normal);
-
-    @media (max-width: 576px) {
-        font-size: var(--fz-md);
-    }
 }
 
 .technology-page .projects-gallery__footer {
