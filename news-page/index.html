@@ -114,35 +114,40 @@
                             <span>78</span></div>
                     </div>
                     <div class="share">
-                        <button class="typography__share share__button" type="button" aria-haspopup="menu"
-                                aria-expanded="false" aria-controls="share-menu">
+                        <button class="share__new share__btn" type="button" aria-haspopup="menu"
+                                aria-expanded="false" aria-controls="content-actions-menu">
                             <svg>
                                 <use xlink:href="#icon_share_bg"></use>
                             </svg>
                             Поделиться
                         </button>
-                        <div class="share__dropdown" id="share-menu" role="menu" aria-hidden="true" inert="">
-                            <div class="share__link" role="menuitem" data-share="copy">
+                        <div class="share__dropdown" id="content-actions-menu" role="menu" aria-hidden="true" inert="">
+                            <div class="content-actions__item" role="menuitem" data-share="copy">
                                 <svg>
                                     <use xlink:href="#icon_copy"></use>
                                 </svg>
-                                <span data-copy-text="">Скопировать ссылку</span></div>
-                            <a class="share__link"
+                                <span data-copy-text="">Скопировать ссылку</span>
+                            </div>
+                            <a class="content-actions__item"
                                href="#"
                                role="menuitem" data-share="vk" target="_blank" rel="noopener noreferrer">
                                 <svg>
                                     <use href="#icon_vk"></use>
                                 </svg>
-                                <span>ВКонтакте</span> </a> <a class="share__link" href="#" role="menuitem"
-                                                               data-share="telegram">
-                            <svg>
-                                <use href="#icon_tg"></use>
-                            </svg>
-                            <span>Телеграм</span> </a> <a class="share__link" href="#" role="menuitem" data-share="whatsapp">
-                            <svg>
-                                <use href="#icon_wt"></use>
-                            </svg>
-                            <span>Ватсап</span> </a>
+                                <span>ВКонтакте</span>
+                            </a>
+                            <a class="content-actions__item" href="#" role="menuitem"
+                               data-share="telegram">
+                                <svg>
+                                    <use href="#icon_tg"></use>
+                                </svg>
+                                <span>Телеграм</span> </a>
+                            <a class="content-actions__item" href="#" role="menuitem" data-share="whatsapp">
+                                <svg>
+                                    <use href="#icon_wt"></use>
+                                </svg>
+                                <span>Ватсап</span>
+                            </a>
                         </div>
                     </div>
                 </div>

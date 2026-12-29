@@ -1,0 +1,481 @@
+/* Liquid roofing landing. Uses PROOF custom/color.css, ui.css and buttons.css. */
+html:has(.liquid-roof) { scrollbar-gutter: auto; }
+.liquid-roof {
+    overflow: clip;
+    color: var(--gray-950);
+    background-color: var(--color-bg);
+}
+.liquid-roof__container {
+    width: min(calc(100% - var(--container-padding-desktop) * 2 - var(--space-24) * 2), var(--container-max-width));
+    margin-inline: auto;
+}
+.liquid-roof__hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    min-height: 740px;
+    padding-block: 110px var(--space-80);
+    color: var(--color-text-inverse);
+    background-color: var(--color-bg-inverse);
+}
+.liquid-roof__hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    object-fit: cover;
+    object-position: center;
+    z-index: -3;
+}
+.liquid-roof__hero-veil {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -2;
+    background:
+        linear-gradient(90deg, color-mix(in srgb, var(--gray-950) 94%, transparent), color-mix(in srgb, var(--gray-950) 70%, transparent) 42%, color-mix(in srgb, var(--gray-950) 10%, transparent)),
+        linear-gradient(0deg, color-mix(in srgb, var(--gray-950) 86%, transparent), transparent 45%);
+}
+.liquid-roof__hero-decor {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+    background:
+        linear-gradient(142.7deg, transparent 0 75.63%, color-mix(in srgb, var(--teal-500) 72%, transparent) 75.63% 83.45%, transparent 83.45%),
+        linear-gradient(142.7deg, transparent 0 83.45%, color-mix(in srgb, var(--teal-800) 68%, transparent) 83.45% 93.44%, transparent 93.44%);
+    opacity: .55;
+}
+.liquid-roof__hero-inner {
+    position: relative;
+    min-width: 0;
+}
+.liquid-roof__mobile-break { display: none; }
+.liquid-roof__hero-title {
+    max-width: 1000px;
+    margin-bottom: var(--space-20);
+    font-size: clamp(var(--fz-4xl), 3.9vw, calc(var(--fz-6xl) + var(--space-4)));
+    font-weight: var(--fw-bold);
+    line-height: 1.04;
+    letter-spacing: -.035em;
+    color: inherit;
+}
+.liquid-roof__hero-description {
+    max-width: 800px;
+    margin-bottom: var(--space-60);
+    font-size: var(--fz-lg);
+    line-height: var(--lh-normal);
+}
+.liquid-roof__checks {
+    display: grid;
+    gap: var(--space-12);
+    margin-bottom: var(--space-32);
+}
+.liquid-roof__checks li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-10);
+    min-width: 0;
+}
+.liquid-roof__check-icon {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+    margin-top: 2px;
+    stroke: var(--color-text-accent);
+    fill: none;
+}
+.liquid-roof__checks_hero {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 840px;
+    gap: var(--space-8) var(--space-20);
+    font-size: calc(var(--fz-base) + 1px);
+}
+.liquid-roof__hero .liquid-roof__check-icon,
+.liquid-roof__section_dark .liquid-roof__check-icon {
+    stroke: var(--color-primary);
+}
+.liquid-roof__button {
+    width: min(440px, 100%);
+    min-height: 58px;
+    padding: var(--space-12) var(--space-16);
+    justify-content: space-between;
+    font-size: var(--fz-base);
+    line-height: var(--lh-normal);
+    white-space: normal;
+    text-align: left;
+}
+.liquid-roof__button > span {
+    min-width: 0;
+}
+.liquid-roof__button > svg {
+    flex-shrink: 0;
+}
+.liquid-roof__button_hero { width: min(392px, 100%); }
+.liquid-roof__button_full { width: 100%; }
+.liquid-roof__note {
+    margin-top: var(--space-10);
+    font-size: calc(var(--fz-md) + 1px);
+    line-height: var(--lh-normal);
+}
+.liquid-roof__section {
+    padding-block: 78px var(--space-100);
+    scroll-margin-top: var(--space-100);
+}
+.liquid-roof__section_soft { background-color: var(--gray-100); }
+.liquid-roof__section_dark {
+    color: var(--color-text-inverse);
+    background-color: var(--color-bg-inverse);
+    padding-block: 78px;
+}
+.liquid-roof__eyebrow {
+    color: var(--color-text-accent);
+    gap: var(--space-12);
+    margin-bottom: var(--space-16);
+    font-size: var(--fz-2xl);
+    line-height: var(--lh-normal);
+}
+.liquid-roof__eyebrow::before {
+    width: 46px;
+    height: 3px;
+    background-color: var(--color-primary);
+}
+.liquid-roof__section_dark .liquid-roof__eyebrow { color: var(--color-primary); }
+.liquid-roof__heading {
+    max-width: 1050px;
+    margin-bottom: var(--section-space-md);
+    font-size: var(--fz-6xl);
+    font-weight: var(--fw-bold);
+    line-height: 1.08;
+    letter-spacing: -.035em;
+    color: inherit;
+    text-wrap: balance;
+}
+#liquid-steps .liquid-roof__heading { max-width: 100%; text-wrap: initial; }
+.liquid-roof__lead {
+    max-width: 1040px;
+    margin-bottom: var(--space-32);
+    font-size: calc(var(--fz-lg) + 1px);
+    line-height: 1.43;
+    color: inherit;
+}
+.liquid-roof__photos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-24);
+    margin-bottom: var(--space-32);
+}
+.liquid-roof__photos img {
+    display: block;
+    width: 100%;
+    height: 316px;
+    object-fit: cover;
+}
+.liquid-roof__company-image {
+    display: block;
+    width: 100%;
+    height: 316px;
+    object-fit: cover;
+    margin-bottom: var(--space-32);
+    object-position: center;
+}
+.liquid-roof__cards {
+    display: grid;
+    gap: var(--space-40) var(--space-24);
+}
+.liquid-roof__cards_two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.liquid-roof__cards_three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.liquid-roof__card {
+    min-width: 0;
+    min-height: 150px;
+    padding-top: var(--space-16);
+    border-top: 1px solid var(--color-border-strong);
+}
+.liquid-roof__cards_tall .liquid-roof__card { min-height: 190px; }
+.liquid-roof__cards_steps .liquid-roof__card { min-height: 190px; }
+.liquid-roof__card-marker {
+    display: flex;
+    align-items: center;
+    gap: var(--space-30);
+    margin-bottom: var(--space-12);
+}
+.liquid-roof__number {
+    color: var(--color-text-accent);
+    font-size: var(--fz-lg);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-tight);
+}
+.liquid-roof__cards_steps .liquid-roof__number { font-size: var(--fz-4xl); }
+.liquid-roof__type-icon { flex-shrink: 0; overflow: visible; }
+.liquid-roof__card-title {
+    margin-bottom: var(--space-12);
+    font-size: var(--fz-2xl);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-heading);
+    color: inherit;
+}
+.liquid-roof__card-text {
+    max-width: 65ch;
+    color: var(--gray-700);
+    font-size: calc(var(--fz-base) + 1px);
+    line-height: 1.42;
+}
+.liquid-roof__cards + .liquid-roof__button { margin-top: var(--space-40); }
+.liquid-roof__split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 43%);
+    gap: var(--space-60);
+    align-items: center;
+}
+.liquid-roof__split-content { min-width: 0; }
+.liquid-roof__split .liquid-roof__heading { text-wrap: balance; }
+.liquid-roof__inspection-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center;
+}
+.liquid-roof__case {
+    display: grid;
+    grid-template-columns: minmax(0, 47%) minmax(0, 1fr);
+    gap: var(--space-50);
+    align-items: start;
+}
+.liquid-roof__case-photo {
+    position: relative;
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+}
+.liquid-roof__case-photo img {
+    width: 100%;
+    aspect-ratio: 623 / 350;
+    object-fit: cover;
+}
+.liquid-roof__case-photo figcaption {
+    position: absolute;
+    left: var(--space-12);
+    right: var(--space-12);
+    bottom: var(--space-12);
+    padding: var(--space-8) var(--space-10);
+    border-radius: var(--radius-xs);
+    background-color: color-mix(in srgb, var(--gray-950) 85%, transparent);
+    color: var(--color-text-inverse);
+    font-size: var(--fz-md);
+    line-height: var(--lh-normal);
+    font-weight: var(--fw-semibold);
+}
+.liquid-roof__case-title {
+    margin-bottom: var(--space-20);
+    font-size: var(--fz-3xl);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-heading);
+}
+.liquid-roof__case-data {
+    display: grid;
+    gap: var(--space-12);
+    margin-bottom: var(--space-24);
+}
+.liquid-roof__case-content .liquid-roof__button { width: min(365px,100%); }
+.liquid-roof__table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: var(--color-surface);
+    font-size: calc(var(--fz-base) + 1px);
+    line-height: var(--lh-normal);
+}
+.liquid-roof__table th,
+.liquid-roof__table td {
+    min-width: 0;
+    padding: var(--space-12) var(--space-8);
+    text-align: left;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--color-border);
+    overflow-wrap: anywhere;
+}
+.liquid-roof__table thead th {
+    color: var(--color-text-inverse);
+    background: var(--color-bg-inverse);
+    font-size: var(--fz-md);
+    font-weight: var(--fw-regular);
+}
+.liquid-roof__table thead th:first-child { border-top-left-radius: var(--radius-xs); }
+.liquid-roof__table thead th:last-child { border-top-right-radius: var(--radius-xs); }
+.liquid-roof__table th:first-child { width: 81%; }
+.liquid-roof__table tbody th { font-weight: var(--fw-regular); }
+.liquid-roof__table tbody td,
+.liquid-roof__table-accent th { font-weight: var(--fw-bold); }
+.liquid-roof__table-accent { background-color: var(--color-primary-light); }
+.liquid-roof__price-note {
+    margin-top: var(--space-12);
+    color: var(--color-text-secondary);
+    font-size: var(--fz-sm);
+}
+.liquid-roof__cost-title { margin-top: var(--space-32); }
+.liquid-roof__split_form { align-items: start; grid-template-columns: minmax(0,1fr) minmax(0,42%); }
+.liquid-roof__receive { margin-top: var(--space-32); }
+.liquid-roof__form {
+    min-width: 0;
+    display: grid;
+    gap: var(--space-10);
+    padding: var(--space-24);
+    background: var(--color-surface);
+    border-radius: var(--radius-md);
+    color: var(--color-text-primary);
+}
+.liquid-roof__field {
+    min-width: 0;
+    display: grid;
+    gap: var(--space-8);
+}
+.liquid-roof__field input:not([type="file"]) {
+    width: 100%;
+    min-width: 0;
+    min-height: 52px;
+    padding: var(--space-12);
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    background: var(--gray-100);
+    font: inherit;
+    font-size: var(--fz-md);
+    color: var(--color-text-primary);
+}
+.liquid-roof__field input::placeholder { color: var(--gray-700); opacity: 1; }
+.liquid-roof__field input[aria-invalid="true"] { border-color: var(--color-error); }
+.liquid-roof__file {
+    position: relative;
+    min-height: 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-8);
+    padding: var(--space-12);
+    background: var(--gray-100);
+    border-radius: var(--radius-sm);
+    font-size: var(--fz-md);
+}
+.liquid-roof__file span { min-width: 0; overflow-wrap: anywhere; }
+.liquid-roof__file svg { width: 18px; height: 18px; stroke: var(--color-text-accent); flex-shrink: 0; }
+.liquid-roof__file input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
+.liquid-roof__file:focus-within { outline: 2px solid var(--color-border-focus); outline-offset: 2px; }
+.liquid-roof__consent {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-8);
+    font-size: var(--fz-sm);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    margin-top: var(--space-4);
+}
+.liquid-roof__consent input { flex: 0 0 16px; width: 16px; height: 16px; accent-color: var(--color-text-accent); }
+.liquid-roof__error { color: var(--color-error); font-size: var(--fz-sm); }
+.liquid-roof__success {
+    padding: var(--space-12);
+    background: var(--color-success-soft);
+    color: var(--color-success);
+    border-radius: var(--radius-sm);
+    font-size: var(--fz-md);
+}
+.liquid-roof__success strong { display: block; margin-bottom: var(--space-4); }
+.liquid-roof__form [hidden] { display: none; }
+.liquid-roof__sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.liquid-roof__dialog {
+    position: fixed;
+    inset: 0;
+    width: min(540px, calc(100% - var(--space-32)));
+    max-height: calc(100dvh - var(--space-32));
+    margin: auto;
+    padding: var(--space-32);
+    border: 0;
+    border-radius: var(--radius-md);
+    color: var(--color-text-primary);
+    background: var(--color-surface);
+    overflow: auto;
+    box-shadow: 0 8px 16px var(--black-alpha-20);
+}
+.liquid-roof__dialog::backdrop { background: var(--color-overlay-strong); }
+.liquid-roof__dialog-heading { display: flex; justify-content: space-between; align-items: center; gap: var(--space-12); margin-bottom: var(--space-24); }
+.liquid-roof__dialog-heading h2 { font-size: var(--fz-3xl); line-height: var(--lh-heading); font-weight: var(--fw-bold); }
+.liquid-roof__dialog-close {
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: var(--gray-100);
+    color: var(--gray-700);
+    font-size: var(--fz-3xl);
+    line-height: 1;
+}
+.liquid-roof__dialog-description { color: var(--color-text-secondary); margin-bottom: var(--space-24); }
+.liquid-roof__form_popup { padding: 0; gap: var(--space-16); }
+.liquid-roof__field_labeled { font-size: var(--fz-sm); font-weight: var(--fw-semibold); }
+.liquid-roof__field_labeled input:not([type="file"]) { border-color: var(--color-border-strong); background: var(--color-surface); min-height: 50px; }
+.liquid-roof__dialog > img { border-radius: var(--radius-sm); margin-block: var(--space-20); }
+@media (max-width: 1120px) {
+    .liquid-roof__container { width: calc(100% - var(--container-padding-desktop) * 2); }
+    .liquid-roof__heading { font-size: clamp(var(--fz-3xl), 4.2vw, var(--fz-6xl)); }
+    .liquid-roof__split { gap: var(--space-32); }
+    .liquid-roof__case { gap: var(--space-24); }
+}
+@media (max-width: 768px) {
+    .liquid-roof__container { width: calc(100% - var(--container-padding-mobile) * 2); }
+    .liquid-roof__hero { padding-block: 92px var(--space-60); min-height: 620px; }
+    .liquid-roof__hero-image { object-position: right center; }
+    .liquid-roof__hero-veil { background: color-mix(in srgb, var(--gray-950) 75%, transparent); }
+    .liquid-roof__hero-decor { display: none; }
+    .liquid-roof__mobile-break { display: initial; }
+    .liquid-roof__hero-title { font-size: var(--fz-3xl); max-width: 100%; }
+    .liquid-roof__hero-description { font-size: calc(var(--fz-md) + 1px); line-height: 1.47; margin-bottom: var(--space-24); max-width: 48ch; }
+    .liquid-roof__checks_hero { grid-template-columns: 1fr; gap: var(--space-8); font-size: var(--fz-md); margin-bottom: var(--space-24); }
+    .liquid-roof__button { width: 100%; font-size: var(--fz-md); }
+    .liquid-roof__note { font-size: var(--fz-sm); }
+    .liquid-roof__section { padding-block: 48px var(--space-60); }
+    .liquid-roof__section_dark { padding-block: 48px; }
+    .liquid-roof__eyebrow { font-size: var(--fz-sm); gap: var(--space-12); margin-bottom: var(--space-20); }
+    .liquid-roof__heading { font-size: var(--fz-3xl); text-wrap: initial; }
+    .liquid-roof__lead { font-size: calc(var(--fz-md) + 1px); line-height: 1.4; margin-bottom: var(--space-32); }
+    .liquid-roof__photos { grid-template-columns: 1fr; margin-bottom: var(--space-24); }
+    .liquid-roof__photos img, .liquid-roof__company-image { height: 190px; }
+    .liquid-roof__photos_tasks img:first-child, .liquid-roof__photos_materials img:last-child { display: none; }
+    .liquid-roof__cards { grid-template-columns: 1fr; gap: var(--space-24); }
+    .liquid-roof__card { min-height: 135px; }
+    .liquid-roof__cards_tall .liquid-roof__card, .liquid-roof__cards_steps .liquid-roof__card { min-height: 150px; }
+    .liquid-roof__card-marker { margin-bottom: var(--space-12); gap: var(--space-24); }
+    .liquid-roof__number { font-size: var(--fz-base); }
+    .liquid-roof__cards_steps .liquid-roof__number { font-size: var(--fz-3xl); }
+    .liquid-roof__card-title { font-size: var(--fz-lg); }
+    .liquid-roof__card-text { font-size: calc(var(--fz-md) + 1px); }
+    .liquid-roof__cards + .liquid-roof__button { margin-top: var(--space-24); }
+    .liquid-roof__split, .liquid-roof__case, .liquid-roof__split_form { grid-template-columns: 1fr; gap: var(--space-32); }
+    .liquid-roof__inspection-image { height: 225px; aspect-ratio: auto; }
+    .liquid-roof__case-photo img { aspect-ratio: 358 / 220; }
+    .liquid-roof__case-photo figcaption { font-size: var(--fz-sm); }
+    .liquid-roof__case-title { font-size: calc(var(--fz-xl) + 1px); }
+    .liquid-roof__case-content .liquid-roof__button { width: 100%; }
+    .liquid-roof__case-data { font-size: calc(var(--fz-md) + 1px); }
+    .liquid-roof__table { font-size: var(--fz-sm); line-height: 1.4; }
+    .liquid-roof__table th:first-child { width: 63%; }
+    .liquid-roof__table thead th { font-size: var(--fz-xs); }
+    .liquid-roof__table th, .liquid-roof__table td { padding: var(--space-10) var(--space-8); }
+    .liquid-roof__form { padding: var(--space-20); }
+    .liquid-roof__dialog { padding: var(--space-20); }
+    .liquid-roof__dialog-heading h2 { font-size: var(--fz-2xl); }
+    .liquid-roof__form_popup { padding: 0; }
+}
+@media (max-width: 576px) {
+    .liquid-roof__hero { padding-top: 83px; padding-bottom: var(--space-40); }
+    .liquid-roof__hero-inner { width: calc(100% - var(--container-padding-mobile) * 2); }
+}
+

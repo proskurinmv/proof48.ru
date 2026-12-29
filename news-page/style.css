@@ -27,8 +27,11 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: linear-gradient(180deg, var(--black-alpha-40), transparent 36%),
-    linear-gradient(90deg, var(--black-alpha-40), transparent 70%);
+    background: linear-gradient(90deg,
+    color-mix(in srgb, var(--color-bg-inverse) 94%, transparent),
+    color-mix(in srgb, var(--color-bg-inverse) 70%, transparent) 42%,
+    color-mix(in srgb, #171717 10%, transparent) 100%), linear-gradient(0deg,
+    color-mix(in srgb, #17171717 86%, transparent), transparent 45%);
 }
 
 .news-page__hero {
@@ -331,7 +334,7 @@
 }
 
 /* Оставляем доступную рамку при управлении клавиатурой */
-.typography__share {
+.share__new {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -351,7 +354,7 @@
     }
 }
 
-.typography__share:focus-visible,
+.share__new:focus-visible,
 .share__copy:focus-visible {
     outline: none;
     outline-offset: 3px;
@@ -459,9 +462,10 @@
     transform: translateY(0);
     pointer-events: auto;
     border: 1px solid transparent;
+
 }
 
-.share__link {
+.content-actions__item {
     position: relative;
     z-index: 999;
     width: 100%;
