@@ -5,7 +5,8 @@
         const controls = pagination.querySelector('[data-pagination-controls]');
         const status = pagination.querySelector('[data-pagination-status]');
         const cards = [...grid.querySelectorAll('[data-pagination-item]')];
-        const pageSize = 9;
+        const configuredPageSize = Number(pagination.dataset.pageSize);
+        const pageSize = Number.isInteger(configuredPageSize) && configuredPageSize > 0 ? configuredPageSize : 9;
         const pageCount = Math.ceil(cards.length / pageSize);
         let current = 1;
         const icon = '<svg aria-hidden="true" focusable="false"><use href="#icon_arrow_right_3"></use></svg>';
