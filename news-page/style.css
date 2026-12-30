@@ -5,7 +5,6 @@
     background: var(--color-bg-inverse);
     color: var(--color-text-inverse);
     margin-bottom: var(--section-space-lg);
-    min-height: clamp(340px, 34vw, 540px);
     display: grid;
     grid-column: 1;
     grid-row: 1 / 3;
@@ -96,17 +95,11 @@
         scrollbar-gutter: auto;
     }
 
-    .news-page__hero {
-        min-height: 298px;
-    }
 
     .news-page__hero-inner {
         padding-block: var(--space-20) var(--space-12);
     }
 
-    .news-page__banner {
-        min-height: 340px;
-    }
 }
 
 .news-page {

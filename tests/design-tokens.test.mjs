@@ -9,7 +9,7 @@ const styleFiles = [
     new URL('../main/industries.css', import.meta.url),
     new URL('../main/services.css', import.meta.url),
     new URL('../main/roofing-systems.css', import.meta.url),
-    new URL('../main/projects-gallery.css', import.meta.url),
+    new URL('../main/gallery-gallery.css', import.meta.url),
     new URL('../main/project-geography.css', import.meta.url),
     new URL('../custom/scroll.css', import.meta.url),
     new URL('../main/consultation.css', import.meta.url),

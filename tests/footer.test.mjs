@@ -20,7 +20,7 @@ test('footer uses real project contacts, anchors and the existing logo', async (
     assert.match(html, /data-email="info@proof48\.ru"/);
     assert.match(html, /onclick="copyToClipboard\(this\)"/);
 
-    for (const anchor of ['#services', '#projects', '#roofing', '#about', '#knowledge']) {
+    for (const anchor of ['#services', '#gallery', '#roofing', '#about', '#knowledge']) {
         assert.match(html, new RegExp(`href="${anchor}"`));
     }
 

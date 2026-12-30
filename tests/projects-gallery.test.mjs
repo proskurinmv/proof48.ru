@@ -8,7 +8,7 @@ async function getPageHtml() {
     return readFile(pageUrl, 'utf8');
 }
 
-test('projects gallery exposes exactly three static project cards', async () => {
+test('gallery gallery exposes exactly three static project cards', async () => {
     const html = await getPageHtml();
     const cards = html.match(/class="projects-gallery__card"/g) ?? [];
 
@@ -20,7 +20,7 @@ test('projects gallery exposes exactly three static project cards', async () => 
     assert.doesNotMatch(html, /projects-gallery[^\n]*(swiper|slider|carousel)/i);
 });
 
-test('projects gallery uses its own stylesheet, real images and sprite icons', async () => {
+test('gallery gallery uses its own stylesheet, real images and sprite icons', async () => {
     const html = await getPageHtml();
 
     assert.match(html, /href="\.\/projects-gallery\.css"/);

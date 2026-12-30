@@ -17,18 +17,18 @@ test('PROOF extends the existing generic typography scale without duplicate role
 });
 
 test('approved site headings use the generic size and line-height scale', async () => {
-    for (const file of ['main/industries.css','main/services.css','main/roofing-systems.css','main/projects-gallery.css','main/project-geography.css','main/about.css','main/consultation.css','main/knowledge.css','main/technical-solution.css','object-page/style.css','contacts/style.css','key_technologies/technology-page.css']) {
+    for (const file of ['main/industries.css','main/services.css','main/roofing-systems.css','main/gallery-gallery.css','main/project-geography.css','main/about.css','main/consultation.css','main/knowledge.css','main/technical-solution.css','object-page/style.css','contacts/style.css','key_technologies/technology-page.css']) {
         const css = await load(file);
         assert.match(css, /font-size:\s*var\(--fz-6xl\);/, file);
         assert.match(css, /line-height:\s*var\(--lh-snug\);/, file);
     }
-    for (const file of ['main/hero.css','custom/ui.css','contacts/style.css','news/news.css','news-page/style.css','projects/gallery.css','object-page/style.css','key_technologies/technology-page.css']) {
+    for (const file of ['main/hero.css','custom/ui.css','contacts/style.css','news/news.css','news-page/style.css','gallery/gallery.css','object-page/style.css','key_technologies/technology-page.css']) {
         const css = await load(file);
         assert.match(css, /font-size:\s*var\(--fz-7xl\);/, file);
         assert.match(css, /line-height:\s*var\(--lh-extra-tight\);/, file);
     }
     const news = await load('news-page/style.css');
     assert.match(news, /@media \(max-width: 576px\)\s*\{\s*\.news-page__title\s*\{\s*font-size:\s*var\(--fz-3xl\);/);
-    const gallery = await load('main/projects-gallery.css');
+    const gallery = await load('main/gallery-gallery.css');
     assert.match(gallery, /\.projects-gallery__card-text\s*\{[^}]*-webkit-line-clamp:\s*2;/);
 });

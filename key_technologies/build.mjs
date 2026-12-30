@@ -21,7 +21,7 @@ function project(p) {
  const tag = p.url ? 'a' : 'div';
  const icon = iconIds[p.category];
  return `<${tag} class="projects-gallery__card"${p.url ? ` href="${escape(p.url)}"` : ''}>
- ${img(p.image,p.title,'projects-gallery__image')}
+ ${img(p.image,p.title,'gallery-gallery__image')}
  <span class="projects-gallery__shade" aria-hidden="true"></span>
  <div class="projects-gallery__badge">${icon && sprite.includes('id="'+icon+'"') ? `<svg class="projects-gallery__badge-icon" aria-hidden="true"><use href="#${icon}"></use></svg>` : ''}<span>${escape(p.category)}</span></div>
  <div class="projects-gallery__body">
@@ -31,7 +31,7 @@ function project(p) {
  <span class="projects-gallery__location">${svg('map-20')}<span>${escape(p.location)}</span></span></div>
  </div></${tag}>`;
 }
-const styles = ['custom/color.css','custom/ui.css','custom/buttons.css','custom/scroll.css','header/header.css','footer/footer.css','component/copy/style.css','main/projects-gallery.css'];
+const styles = ['custom/color.css','custom/ui.css','custom/buttons.css','custom/scroll.css','header/header.css','footer/footer.css','component/copy/style.css','main/gallery-gallery.css'];
 const scripts = ['custom/svg-loader.js','custom/scroll.js','header/header.js','component/copy/copy.js'];
 function render(d) {
  return `<!DOCTYPE html>
@@ -70,7 +70,7 @@ ${header}
 </section>
 <section class="projects-gallery technology-page__projects" aria-labelledby="technology-projects">
  <div class="main-container">
-  ${h2(d.projectHeading,'technology-projects')}
+  ${h2(d.projectHeading,'technology-gallery')}
   ${d.projectIntro?`<p class="technology-page__intro">${escape(d.projectIntro)}</p>`:''}
   <div class="projects-gallery__viewport"><div class="projects-gallery__grid">${d.projects.map(project).join('\n')}</div></div>
  </div>
