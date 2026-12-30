@@ -141,15 +141,15 @@
 }
 
 .object-page__heading {
-    font-size: var(--fz-6xl);
+    font-size: var(--fz-3xl);
     font-weight: var(--fw-bold);
     line-height: var(--lh-snug);
     letter-spacing: -.035em;
-    margin-bottom: var(--section-space-md);
+    margin-bottom: var(--section-space-xs);
 
     @media (max-width: 768px) {
         line-height: var(--lh-tight);
-        font-size: var(--fz-3xl);
+        font-size: var(--fz-xl);
     }
 }
 
